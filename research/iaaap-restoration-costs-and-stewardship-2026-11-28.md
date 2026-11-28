@@ -16,3 +16,17 @@ Sources:
 - https://www.energy.gov/documents/long-term-stewardship-plan-completed-fusrap-sites-may-2026-s14490-81
 - https://www.denix.osd.mil/arc/dep-arc-fy-2024/
 - https://response.epa.gov/site/doc_list.aspx?site_id=17211
+
+
+## 28 November 2026 addendum: spending plan and record custody
+
+**Army environmental restoration.** DoD's November 2024 transparency report (Appendix D, printed page 2 / PDF page 16) lists $144.040m in actual obligations through FY2023, $3.971m planned in FY2024, and $133.984m planned afterward through site closeout. The two planned amounts total $137.955m. These are obligations and plans, not disbursements. The $131.646m FY2023 Table 6 figure is a project cost estimate with a different reporting basis; subtracting it from the planned obligations does not establish a cost increase. Neither source prices the November 2026 incident. The FY2024 installation-level cost-to-complete export for IA721382044500 is still unverified.
+
+**Separate FUSRAP project.** The Corps' FY2026 budget justification (30 May 2025, printed pages 2–3) estimated $136.975m in total federal costs, which rounds to the $136.98m in its September 2026 announcement. The budget attributes the $8.875m increase over its previous estimate to construction price escalation and forecast $734,000 to complete after FY2026. Actual disbursements and the current closeout balance remain unverified.
+
+**Custody.** The same budget says the Corps transferred the FUSRAP administrative record to DOE Legacy Management in FY2024. The joint transfer protocol distinguishes that record from the broader permanent record and allows early records transfer. The FY2024 transfer does not establish that the permanent record was transferred or that DOE assumed site stewardship. The transfer letter, file index, and closeout accounting remain open records leads.
+
+Additional primary sources:
+- DoD transparency report: https://www.denix.osd.mil/derp/denix-files/sites/26/2022/10/Environmental-Restoration-Transparency-Report.pdf#page=16
+- USACE FY2026 FUSRAP budget justification: https://www.usace.army.mil/Portals/2/docs/civilworks/budget/Vol%201-09%20FY26%20FUSRAP.pdf?timestamp=1751324511708&ver=JJ95HN2uX5_YyMLProl8XA%3D%3D
+- Joint USACE–DOE information transfer protocol, sections 4 and 6: https://www.energy.gov/sites/default/files/2023-08/S20093_Joint_USACE.pdf
