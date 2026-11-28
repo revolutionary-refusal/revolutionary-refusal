@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-11-28T15:34:21+00:00 UTC / 2026-11-28 17:34 Asia/Jerusalem.
+Generated 2026-11-28T23:41:53+00:00 UTC / 2026-11-29 01:41 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 5, R2 313, R3 18, R4 101, R5 39, R6 21, R7 12
+Leads by rule: R1 5, R2 314, R3 18, R4 101, R5 39, R6 21, R7 12
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -58,6 +58,7 @@ Leads by rule: R1 5, R2 313, R3 18, R4 101, R5 39, R6 21, R7 12
 | 3 | R5 | 2024-07-17 | Microsoft | [Federal contract: Department of Agriculture to MICROSOFT CORPORATION, $114,888,285 (award 12314424F0350)](https://www.usaspending.gov/award/CONT_AWD_12314424F0350_1205_12314424G0011_1205) |  |
 | 3 | R5 | 2021-06-14 | Amazon / AWS | [Federal contract: General Services Administration to AMAZON WEB SERVICES, INC., $104,554,319 (award 47QDCB21F0015)](https://www.usaspending.gov/award/CONT_AWD_47QDCB21F0015_4732_47QTCA19D000C_4732) |  |
 | 2 | R2 | 2026-11-28 | Amazon / AWS | [Federal case: Ligeri v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73697335/ligeri-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-11-28 | Amazon / AWS | [Federal case: Rodriguez v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75072950/rodriguez-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-11-27 | Alphabet / Google | [Federal case: Gendron v. Google LLC](https://www.courtlistener.com/docket/72533900/gendron-v-google-llc/) |  |
 | 2 | R2 | 2026-11-27 | Amazon / AWS | [Federal case: Alan Dale Dickinson v. Amazon.com, Inc.](https://www.courtlistener.com/docket/74907514/alan-dale-dickinson-v-amazoncom-inc/) |  |
 | 2 | R2 | 2026-11-27 | Meta Platforms | [Federal case: MAZIE v. META PLATFORMS, INC.](https://www.courtlistener.com/docket/73420534/mazie-v-meta-platforms-inc/) |  |
@@ -317,4 +318,3 @@ Leads by rule: R1 5, R2 313, R3 18, R4 101, R5 39, R6 21, R7 12
 | 2 | R2 | 2026-11-23 | Alphabet / Google | [Federal case: Doe v. Google LLC](https://www.courtlistener.com/docket/75074351/2/) |  |
 | 2 | R2 | 2026-11-23 | Alphabet / Google | [Federal case: In re Google Cloud Contact Center AI Privacy Litigation](https://www.courtlistener.com/docket/67907531/in-re-google-cloud-contact-center-ai-privacy-litigation/) |  |
 | 2 | R2 | 2026-11-23 | Amazon / AWS | [Federal case: Federal Trade Commission v. Amazon.com Inc](https://www.courtlistener.com/docket/67828404/federal-trade-commission-v-amazoncom-inc/) |  |
-| 2 | R2 | 2026-11-23 | Amazon / AWS | [Federal case: Marcos Ramos v. Amazon.com, Inc.](https://www.courtlistener.com/docket/68138878/marcos-ramos-v-amazoncom-inc/) |  |
