@@ -14,14 +14,17 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (492)
+## Records first seen in the last 30 days (495)
 
-By kind: court-record 262, regulatory-filing 96, regulator-statement 93, lobbying-disclosure 24, regulator-notice 14, oversight-report 3
+By kind: court-record 265, regulatory-filing 96, regulator-statement 93, lobbying-disclosure 24, regulator-notice 14, oversight-report 3
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-11-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ligeri v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73697335/ligeri-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Pandora Marketing, LLC, Liquidation Trust v. Google LLC](https://www.courtlistener.com/docket/72205628/pandora-marketing-llc-liquidation-trust-v-google-llc/) | Alphabet / Google |  |
+| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: LS Cable & System Ltd. v. Apple Inc.](https://www.courtlistener.com/docket/69480492/ls-cable-system-ltd-v-apple-inc/) | Apple |  |
 | 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: ZapFraud Inc. v. Google LLC](https://www.courtlistener.com/docket/73643932/zapfraud-inc-v-google-llc/) | Alphabet / Google |  |
 | 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wildseed Mobile LLC v. Google LLC](https://www.courtlistener.com/docket/64932344/wildseed-mobile-llc-v-google-llc/) | Alphabet / Google |  |
 | 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Palomino v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75181411/palomino-v-amazoncom-services-llc/) | Amazon / AWS |  |
@@ -219,10 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: NELSON v. AMAZON.COM, INC.](https://www.courtlistener.com/docket/71275675/nelson-v-amazoncom-inc/) | Amazon / AWS |  |
 | 2026-11-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: GateGuard, Inc. v. Amazon.com Inc.](https://www.courtlistener.com/docket/60872153/gateguard-inc-v-amazoncom-inc/) | Amazon / AWS |  |
 | 2026-11-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Cohen v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73564051/cohen-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-11-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Marmaduke School District v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75134400/marmaduke-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-11-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Delgado v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/67699080/delgado-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-11-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Lower Dauphin School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75157273/lower-dauphin-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_292 older rows omitted here; all are in `ledger/`._
+_295 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

@@ -14,14 +14,17 @@
 
 Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, Apple, IBM, Salesforce, Snowflake, Palantir Technologies, Equinix, Digital Realty, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (304)
+## Records first seen in the last 30 days (307)
 
-By kind: court-record 244, regulatory-filing 28, government-award 18, regulator-statement 7, company-statement 2, oversight-report 2, lobbying-disclosure 2, complaint-database 1
+By kind: court-record 247, regulatory-filing 28, government-award 18, regulator-statement 7, company-statement 2, oversight-report 2, lobbying-disclosure 2, complaint-database 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-11-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ligeri v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73697335/ligeri-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Pandora Marketing, LLC, Liquidation Trust v. Google LLC](https://www.courtlistener.com/docket/72205628/pandora-marketing-llc-liquidation-trust-v-google-llc/) | Alphabet / Google |  |
+| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: LS Cable & System Ltd. v. Apple Inc.](https://www.courtlistener.com/docket/69480492/ls-cable-system-ltd-v-apple-inc/) | Apple |  |
 | 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: ZapFraud Inc. v. Google LLC](https://www.courtlistener.com/docket/73643932/zapfraud-inc-v-google-llc/) | Alphabet / Google |  |
 | 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wildseed Mobile LLC v. Google LLC](https://www.courtlistener.com/docket/64932344/wildseed-mobile-llc-v-google-llc/) | Alphabet / Google |  |
 | 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Palomino v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75181411/palomino-v-amazoncom-services-llc/) | Amazon / AWS |  |
@@ -219,10 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Marcos Ramos v. Amazon.com, Inc.](https://www.courtlistener.com/docket/68138878/marcos-ramos-v-amazoncom-inc/) | Amazon / AWS |  |
 | 2026-11-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ceiva Opco, LLC v. Amazon.com, Inc.](https://www.courtlistener.com/docket/63259207/ceiva-opco-llc-v-amazoncom-inc/) | Amazon / AWS |  |
 | 2026-11-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Flynn v. Amazon.com, Inc.](https://www.courtlistener.com/docket/75138025/flynn-v-amazoncom-inc/) | Amazon / AWS |  |
-| 2026-11-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Szymborski v. Amazon.com NV Investment Holdings, LLC](https://www.courtlistener.com/docket/72365314/szymborski-v-amazoncom-nv-investment-holdings-llc/) | Amazon / AWS |  |
-| 2026-11-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Lorenzo v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75129310/lorenzo-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-11-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ice v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74645007/ice-v-amazoncom-services-llc/) | Amazon / AWS |  |
 
-_104 older rows omitted here; all are in `ledger/`._
+_107 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

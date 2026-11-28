@@ -14,14 +14,15 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (121)
+## Records first seen in the last 30 days (124)
 
-By kind: regulatory-filing 51, lobbying-disclosure 51, regulator-notice 13, regulator-statement 2, oversight-report 2, court-record 1, government-award 1
+By kind: regulatory-filing 51, lobbying-disclosure 51, regulator-notice 15, regulator-statement 3, oversight-report 2, court-record 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-11-27 | European Commission | [Commission prepares for temporary flexibility for plug-in hybrid electric vehicles](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2604) |  |  |
 | 2026-11-27 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Applied Digital Corp. (APLD) 8-K filed 2026-11-27 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/1144879/000114487926000069/0001144879-26-000069-index.htm) |  |  |
 | 2026-11-25 | Federal Register (Health and Human Services Department, Centers for Medicare & Medicaid Services) | [Proposed Rule: Medicare Program; Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Programs of All-Inclusive Care for the Elderly](https://www.federalregister.gov/documents/2026/11/25/2026-23960/medicare-program-contract-year-2028-policy-and-technical-changes-to-the-medicare-advantage-program) |  | rulemaking |
 | 2026-11-25 | Federal Register (Federal Communications Commission) | [Rule: Auction of Flexible-Use Licenses in the Upper C-Band for Next-Generation Wireless Services; Notice and Filing Requirements, Minimum Opening Bids, Upfront Payments, and Other Procedures for Auction 115; Bidding Scheduled To Begin April 27, 2027](https://www.federalregister.gov/documents/2026/11/25/2026-24013/auction-of-flexible-use-licenses-in-the-upper-c-band-for-next-generation-wireless-services-notice) |  |  |
@@ -143,5 +144,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-10-14 | U.S. Lobbying Disclosure Act filings (LDA.gov) | [Lobbying: GOOGLE CLIENT SERVICES LLC — 3rd Quarter - Report 2026, registrant PACESETTER STRATEGIES FORMERLY KNOWN AS K. BLACK STRATEGIES LLC](https://lda.gov/filings/public/filing/49c1260f-f13d-4c45-ae8c-7cb08f98e212/print/) | Alphabet / Google |  |
 | 2026-10-14 | U.S. Lobbying Disclosure Act filings (LDA.gov) | [Lobbying: META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES — 3rd Quarter - Report 2026, registrant VENABLE LLP, reported $40,000](https://lda.gov/filings/public/filing/ee37be48-d106-4f12-b7cb-ee2204c82e2b/print/) | Meta Platforms |  |
 | 2026-10-01 | USAspending.gov (U.S. Treasury) | [Federal contract: Department of Justice to AMAZON WEB SERVICES, INC., $3,000,000 (award 15DDHQ26F00000866)](https://www.usaspending.gov/award/CONT_AWD_15DDHQ26F00000866_1524_15JPSS21A00000237_1501) | Amazon / AWS |  |
+| 2026-11-30 | Federal Register (Federal Communications Commission) | [Notice: Information Collection Being Reviewed by the Federal Communications Commission](https://www.federalregister.gov/documents/2026/11/30/2026-24280/information-collection-being-reviewed-by-the-federal-communications-commission) |  |  |
+| 2026-11-30 | Federal Register (Federal Communications Commission) | [Notice: Information Collection Being Submitted for Review and Approval to Office of Management and Budget](https://www.federalregister.gov/documents/2026/11/30/2026-24277/information-collection-being-submitted-for-review-and-approval-to-office-of-management-and-budget) |  |  |
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
