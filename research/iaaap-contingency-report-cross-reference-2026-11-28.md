@@ -21,3 +21,14 @@ Sources:
 - https://response.epa.gov/site/doc_list.aspx?site_id=17211
 - https://www.epa.gov/IowaData
 - https://www.epa.gov/newsreleases/new-lab-results-epa-provides-public-update-latest-sample-results-regarding-armys
+
+## 2026-11-29: Regulatory history and permit-specific requirements
+
+- EPA’s 4 April 2006 final rule redesignated 40 CFR § 264.56(j) as (i), effective 4 May 2006 (71 FR 16903, amendment 10). EPA’s 27 November 2026 proposal (91 FR 76884, section V.B) would update the leftover references in both § 264.73(b)(4) and § 264.77(a). Comments close 28 December 2026. This is a proposed text correction, not a final amendment or a determination about Iowa.
+- Emergency permit IV.L.2 requires the treatment contingency plan to be activated and implemented when treatment is conducted. That requirement establishes neither actual activation nor that a qualifying incident occurred. IV.L.6 has a separate five-day written reporting provision. The 10 December checkpoint for the general § 264.56(i) provision remains conditional, and no filing has been verified.
+- Permit II.N sets a minimum of **five years from the effective date** for the emergency-permit operating record, with extension during unresolved enforcement. The three-year general rule discussed above is not the emergency permit’s retention period. For an administrative records check, separate the Army’s operating record from EPA Region 7’s intake or receipt records. No request submitted.
+
+Sources:
+- 2006 final rule: https://archive.epa.gov/epawaste/laws-regs/web/pdf/fr213.pdf#page=43
+- 2026 proposed rule: https://www.federalregister.gov/d/2026-24084
+- Iowa emergency permit, conditions II.N and IV.L: https://www.epa.gov/system/files/documents/2026-11/iaaap-emergency-permit-for-treatment-and-storage-final_redacted.pdf
