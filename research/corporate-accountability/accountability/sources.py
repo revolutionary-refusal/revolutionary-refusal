@@ -114,6 +114,14 @@ def sec_submissions(ctx: Context) -> list[dict]:
     return out
 
 
+def fulltext_forms(forms: str) -> str:
+    """EDGAR full-text search ANDs an amendment form ("D/A") with the root-form filter, so "D,D/A"
+    matches nothing. Root forms already include their amendments; drop "X/A" when "X" is listed."""
+    parts = [f.strip() for f in forms.split(",") if f.strip()]
+    roots = {f for f in parts if not f.endswith("/A")}
+    return ",".join(f for f in parts if not (f.endswith("/A") and f[:-2] in roots))
+
+
 def sec_fulltext(ctx: Context) -> list[dict]:
     """Watched names appearing in OTHER companies' filings (investors, partners, suppliers)."""
     _require_sec_contact()
@@ -122,7 +130,7 @@ def sec_fulltext(ctx: Context) -> list[dict]:
     cik_to_ent = {str(int(e["cik"])): e["id"] for e in ctx.entities if e.get("cik")}
     out = []
     for q in ctx.sources["sec_fulltext"]:
-        params = urllib.parse.urlencode({"q": q["q"], "forms": q["forms"], "dateRange": "custom",
+        params = urllib.parse.urlencode({"q": q["q"], "forms": fulltext_forms(q["forms"]), "dateRange": "custom",
                                          "startdt": start, "enddt": end})
         data = fetch_json(f"https://efts.sec.gov/LATEST/search-index?{params}")
         named = set(ctx.matcher.entities_in(q["q"]))

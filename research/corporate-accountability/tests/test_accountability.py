@@ -177,6 +177,24 @@ class TestAdaptersOffline(unittest.TestCase):
         self.assertIn("equifax", first[0]["entities"])
         self.assertEqual(first[0]["source_class"], "complaint-database")
 
+    def test_fulltext_forms_drop_redundant_amendments(self):
+        # Observed 2026-11-29: forms=D,D/A returned 0 hits while forms=D returned the OpenAI SPV Form D.
+        self.assertEqual(sources.fulltext_forms("D,D/A"), "D")
+        self.assertEqual(sources.fulltext_forms("10-K,10-Q,8-K,S-1,424B4"), "10-K,10-Q,8-K,S-1,424B4")
+        self.assertEqual(sources.fulltext_forms("S-4/A"), "S-4/A")
+        for q in SOURCES["sec_fulltext"]:
+            sent = sources.fulltext_forms(q["forms"]).split(",")
+            self.assertFalse(any(f.endswith("/A") and f[:-2] in sent for f in sent), q)
+
+    def test_fulltext_sends_cleaned_forms(self):
+        seen = []
+        c = ctx()
+        c.sources = dict(SOURCES, sec_fulltext=[{"division": "D3", "q": "\"OpenAI\"", "forms": "D,D/A"}])
+        with mock.patch.object(sources, "CONTACT", "test@example.org"), \
+                mock.patch.object(sources, "fetch_json", side_effect=lambda u: seen.append(u) or {"hits": {"hits": []}}):
+            sources.sec_fulltext(c)
+        self.assertIn("forms=D&", seen[0])
+
     def test_rss_parsing_and_lookback(self):
         body = (FIX / "feed.xml").read_bytes()
         c = ctx()
