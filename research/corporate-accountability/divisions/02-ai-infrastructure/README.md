@@ -14,16 +14,20 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (660)
+## Records first seen in the last 30 days (664)
 
-By kind: court-record 264, regulatory-filing 235, company-statement 83, government-award 60, regulator-notice 9, oversight-report 4, lobbying-disclosure 4, regulator-statement 1
+By kind: court-record 268, regulatory-filing 235, company-statement 83, government-award 60, regulator-notice 9, oversight-report 4, lobbying-disclosure 4, regulator-statement 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-11-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Academia Sinica v. Microsoft Corporation](https://www.courtlistener.com/docket/73346866/academia-sinica-v-microsoft-corporation/) | Microsoft |  |
+| 2026-11-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sandpiper CDN, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/74262795/sandpiper-cdn-llc-v-microsoft-corporation/) | Microsoft |  |
+| 2026-11-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Dayal Family LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/74775710/dayal-family-llc-v-microsoft-corporation/) | Microsoft |  |
 | 2026-11-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rodriguez v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75072950/rodriguez-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-11-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ligeri v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73697335/ligeri-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Summit Academy - Toledo v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75179851/summit-academy-toledo-v-meta-platforms-inc-formerly-known-as/) | Meta Platforms |  |
 | 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Pandora Marketing, LLC, Liquidation Trust v. Google LLC](https://www.courtlistener.com/docket/72205628/pandora-marketing-llc-liquidation-trust-v-google-llc/) | Alphabet / Google |  |
 | 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: ZapFraud Inc. v. Google LLC](https://www.courtlistener.com/docket/73643932/zapfraud-inc-v-google-llc/) | Alphabet / Google |  |
 | 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wildseed Mobile LLC v. Google LLC](https://www.courtlistener.com/docket/64932344/wildseed-mobile-llc-v-google-llc/) | Alphabet / Google |  |
@@ -218,11 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-23 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Zscaler, Inc. (ZS) 8-K filed 2026-11-23 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1713683/000119312526471211/0001193125-26-471211-index.htm) |  |  |
 | 2026-11-23 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [CrowdStrike Holdings, Inc. (CRWD) 8-K filed 2026-11-23 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1535527/000110465926130785/0001104659-26-130785-index.htm) |  |  |
 | 2026-11-23 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [ALTA EQUIPMENT GROUP INC. (ALTG, ALTG-PA) 8-K filed 2026-11-23 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1759824/000119312526472368/0001193125-26-472368-index.htm) |  |  |
-| 2026-11-23 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [EagleRock Land, LLC (EROK) 8-K filed 2026-11-23 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2104882/000119312526472614/0001193125-26-472614-index.htm) |  |  |
-| 2026-11-23 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Texas Pacific Land Corp (TPL) 8-K filed 2026-11-23 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1811074/000119312526472518/0001193125-26-472518-index.htm) |  |  |
-| 2026-11-23 | Federal Register (Labor Department, Wage and Hour Division) | [Rule: Employee or Independent Contractor Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act](https://www.federalregister.gov/documents/2026/11/23/2026-23777/employee-or-independent-contractor-status-under-the-fair-labor-standards-act-family-and-medical) |  |  |
-| 2026-11-23 | OpenAI | [OpenAI and Cisco introduce Shirudo](https://openai.com/index/introducing-shirudo) | OpenAI |  |
 
-_460 older rows omitted here; all are in `ledger/`._
+_464 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

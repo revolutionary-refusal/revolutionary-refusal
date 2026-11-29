@@ -14,9 +14,9 @@
 
 SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (105)
+## Records first seen in the last 30 days (107)
 
-By kind: regulatory-filing 60, regulator-notice 21, lobbying-disclosure 15, regulator-statement 8, complaint-database 1
+By kind: regulatory-filing 62, regulator-notice 21, lobbying-disclosure 15, regulator-statement 8, complaint-database 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
@@ -64,10 +64,12 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-13 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [TPG Private Equity Opportunities, L.P. 10-Q filed 2026-11-13 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/2050260/000205026026000063/0002050260-26-000063-index.htm) | Anthropic, PBC |  |
 | 2026-11-13 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Diameter Credit Co 10-Q filed 2026-11-13 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/1916099/000119312526460319/0001193125-26-460319-index.htm) |  |  |
 | 2026-11-13 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company; Correction](https://www.federalregister.gov/documents/2026/11/13/2026-23147/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company-correction) |  |  |
+| 2026-11-12 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [OPENAI SPV D filed 2026-11-12 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/2155110/000215511026000001/0002155110-26-000001-index.htm) | OpenAI |  |
 | 2026-11-12 | U.S. Securities and Exchange Commission (EDGAR) | [Apollo Global Management, Inc. filed 8-K (Item 7.01: Regulation FD disclosure)](https://www.sec.gov/Archives/edgar/data/1858681/000185868126000070/apo-20261112.htm) | Apollo Global Management |  |
 | 2026-11-12 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Blackstone Private Equity Strategies Fund L.P. 10-Q filed 2026-11-12 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1930054/000193005426000038/0001930054-26-000038-index.htm) | Anthropic, PBC, Blackstone |  |
 | 2026-11-12 | Federal Register (Federal Reserve System) | [Rule: Federal Reserve Bank Capital Stock](https://www.federalregister.gov/documents/2026/11/12/2026-23060/federal-reserve-bank-capital-stock) |  |  |
 | 2026-11-12 | U.S. Federal Reserve Board | [Federal Reserve Board issues enforcement action with former employee of United Community Bank](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm) |  |  |
+| 2026-11-09 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [ANTHROPIC SPV D filed 2026-11-09 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/2154504/000215450426000001/0002154504-26-000001-index.htm) | Anthropic, PBC |  |
 | 2026-11-09 | U.S. Securities and Exchange Commission (EDGAR) | [BERKSHIRE HATHAWAY INC filed 8-K (Item 2.02; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/brka-20261107.htm) | Berkshire Hathaway |  |
 | 2026-11-09 | U.S. Securities and Exchange Commission (EDGAR) | [BERKSHIRE HATHAWAY INC filed 10-Q](https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm) | Berkshire Hathaway |  |
 | 2026-11-09 | U.S. Securities and Exchange Commission (EDGAR) | [KKR & Co. Inc. filed 10-Q](https://www.sec.gov/Archives/edgar/data/1404912/000140491226000034/kkr-20260930.htm) | KKR |  |

@@ -14,16 +14,20 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (496)
+## Records first seen in the last 30 days (500)
 
-By kind: court-record 266, regulatory-filing 96, regulator-statement 93, lobbying-disclosure 24, regulator-notice 14, oversight-report 3
+By kind: court-record 270, regulatory-filing 96, regulator-statement 93, lobbying-disclosure 24, regulator-notice 14, oversight-report 3
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-11-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Academia Sinica v. Microsoft Corporation](https://www.courtlistener.com/docket/73346866/academia-sinica-v-microsoft-corporation/) | Microsoft |  |
+| 2026-11-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sandpiper CDN, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/74262795/sandpiper-cdn-llc-v-microsoft-corporation/) | Microsoft |  |
+| 2026-11-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Dayal Family LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/74775710/dayal-family-llc-v-microsoft-corporation/) | Microsoft |  |
 | 2026-11-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rodriguez v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75072950/rodriguez-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-11-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ligeri v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73697335/ligeri-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Summit Academy - Toledo v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75179851/summit-academy-toledo-v-meta-platforms-inc-formerly-known-as/) | Meta Platforms |  |
 | 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Pandora Marketing, LLC, Liquidation Trust v. Google LLC](https://www.courtlistener.com/docket/72205628/pandora-marketing-llc-liquidation-trust-v-google-llc/) | Alphabet / Google |  |
 | 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: LS Cable & System Ltd. v. Apple Inc.](https://www.courtlistener.com/docket/69480492/ls-cable-system-ltd-v-apple-inc/) | Apple |  |
 | 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: ZapFraud Inc. v. Google LLC](https://www.courtlistener.com/docket/73643932/zapfraud-inc-v-google-llc/) | Alphabet / Google |  |
@@ -218,11 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Gardner v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/71570495/gardner-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-11-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ramos v. Amazon.Com Services LLC](https://www.courtlistener.com/docket/74696720/ramos-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-11-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Apostolik v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74768093/apostolik-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-11-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: PandaVida, Inc v. Amazon.Com Services LLC](https://www.courtlistener.com/docket/70943428/pandavida-inc-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-11-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Santiago v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/75165650/santiago-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-11-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: NELSON v. AMAZON.COM, INC.](https://www.courtlistener.com/docket/71275675/nelson-v-amazoncom-inc/) | Amazon / AWS |  |
-| 2026-11-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: GateGuard, Inc. v. Amazon.com Inc.](https://www.courtlistener.com/docket/60872153/gateguard-inc-v-amazoncom-inc/) | Amazon / AWS |  |
 
-_296 older rows omitted here; all are in `ledger/`._
+_300 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

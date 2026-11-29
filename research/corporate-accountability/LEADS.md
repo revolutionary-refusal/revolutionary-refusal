@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-11-28T23:41:53+00:00 UTC / 2026-11-29 01:41 Asia/Jerusalem.
+Generated 2026-11-29T08:57:36+00:00 UTC / 2026-11-29 10:57 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 5, R2 314, R3 18, R4 101, R5 39, R6 21, R7 12
+Leads by rule: R1 5, R2 318, R3 18, R4 103, R5 39, R6 21, R7 12
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -59,6 +59,9 @@ Leads by rule: R1 5, R2 314, R3 18, R4 101, R5 39, R6 21, R7 12
 | 3 | R5 | 2021-06-14 | Amazon / AWS | [Federal contract: General Services Administration to AMAZON WEB SERVICES, INC., $104,554,319 (award 47QDCB21F0015)](https://www.usaspending.gov/award/CONT_AWD_47QDCB21F0015_4732_47QTCA19D000C_4732) |  |
 | 2 | R2 | 2026-11-28 | Amazon / AWS | [Federal case: Ligeri v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73697335/ligeri-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-11-28 | Amazon / AWS | [Federal case: Rodriguez v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75072950/rodriguez-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-11-28 | Microsoft | [Federal case: Academia Sinica v. Microsoft Corporation](https://www.courtlistener.com/docket/73346866/academia-sinica-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-11-28 | Microsoft | [Federal case: Sandpiper CDN, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/74262795/sandpiper-cdn-llc-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-11-28 | Microsoft | [Federal case: Dayal Family LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/74775710/dayal-family-llc-v-microsoft-corporation/) |  |
 | 2 | R2 | 2026-11-27 | Alphabet / Google | [Federal case: Gendron v. Google LLC](https://www.courtlistener.com/docket/72533900/gendron-v-google-llc/) |  |
 | 2 | R2 | 2026-11-27 | Amazon / AWS | [Federal case: Alan Dale Dickinson v. Amazon.com, Inc.](https://www.courtlistener.com/docket/74907514/alan-dale-dickinson-v-amazoncom-inc/) |  |
 | 2 | R2 | 2026-11-27 | Meta Platforms | [Federal case: MAZIE v. META PLATFORMS, INC.](https://www.courtlistener.com/docket/73420534/mazie-v-meta-platforms-inc/) |  |
@@ -85,6 +88,7 @@ Leads by rule: R1 5, R2 314, R3 18, R4 101, R5 39, R6 21, R7 12
 | 2 | R2 | 2026-11-27 | Apple | [Federal case: Stanfield v. Apple Inc.](https://www.courtlistener.com/docket/73332621/stanfield-v-apple-inc/) |  |
 | 2 | R2 | 2026-11-27 | Alphabet / Google | [Federal case: Pandora Marketing, LLC, Liquidation Trust v. Google LLC](https://www.courtlistener.com/docket/72205628/pandora-marketing-llc-liquidation-trust-v-google-llc/) |  |
 | 2 | R2 | 2026-11-27 | Apple | [Federal case: LS Cable & System Ltd. v. Apple Inc.](https://www.courtlistener.com/docket/69480492/ls-cable-system-ltd-v-apple-inc/) |  |
+| 2 | R2 | 2026-11-27 | Meta Platforms | [Federal case: Summit Academy - Toledo v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75179851/summit-academy-toledo-v-meta-platforms-inc-formerly-known-as/) |  |
 | 2 | R2 | 2026-11-26 | Amazon / AWS | [Federal case: Fullybright v. Amazon.com Inc](https://www.courtlistener.com/docket/71020697/fullybright-v-amazoncom-inc/) |  |
 | 2 | R2 | 2026-11-26 | Meta Platforms | [Federal case: Barnesville Exempted Village School District v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75179813/barnesville-exempted-village-school-district-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-11-26 | Meta Platforms | [Federal case: Stamford Public Schools v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75179816/stamford-public-schools-v-meta-platforms-inc-formerly-known-as/) |  |
@@ -314,7 +318,3 @@ Leads by rule: R1 5, R2 314, R3 18, R4 101, R5 39, R6 21, R7 12
 | 2 | R2 | 2026-11-23 | Alphabet / Google | [Federal case: Google LLC v. Bonta](https://www.courtlistener.com/docket/71912611/google-llc-v-bonta/) |  |
 | 2 | R2 | 2026-11-23 | Alphabet / Google | [Federal case: Cypresswood Solutions, LLC v. Google LLC](https://www.courtlistener.com/docket/73671261/cypresswood-solutions-llc-v-google-llc/) |  |
 | 2 | R2 | 2026-11-23 | Alphabet / Google | [Federal case: NOVACLOUD LICENSING LLC v. GOOGLE LLC](https://www.courtlistener.com/docket/72222767/novacloud-licensing-llc-v-google-llc/) |  |
-| 2 | R2 | 2026-11-23 | Alphabet / Google | [Federal case: Hall v. Google LLC](https://www.courtlistener.com/docket/68112818/hall-v-google-llc/) |  |
-| 2 | R2 | 2026-11-23 | Alphabet / Google | [Federal case: Doe v. Google LLC](https://www.courtlistener.com/docket/75074351/2/) |  |
-| 2 | R2 | 2026-11-23 | Alphabet / Google | [Federal case: In re Google Cloud Contact Center AI Privacy Litigation](https://www.courtlistener.com/docket/67907531/in-re-google-cloud-contact-center-ai-privacy-litigation/) |  |
-| 2 | R2 | 2026-11-23 | Amazon / AWS | [Federal case: Federal Trade Commission v. Amazon.com Inc](https://www.courtlistener.com/docket/67828404/federal-trade-commission-v-amazoncom-inc/) |  |
