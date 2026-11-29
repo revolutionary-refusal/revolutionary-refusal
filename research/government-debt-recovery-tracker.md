@@ -195,3 +195,24 @@ Entity reconciliation: indexed DOJ extract named Firewater Investigations, LLC; 
 R-005: DOJ expressly reports the $195,000 penalty was paid and a DEA compliance agreement entered. This is a penalty, not restitution or recovery of a subsidy. No liability determination; exact receipt date and signed agreement not independently verified. Source: https://www.justice.gov/usao-wdmi/pr/2026_1124_Gull_Pointe_Pharmacy_Settlement_PR
 
 Responsibility / follow-up: DOE contracting office and OIG for cost reimbursement and investigation; SBA for loan-forgiveness records; DOJ financial litigation for settlement agreements, correct legal names, due dates and receipt credits. DEA for the pharmacy compliance agreement. Do not add these amounts as a single recovery. No substantiated link to CUFI or UDP. Backlog: contractor legal identity and receipt reconciliation advanced; signed agreements, receipts, contract IDs and PPP loan IDs pending. No requests submitted.
+
+
+## 2026-11-28 — Hunters Point: confirmed historical receipts reconciled to recent SEC filing
+
+| ID | Obligor | Creditor | Legal basis | Agreed amount | Actual recovered (gross) | Outstanding principal | Payment period |
+| --- | --- | --- | --- | ---: | ---: | ---: | --- |
+| R-006 | Tetra Tech EC, Inc. | United States, on behalf of Navy | Civil FCA settlement, N.D. Cal. 3:13-cv-3835 | $57,000,000 | $57,000,000 | $0 for covered settlement | FY2025 Q2 |
+| R-007 | Tetra Tech EC, Inc. | United States | CERCLA response-cost settlement, same litigation | $40,000,000 | $40,000,000 | $0 for covered settlement | FY2025 Q4 |
+
+PROVEN: DOJ release of 2026-08-24 explicitly confirms both receipts, with CERCLA decree entered 2025-07-02. Tetra Tech Inc. 8-K documents agreement dated 2025-01-17; 10-Q confirms the individual payment periods; 10-K filed 2026-11-17 (period ended 2026-09-27) corroborates payment and release of covered claims. Combined gross historical payments $97,000,000, not a new 2026 receipt. The approximately $11,970,000 relator allocation (21% of FCA settlement) is included in the $57m; gross less that allocation is approximately $85,030,000 across both settlements, not a verified net Treasury deposit. The FY2025 $115m accounting charge includes $18m beyond the two settlements; do not add the charge to collections.
+
+The recent 10-K reports $16.5m remaining estimated legal liability and approximately $980m compensatory damages sought by two private developers, plus unspecified punitive damages. The parent, subsidiary and Navy are defendants; trial scheduled 2027-01-11 per filing. Neither the accrual nor demand is an adjudicated public debt. Company disputes the demands; settlement contains no admission and DOJ states no determination of liability for settled allegations. No linkage established to CUFI, UDP or IAAAP.
+
+Primary sources:
+- DOJ: https://www.justice.gov/opa/pr/tetra-tech-ec-inc-agrees-pay-57m-settle-false-claims-act-allegations-falsifying-soil-test
+- SEC 8-K: https://www.sec.gov/Archives/edgar/data/831641/000110465925004551/tm253630d1_8k.htm
+- SEC quarterly disclosure: https://www.sec.gov/Archives/edgar/data/831641/000083164126000011/R25.htm
+- SEC 10-K, note 17: https://www.sec.gov/Archives/edgar/data/831641/000083164126000024/ttek-20260927.htm
+- SEC filing date: https://www.sec.gov/Archives/edgar/data/831641/000083164126000024/0000831641-26-000024-index.htm
+
+QA / backlog: date of DOJ announcement is not payment date; counterparty reporting and SEC disclosures corroborate without separate bank records. Exact receipt dates, relator disbursement, net government retention, insurance recovery and signed court instruments remain UNVERIFIED. No suspected misconduct beyond expressly attributed allegations. DOJ financial litigation and Navy accounting records would establish receipt allocation; court docket would establish current trial schedule. Completed source and arithmetic reconciliation; no requests submitted.
