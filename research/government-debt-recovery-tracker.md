@@ -216,3 +216,15 @@ Primary sources:
 - SEC filing date: https://www.sec.gov/Archives/edgar/data/831641/000083164126000024/0000831641-26-000024-index.htm
 
 QA / backlog: date of DOJ announcement is not payment date; counterparty reporting and SEC disclosures corroborate without separate bank records. Exact receipt dates, relator disbursement, net government retention, insurance recovery and signed court instruments remain UNVERIFIED. No suspected misconduct beyond expressly attributed allegations. DOJ financial litigation and Navy accounting records would establish receipt allocation; court docket would establish current trial schedule. Completed source and arithmetic reconciliation; no requests submitted.
+
+## 2026-11-29: Hunters Point court orders and receipt trail
+
+- **R-006, FCA.** The 12 August 2026 signed order (ECF 540, N.D. Cal. 3:13-cv-03835-JD) approves $57 million in principal plus interest. It awards the relators 21% of the $51.87 million soil allocation and the $5.13 million building allocation, including 21% of any interest paid on each. The $11.97 million above is the principal-based share, not a verified disbursement. The $85.03 million combined remainder above likewise uses principal only and is not a receipt or net-retention figure. The order directs the U.S. to pay through counsel within 21 days, subject to an extension request; actual disbursement, date, and interest remain unverified.
+- **R-007, CERCLA.** ECF 509 identifies the entered decree (ECF 503) and excludes the $40 million from the relator share. The DOJ-hosted lodged version (ECF 453-1, paragraphs 5–8) directs principal plus interest through the U.S. Attorney’s Financial Litigation Unit into the Navy Base Realignment and Closure account, with notice to both Navy and DOJ. Verify the entered text for final terms. The missing records are the case-linked collection receipt, both agencies’ payment notices, and the Navy ledger posting showing date, principal, and interest. No posting or subsequent use of the funds verified.
+- **Payment periods.** Tetra Tech’s FY2025 10-K separately assigns the $57 million principal payment to fiscal Q2 and the $40 million principal payment to fiscal Q4. These are historical periods; exact dates and interest-inclusive amounts are still open. No records request submitted.
+
+Sources:
+- ECF 540: https://docs.justia.com/cases/federal/district-courts/california/candce/3:2013cv03835/269316/540
+- ECF 509: https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_13-cv-03835/pdf/USCOURTS-cand-3_13-cv-03835-6.pdf
+- Lodged decree: https://www.justice.gov/enrd/media/1385411/dl?inline=#page=7
+- FY2025 10-K: https://www.sec.gov/Archives/edgar/data/831641/000083164125000032/R28.htm
