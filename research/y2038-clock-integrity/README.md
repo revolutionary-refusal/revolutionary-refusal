@@ -97,3 +97,5 @@ Use a short report for routine runs: timestamp, sources, actual discrepancy, rol
 
 - 330 — 29 November 2026, 13:51:11–13:51:24 UTC: [JSON](observations/clock_integrity_observation_330.json) and [SHA-256](observations/clock_integrity_observation_330.json.sha256). Both read back byte-for-byte; observation 329 checksum matched. Six-hour AbsoluteTime conversion discrepancy reproduced; native UnixTime within host bracket; physical drift not established.
 - 331 — 29 November 2026, 14:43:44–14:43:55 UTC: [JSON](observations/clock_integrity_observation_331.json) and [SHA-256](observations/clock_integrity_observation_331.json.sha256). Both read back and verified. UTC DateList and fixed-epoch subtraction six hours behind; native UnixTime and explicit UTC within host bracket.
+
+- 332 — 29 November 2026, 15:49:09–15:49:24 UTC: [JSON](observations/clock_integrity_observation_332.json) and [SHA-256](observations/clock_integrity_observation_332.json.sha256). Both read back and verified; previous file and payload hash matched. UTC DateString and native UnixTime within host bracket; UTC DateList and fixed-epoch subtraction six hours behind. Physical drift not established.
