@@ -14,14 +14,15 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (124)
+## Records first seen in the last 30 days (125)
 
-By kind: regulatory-filing 51, lobbying-disclosure 51, regulator-notice 15, regulator-statement 3, oversight-report 2, court-record 1, government-award 1
+By kind: regulatory-filing 51, lobbying-disclosure 51, regulator-notice 15, oversight-report 3, regulator-statement 3, court-record 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-11-30 | U.S. Government Accountability Office | [DOE Workforce: Deferred Resignation Program Accounted for At Least $235 Million in Administrative Leave in 2025](https://www.gao.gov/products/gao-27-109239) |  |  |
 | 2026-11-27 | European Commission | [Commission prepares for temporary flexibility for plug-in hybrid electric vehicles](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2604) |  |  |
 | 2026-11-27 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Applied Digital Corp. (APLD) 8-K filed 2026-11-27 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/1144879/000114487926000069/0001144879-26-000069-index.htm) |  |  |
 | 2026-11-25 | Federal Register (Health and Human Services Department, Centers for Medicare & Medicaid Services) | [Proposed Rule: Medicare Program; Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Programs of All-Inclusive Care for the Elderly](https://www.federalregister.gov/documents/2026/11/25/2026-23960/medicare-program-contract-year-2028-policy-and-technical-changes-to-the-medicare-advantage-program) |  | rulemaking |

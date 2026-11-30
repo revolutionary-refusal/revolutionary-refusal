@@ -14,14 +14,16 @@
 
 SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (107)
+## Records first seen in the last 30 days (109)
 
-By kind: regulatory-filing 62, regulator-notice 21, lobbying-disclosure 15, regulator-statement 8, complaint-database 1
+By kind: regulatory-filing 64, regulator-notice 21, lobbying-disclosure 15, regulator-statement 8, complaint-database 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [AUGUREY VENTURES QP FUND, LLC - SERIES ANTHROPIC SP-6 D filed 2026-11-30 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/2167258/000216725826000001/0002167258-26-000001-index.htm) | Anthropic, PBC |  |
+| 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Core Scientific, Inc./tx (CORZ, CORZR, CORZW, CORZZ) 8-K filed 2026-11-30 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/0001839341-26-000033-index.htm) |  |  |
 | 2026-11-27 | U.S. Securities and Exchange Commission (EDGAR) | [CITIGROUP INC filed 8-K (Item 9.01)](https://www.sec.gov/Archives/edgar/data/831001/000119312526480258/d227861d8k.htm) | Citigroup |  |
 | 2026-11-25 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Morningstar, Inc. (MORN) 8-K filed 2026-11-25 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/1289419/000128941926000058/0001289419-26-000058-index.htm) |  |  |
 | 2026-11-25 | U.S. Lobbying Disclosure Act filings (LDA.gov) | [Lobbying: META PLATFORMS INC (FORMERLY FACEBOOK INC AND VARIOUS SUBSIDIARIES — 2nd Quarter - Amendment 2026, registrant HOLLIER & ASSOCIATES, reported $22,500](https://lda.gov/filings/public/filing/6c4a1fff-30ba-4089-a165-42109baab848/print/) | Meta Platforms |  |
