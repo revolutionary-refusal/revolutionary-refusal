@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-11-29T15:36:38+00:00 UTC / 2026-11-29 17:36 Asia/Jerusalem.
+Generated 2026-11-30T00:19:30+00:00 UTC / 2026-11-30 02:19 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 5, R2 318, R3 18, R4 103, R5 39, R6 21, R7 12
+Leads by rule: R1 5, R2 320, R3 18, R4 103, R5 39, R6 21, R7 12
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -57,6 +57,8 @@ Leads by rule: R1 5, R2 318, R3 18, R4 103, R5 39, R6 21, R7 12
 | 3 | R5 | 2025-01-31 | Oracle | [Federal contract: Department of Agriculture to ORACLE AMERICA, INC., $27,450,515 (award 12314425F0071)](https://www.usaspending.gov/award/CONT_AWD_12314425F0071_1205_12314424G0070_1205) |  |
 | 3 | R5 | 2024-07-17 | Microsoft | [Federal contract: Department of Agriculture to MICROSOFT CORPORATION, $114,888,285 (award 12314424F0350)](https://www.usaspending.gov/award/CONT_AWD_12314424F0350_1205_12314424G0011_1205) |  |
 | 3 | R5 | 2021-06-14 | Amazon / AWS | [Federal contract: General Services Administration to AMAZON WEB SERVICES, INC., $104,554,319 (award 47QDCB21F0015)](https://www.usaspending.gov/award/CONT_AWD_47QDCB21F0015_4732_47QTCA19D000C_4732) |  |
+| 2 | R2 | 2026-11-29 | Alphabet / Google | [Federal case: Parmar v. Google LLC](https://www.courtlistener.com/docket/74726352/parmar-v-google-llc/) |  |
+| 2 | R2 | 2026-11-29 | Meta Platforms | [Federal case: Stonelake v. Meta Platforms Inc](https://www.courtlistener.com/docket/69747324/stonelake-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-11-28 | Amazon / AWS | [Federal case: Ligeri v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73697335/ligeri-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-11-28 | Amazon / AWS | [Federal case: Rodriguez v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75072950/rodriguez-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-11-28 | Microsoft | [Federal case: Academia Sinica v. Microsoft Corporation](https://www.courtlistener.com/docket/73346866/academia-sinica-v-microsoft-corporation/) |  |
@@ -316,5 +318,3 @@ Leads by rule: R1 5, R2 318, R3 18, R4 103, R5 39, R6 21, R7 12
 | 2 | R2 | 2026-11-23 | Alphabet / Google | [Federal case: CardWare Inc. v. Google LLC](https://www.courtlistener.com/docket/69340523/cardware-inc-v-google-llc/) |  |
 | 2 | R2 | 2026-11-23 | Alphabet / Google | [Federal case: Athena Security, LLP v. Google LLC](https://www.courtlistener.com/docket/73217810/athena-security-llp-v-google-llc/) |  |
 | 2 | R2 | 2026-11-23 | Alphabet / Google | [Federal case: Google LLC v. Bonta](https://www.courtlistener.com/docket/71912611/google-llc-v-bonta/) |  |
-| 2 | R2 | 2026-11-23 | Alphabet / Google | [Federal case: Cypresswood Solutions, LLC v. Google LLC](https://www.courtlistener.com/docket/73671261/cypresswood-solutions-llc-v-google-llc/) |  |
-| 2 | R2 | 2026-11-23 | Alphabet / Google | [Federal case: NOVACLOUD LICENSING LLC v. GOOGLE LLC](https://www.courtlistener.com/docket/72222767/novacloud-licensing-llc-v-google-llc/) |  |

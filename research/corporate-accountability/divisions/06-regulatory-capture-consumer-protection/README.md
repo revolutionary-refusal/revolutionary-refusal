@@ -14,14 +14,16 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Palantir Technologies, Andreessen Horowitz
 
-## Records first seen in the last 30 days (481)
+## Records first seen in the last 30 days (483)
 
-By kind: court-record 222, lobbying-disclosure 203, regulator-statement 20, regulator-notice 18, regulatory-filing 16, oversight-report 1, complaint-database 1
+By kind: court-record 224, lobbying-disclosure 203, regulator-statement 20, regulator-notice 18, regulatory-filing 16, oversight-report 1, complaint-database 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-11-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Parmar v. Google LLC](https://www.courtlistener.com/docket/74726352/parmar-v-google-llc/) | Alphabet / Google |  |
+| 2026-11-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Stonelake v. Meta Platforms Inc](https://www.courtlistener.com/docket/69747324/stonelake-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-11-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Academia Sinica v. Microsoft Corporation](https://www.courtlistener.com/docket/73346866/academia-sinica-v-microsoft-corporation/) | Microsoft |  |
 | 2026-11-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sandpiper CDN, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/74262795/sandpiper-cdn-llc-v-microsoft-corporation/) | Microsoft |  |
 | 2026-11-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Dayal Family LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/74775710/dayal-family-llc-v-microsoft-corporation/) | Microsoft |  |
@@ -220,9 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Basbanes v. Microsoft Corporation](https://www.courtlistener.com/docket/68138737/basbanes-v-microsoft-corporation/) | Microsoft |  |
 | 2026-11-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Microsoft Corporation v. Jian](https://www.courtlistener.com/docket/75008625/microsoft-corporation-v-jian/) | Microsoft |  |
 | 2026-11-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: The New York Times Company v. Microsoft Corporation](https://www.courtlistener.com/docket/68117049/the-new-york-times-company-v-microsoft-corporation/) | Microsoft |  |
-| 2026-11-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: In Re: Microsoft Corporation Securities Litigation](https://www.courtlistener.com/docket/73481059/in-re-microsoft-corporation-securities-litigation/) | Microsoft |  |
-| 2026-11-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Cengage Learning, Inc. v. Google LLC](https://www.courtlistener.com/docket/68829106/cengage-learning-inc-v-google-llc/) | Alphabet / Google |  |
 
-_281 older rows omitted here; all are in `ledger/`._
+_283 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
