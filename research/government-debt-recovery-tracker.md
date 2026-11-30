@@ -228,3 +228,18 @@ Sources:
 - ECF 509: https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_13-cv-03835/pdf/USCOURTS-cand-3_13-cv-03835-6.pdf
 - Lodged decree: https://www.justice.gov/enrd/media/1385411/dl?inline=#page=7
 - FY2025 10-K: https://www.sec.gov/Archives/edgar/data/831641/000083164125000032/R28.htm
+
+
+## 2026-11-29 — Section 8 subsidy recovery, historical receipt newly recorded
+
+| ID | Obligor | Creditor | Legal basis | Agreed principal | Actual recovered (gross) | Outstanding settlement principal | Evidence date |
+| --- | --- | --- | --- | ---: | ---: | ---: | --- |
+| R-008 | Housing Management Resources, Inc. | United States (HUD Section 8 claims) | Civil False Claims Act settlement, N.D.N.Y. 1:23-cv-1179 | $2,500,000 | $2,500,000 | $0 on reported principal | 2026-11-06 |
+
+PROVEN: DOJ reports payment, not merely an agreement to pay. The company admitted that personnel altered or created tenant-file documentation before 2015 audits of two properties, Albert Carriere Apartments (Champlain Family Housing) and Leisure Tower. DOJ identifies 56 and 180 units respectively currently or previously covered by HUD contracts; this does not establish that all 236 units generated false claims. Relator share of $437,500 is included in the recovery (17.5%); principal remainder $2,062,500 is arithmetic only, not verified net Treasury retention. No additional recovery should be counted when the relator is paid. This is newly documented historical recovery, not a new receipt on November 29.
+
+UNVERIFIED: executed agreement, individual payment dates, original overpayment principal, allocation between properties, relator disbursement, and final government accounting. SUSPECTED: no additional misconduct alleged by this ledger. No substantiated relationship to CUFI, AIPAC or UDP. Counterevidence: DOJ reports cooperation and corrective measures; no basis to extrapolate conduct to other properties or current claims.
+
+Primary source: https://www.justice.gov/usao-ndny/pr/housing-management-resources-pays-25-million-resolve-false-claims-act-matter-involving
+
+Backlog: completed receipt classification and allocation arithmetic; public court searches did not retrieve the signed agreement. HUD OIG and DOJ financial litigation records would establish receipt allocation; no inquiry submitted.
