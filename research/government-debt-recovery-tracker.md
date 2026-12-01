@@ -243,3 +243,21 @@ UNVERIFIED: executed agreement, individual payment dates, original overpayment p
 Primary source: https://www.justice.gov/usao-ndny/pr/housing-management-resources-pays-25-million-resolve-false-claims-act-matter-involving
 
 Backlog: completed receipt classification and allocation arithmetic; public court searches did not retrieve the signed agreement. HUD OIG and DOJ financial litigation records would establish receipt allocation; no inquiry submitted.
+
+
+## 2026-11-30 — KSEA settlement: principal, interest and reimbursement controls
+
+| ID | Obligor | Creditor | Legal basis | Agreed principal | Actual recovered | Outstanding as of 2026-11-30 | Due |
+| --- | --- | --- | --- | ---: | --- | --- | --- |
+| D-026 | Karl Storz Endoscopy – America, Inc. (KSEA) | United States | Civil FCA settlement, D.N.J. 2:20-cv-08730 | $46,350,538.76 plus interest | UNKNOWN | UNKNOWN | 2026-12-30 (30 days after latest visible signature, 2026-11-30) |
+| D-027 | KSEA | Participating Medicaid states | Separate state settlement components | $6,649,461.24 plus interest | UNKNOWN | UNKNOWN | State agreements not retrieved |
+
+PROVEN: DOJ's 2026-11-30 announcement and published 18-page signed counterpart agreement, paragraphs 1–2, 13, 22 and 26. Latest visible signatures dated 2026-11-30; federal payment nominally due 2026-12-30. Principal sums to $53,000,000. Restitution component $26,500,000 ($23,175,269.38 federal + $3,324,730.62 state) is INCLUDED. Contractual annual interest 3.48% from 2025-12-05 until payment; annualized $1,844,400 on full principal, not an actual interest receipt. Federal relator share $8,750,000 plus proportionate interest is conditional on receipt and included in the settlement distribution, not a second debtor obligation. Federal principal less relator share $37,600,538.76, not verified Treasury retention. Actual receipt dates and interest calculation remain unknown.
+
+Paragraph 13 requires separate accounting of settlement, legal and related unallowable costs; no passing those costs through covered government contracts or Medicare, Medicaid, TRICARE or FEHBP claims. Within 90 days of effectiveness (nominally 2027-02-28) KSEA must identify covered previously submitted costs and seek adjustments; potential additional recoupment is unquantified, not a new debt entry. Paragraph 16 conditions joint dismissal filing on receipt. Company denies the allegations covering 2014-01-01–2019-12-31; no admission or finding of liability. No substantiated relationship to CUFI, AIPAC or UDP. SUSPECTED: no additional misconduct inferred. UNVERIFIED: state agreements, collection receipts, actual balances, recoupment amounts, docket dismissal and disbursement.
+
+Sources:
+- https://www.justice.gov/opa/pr/medical-device-company-pay-53m-resolve-false-claims-act-allegations-relating-improper
+- https://www.justice.gov/opa/media/1474691/dl
+
+Backlog: verified agreement terms and counterpart signatures visually; arithmetic reconciled. Next evidence: DOJ Civil Division receipt and dismissal docket, state Medicaid settlement schedules, HHS/DoD/OPM cost adjustment records. No inquiries or requests submitted.
