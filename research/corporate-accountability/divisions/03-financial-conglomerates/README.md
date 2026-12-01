@@ -14,14 +14,17 @@
 
 SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (109)
+## Records first seen in the last 30 days (112)
 
-By kind: regulatory-filing 64, regulator-notice 21, lobbying-disclosure 15, regulator-statement 8, complaint-database 1
+By kind: regulatory-filing 65, regulator-notice 22, lobbying-disclosure 15, regulator-statement 8, complaint-database 2
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-01 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company](https://www.federalregister.gov/documents/2026/12/01/2026-24363/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company) |  |  |
+| 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [ONE Nuclear Energy Inc. (ONEN) 8-K filed 2026-11-30 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/1846416/000149315226054663/0001493152-26-054663-index.htm) |  |  |
+| 2026-11-30 | U.S. Consumer Financial Protection Bureau, Consumer Complaint Database | [CFPB complaints received 2026-11: 616,678 total; most-named companies: Experian Information Solutions Inc. 219,011, TRANSUNION INTERMEDIATE HOLDINGS, INC. 215,900, EQUIFAX, INC. 138,743, LEXISNEXIS 2,340, BANK OF AMERICA, NATIONAL ASSOCIATION 2,006](https://www.consumerfinance.gov/data-research/consumer-complaints/search/?date_received_min=2026-11-01&date_received_max=2026-11-30&tab=Trends) | Bank of America, Citigroup, Equifax, Experian, JPMorgan Chase, TransUnion, Wells Fargo |  |
 | 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [AUGUREY VENTURES QP FUND, LLC - SERIES ANTHROPIC SP-6 D filed 2026-11-30 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/2167258/000216725826000001/0002167258-26-000001-index.htm) | Anthropic, PBC |  |
 | 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Core Scientific, Inc./tx (CORZ, CORZR, CORZW, CORZZ) 8-K filed 2026-11-30 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/0001839341-26-000033-index.htm) |  |  |
 | 2026-11-27 | U.S. Securities and Exchange Commission (EDGAR) | [CITIGROUP INC filed 8-K (Item 9.01)](https://www.sec.gov/Archives/edgar/data/831001/000119312526480258/d227861d8k.htm) | Citigroup |  |
