@@ -261,3 +261,20 @@ Sources:
 - https://www.justice.gov/opa/media/1474691/dl
 
 Backlog: verified agreement terms and counterpart signatures visually; arithmetic reconciled. Next evidence: DOJ Civil Division receipt and dismissal docket, state Medicaid settlement schedules, HHS/DoD/OPM cost adjustment records. No inquiries or requests submitted.
+
+
+## 2026-12-01 — BMW customs duties: credited restitution and separate remaining payment
+
+| ID | Obligor | Creditor | Legal basis | Settlement principal | Documented recovery | Outstanding as of 2026-12-01 | Due |
+| --- | --- | --- | --- | ---: | ---: | --- | --- |
+| D-028 | BMW of North America LLC; BMW Manufacturing Co. LLC; BMW Consolidated Services Co. LLC | United States | Civil FCA customs settlement (single combined obligation) | $23,722,920.43 | At least $16,372,848.73 already tendered | UNKNOWN; $7,350,071.70 principal not accounted for by the documented prior tender, plus contractual interest, pending receipt verification | Nominal 2026-12-03 |
+
+PROVEN: DOJ announcement 2026-12-01 and published signed counterpart agreement, paragraph 1 (PDF page 4), paragraph 22 (PDF page 10), signatures (PDF pages 11–15). Restitution of $16,372,848.73 is expressly included in total principal and already tendered; the additional $7,350,071.70 carries 4% annual interest from 2026-05-28. Latest visible nonredacted signatures 2026-11-23, implying nominal payment deadline 2026-12-03 (10 days after effectiveness); full agreement contains redactions, so final effective date not independently confirmed. Annualized interest $294,002.87 on additional principal, not an actual receipt. No evidence of default. The three companies share one settlement, not three recoveries. Covered period 2017-04-13 to 2023-12-20; BMW disputes government contentions about origin declarations and duties. Voluntary disclosures and prior payments credited; no adjudication of liability. SUSPECTED: no additional misconduct inferred. UNVERIFIED: subsequent receipt, exact effective date, interest convention/amount, cash posting, and redacted terms.
+
+Paragraph 9 disallows settlement-related costs on federal contracts and requires identification and repayment of previously submitted unallowable costs within 90 days of effectiveness (nominal 2027-02-21). No amount of such costs or evidence of actual improper reimbursement established. Do not add hypothetical recoupment or prior restitution to total principal.
+
+Sources:
+- https://www.justice.gov/opa/pr/bmw-agrees-pay-237m-resolve-false-claims-act-allegations-relating-evaded-customs-duties
+- https://www.justice.gov/opa/media/1474651/dl
+
+Backlog: visually checked payment terms and visible signatures, reconciled principal (16,372,848.73 + 7,350,071.70 = 23,722,920.43). Follow DOJ Civil Division/CBP collection and accounting records for additional payment, interest and unallowable-cost adjustments. No substantiated link to CUFI, AIPAC or UDP. No inquiries submitted.
