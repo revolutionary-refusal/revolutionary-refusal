@@ -14,14 +14,16 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (128)
+## Records first seen in the last 30 days (130)
 
-By kind: regulatory-filing 54, lobbying-disclosure 51, regulator-notice 15, oversight-report 3, regulator-statement 3, court-record 1, government-award 1
+By kind: regulatory-filing 54, lobbying-disclosure 51, regulator-notice 15, oversight-report 3, regulator-statement 3, company-statement 2, court-record 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-01 | NVIDIA | [NVIDIA Advances Wireless Networks as Platforms for Physical AI](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/) | NVIDIA |  |
+| 2026-12-01 | NVIDIA | [NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research](https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research) | NVIDIA |  |
 | 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR) | [Duke Energy CORP filed 8-K (Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1326160/000110465926132820/tm2630694d1_8k.htm) | Duke Energy |  |
 | 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [ONE Nuclear Energy Inc. (ONEN) 8-K filed 2026-11-30 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/1846416/000149315226054663/0001493152-26-054663-index.htm) |  |  |
 | 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [ONE Nuclear Energy Inc. (ONEN) 8-K filed 2026-11-30 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/1846416/000149315226054663/0001493152-26-054663-index.htm) |  |  |

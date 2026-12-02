@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-01T09:57:49+00:00 UTC / 2026-12-01 11:57 Asia/Jerusalem.
+Generated 2026-12-02T10:56:27+00:00 UTC / 2026-12-02 12:56 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 5, R2 397, R3 18, R4 107, R5 39, R6 21, R7 12
+Leads by rule: R1 5, R2 432, R3 18, R4 111, R5 39, R6 21, R7 12
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -57,6 +57,45 @@ Leads by rule: R1 5, R2 397, R3 18, R4 107, R5 39, R6 21, R7 12
 | 3 | R5 | 2025-01-31 | Oracle | [Federal contract: Department of Agriculture to ORACLE AMERICA, INC., $27,450,515 (award 12314425F0071)](https://www.usaspending.gov/award/CONT_AWD_12314425F0071_1205_12314424G0070_1205) |  |
 | 3 | R5 | 2024-07-17 | Microsoft | [Federal contract: Department of Agriculture to MICROSOFT CORPORATION, $114,888,285 (award 12314424F0350)](https://www.usaspending.gov/award/CONT_AWD_12314424F0350_1205_12314424G0011_1205) |  |
 | 3 | R5 | 2021-06-14 | Amazon / AWS | [Federal contract: General Services Administration to AMAZON WEB SERVICES, INC., $104,554,319 (award 47QDCB21F0015)](https://www.usaspending.gov/award/CONT_AWD_47QDCB21F0015_4732_47QTCA19D000C_4732) |  |
+| 2 | R2 | 2026-12-02 | Amazon / AWS | [Federal case: B.S.D Crown, Ltd. v. Amazon.com, Inc.](https://www.courtlistener.com/docket/66703115/bsd-crown-ltd-v-amazoncom-inc/) |  |
+| 2 | R4 | 2026-12-01 | OpenAI | [BOX INC (BOX, BXCAP) 8-K filed 2026-12-01 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1372612/000119312526483685/0001193125-26-483685-index.htm) |  |
+| 2 | R4 | 2026-12-01 | Anthropic, PBC | [BOX INC (BOX, BXCAP) 8-K filed 2026-12-01 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1372612/000119312526483685/0001193125-26-483685-index.htm) |  |
+| 2 | R4 | 2026-12-01 | xAI | [Hudson Pacific Properties, Inc. (HPP, HPP-PC) 8-K filed 2026-12-01 contains "xAI"](https://www.sec.gov/Archives/edgar/data/1482512/000148251226000092/0001482512-26-000092-index.htm) |  |
+| 2 | R4 | 2026-12-01 | Anthropic, PBC | [Dominari Master SPV QP LLC, Series III Anthropic D filed 2026-12-01 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/2165139/000216513926000001/0002165139-26-000001-index.htm) |  |
+| 2 | R2 | 2026-12-01 | xAI | [Federal case: National Association for the Advancement of Colored People v. X.AI Corp.](https://www.courtlistener.com/docket/73188848/national-association-for-the-advancement-of-colored-people-v-xai-corp/) |  |
+| 2 | R2 | 2026-12-01 | xAI | [Federal case: Doe 1 v. X.AI Corp.](https://www.courtlistener.com/docket/74706848/doe-1-v-xai-corp/) |  |
+| 2 | R2 | 2026-12-01 | xAI | [Federal case: Doe I v. X.AI Corp.](https://www.courtlistener.com/docket/74666658/doe-i-v-xai-corp/) |  |
+| 2 | R2 | 2026-12-01 | xAI | [Federal case: Doe v. X. AI Corp.](https://www.courtlistener.com/docket/75278852/doe-v-x-ai-corp/) |  |
+| 2 | R2 | 2026-12-01 | NVIDIA | [Federal case: Hu v. NVIDIA Corporation](https://www.courtlistener.com/docket/73459129/hu-v-nvidia-corporation/) |  |
+| 2 | R2 | 2026-12-01 | NVIDIA | [Federal case: SpeedNIC LLC v. NVIDIA Corp.](https://www.courtlistener.com/docket/73201200/speednic-llc-v-nvidia-corp/) |  |
+| 2 | R2 | 2026-12-01 | NVIDIA | [Federal case: Empire Technology Development LLC v. NVIDIA Corporation](https://www.courtlistener.com/docket/71040275/empire-technology-development-llc-v-nvidia-corporation/) |  |
+| 2 | R2 | 2026-12-01 | Microsoft | [Federal case: X1 Discovery, Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/68103093/x1-discovery-inc-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-01 | Microsoft | [Federal case: Roots Informatics LP v. Microsoft Corporation](https://www.courtlistener.com/docket/72191993/roots-informatics-lp-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-01 | Microsoft | [Federal case: Doe v. Microsoft Corporation](https://www.courtlistener.com/docket/67390101/doe-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-01 | Alphabet / Google | [Federal case: Aranovsky v. Google LLC](https://www.courtlistener.com/docket/75091193/aranovsky-v-google-llc/) |  |
+| 2 | R2 | 2026-12-01 | Alphabet / Google | [Federal case: Truesight Communications LLC v. Google LLC](https://www.courtlistener.com/docket/75082694/truesight-communications-llc-v-google-llc/) |  |
+| 2 | R2 | 2026-12-01 | Alphabet / Google | [Federal case: Sophia, individually and as parent and next friend of R.W. and V.W., minors v. Google LLC](https://www.courtlistener.com/docket/75274491/sophia-individually-and-as-parent-and-next-friend-of-rw-and-vw-minors/) |  |
+| 2 | R2 | 2026-12-01 | Amazon / AWS | [Federal case: Amazon.com, Inc. v. Khong](https://www.courtlistener.com/docket/74977658/amazoncom-inc-v-khong/) |  |
+| 2 | R2 | 2026-12-01 | Amazon / AWS | [Federal case: Wallace v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/72420394/wallace-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-01 | Amazon / AWS | [Federal case: SimpliSmart LLC v. AMAZON.COM, INC.](https://www.courtlistener.com/docket/75279783/simplismart-llc-v-amazoncom-inc/) |  |
+| 2 | R2 | 2026-12-01 | Meta Platforms | [Federal case: Big Hollow School District 38 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75141608/big-hollow-school-district-38-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-01 | Meta Platforms | [Federal case: Beechwood Independent School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74695693/beechwood-independent-school-district-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-01 | Meta Platforms | [Federal case: Phillips v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75124289/phillips-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-01 | Meta Platforms | [Federal case: Washington v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75123803/washington-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-01 | Oracle | [Federal case: Eleazer v. Oracle America, Inc.](https://www.courtlistener.com/docket/68935593/3/) |  |
+| 2 | R2 | 2026-12-01 | Apple | [Federal case: United States v. Apple Inc., One Apple Park Way, Cupertino, California Host of 916-803-5806 (Subject Account 1)](https://www.courtlistener.com/docket/75277669/united-states-v-apple-inc-one-apple-park-way-cupertino-california-host/) |  |
+| 2 | R2 | 2026-12-01 | Apple | [Federal case: Ward v. Apple Inc.](https://www.courtlistener.com/docket/4179667/ward-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-01 | Apple | [Federal case: Proton AG v. Apple, Inc.](https://www.courtlistener.com/docket/70671824/proton-ag-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-01 | Apple | [Federal case: Cameron v. Apple Inc.](https://www.courtlistener.com/docket/15721902/cameron-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-01 | Apple | [Federal case: Affinity Credit Union, et al. v. Apple Inc.](https://www.courtlistener.com/docket/74955029/affinity-credit-union-et-al-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-01 | Apple | [Federal case: Societe du Figaro v. Apple Inc.](https://www.courtlistener.com/docket/64859455/societe-du-figaro-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-01 | Apple | [Federal case: SaurikIT, LLC v. Apple Inc.](https://www.courtlistener.com/docket/18730843/saurikit-llc-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-01 | Apple | [Federal case: Lepesant v. Apple Inc.](https://www.courtlistener.com/docket/61006777/lepesant-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-01 | Apple | [Federal case: Sermons v. Apple Inc](https://www.courtlistener.com/docket/15857860/sermons-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-01 | Apple | [Federal case: Doe - 39 v. Apple, Inc.](https://www.courtlistener.com/docket/75069748/doe-39-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-01 | Apple | [Federal case: City of Coral Springs Police Officers Pension Plan v. Apple Inc.](https://www.courtlistener.com/docket/70919237/city-of-coral-springs-police-officers-pension-plan-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-01 | Apple | [Federal case: Pistacchio v. Apple Inc.](https://www.courtlistener.com/docket/18521172/pistacchio-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-01 | Apple | [Federal case: Ted Entertainment, Inc. v. Apple, Inc.](https://www.courtlistener.com/docket/73145933/ted-entertainment-inc-v-apple-inc/) |  |
 | 2 | R4 | 2026-11-30 | OpenAI | [Quanome Technologies, Inc. (QNME) 8-K filed 2026-11-30 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1996192/000121390026124696/0001213900-26-124696-index.htm) |  |
 | 2 | R4 | 2026-11-30 | Anthropic, PBC | [Quanome Technologies, Inc. (QNME) 8-K filed 2026-11-30 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1996192/000121390026124696/0001213900-26-124696-index.htm) |  |
 | 2 | R4 | 2026-11-30 | Anthropic, PBC | [AUGUREY VENTURES QP FUND, LLC - SERIES ANTHROPIC SP-6 D filed 2026-11-30 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/2167258/000216725826000001/0002167258-26-000001-index.htm) |  |
@@ -279,42 +318,3 @@ Leads by rule: R1 5, R2 397, R3 18, R4 107, R5 39, R6 21, R7 12
 | 2 | R2 | 2026-11-24 | Meta Platforms | [Federal case: Marmaduke School District v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75134400/marmaduke-school-district-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-11-24 | Meta Platforms | [Federal case: Delgado v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/67699080/delgado-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-11-24 | Meta Platforms | [Federal case: Lower Dauphin School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75157273/lower-dauphin-school-district-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-24 | Meta Platforms | [Federal case: K.L. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75166471/kl-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-24 | Meta Platforms | [Federal case: Cedar Rapids Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75156921/cedar-rapids-community-school-district-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-24 | Meta Platforms | [Federal case: Palestine-Wheatley School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75136165/palestine-wheatley-school-district-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-24 | Meta Platforms | [Federal case: Belle Valley School District No. 119 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75165544/belle-valley-school-district-no-119-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-24 | Meta Platforms | [Federal case: O'Neill v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75166845/oneill-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-24 | Meta Platforms | [Federal case: Marion Public Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75153799/marion-public-schools-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-24 | Apple | [Federal case: Collision Communications, Inc. v. Apple Inc.](https://www.courtlistener.com/docket/73643726/collision-communications-inc-v-apple-inc/) |  |
-| 2 | R2 | 2026-11-24 | Apple | [Federal case: Belair v. Apple Inc.](https://www.courtlistener.com/docket/75071054/belair-v-apple-inc/) |  |
-| 2 | R2 | 2026-11-24 | Apple | [Federal case: Massively Broadband LLC v. Apple Inc.](https://www.courtlistener.com/docket/75164433/massively-broadband-llc-v-apple-inc/) |  |
-| 2 | R2 | 2026-11-24 | Apple | [Federal case: LBT IP I LLC v. Apple Inc.](https://www.courtlistener.com/docket/15865411/lbt-ip-i-llc-v-apple-inc/) |  |
-| 2 | R2 | 2026-11-24 | Apple | [Federal case: APPLE INC. SMARTPHONE ANTITRUST LITIGATION](https://www.courtlistener.com/docket/68869775/apple-inc-smartphone-antitrust-litigation/) |  |
-| 2 | R2 | 2026-11-24 | Apple | [Federal case: UNITED STATES OF AMERICA v. APPLE INC.](https://www.courtlistener.com/docket/68362334/united-states-of-america-v-apple-inc/) |  |
-| 2 | R4 | 2026-11-24 | OpenAI | [Zoom Communications, Inc. (ZM) 10-Q filed 2026-11-24 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1585521/000158552126000173/0001585521-26-000173-index.htm) |  |
-| 2 | R4 | 2026-11-24 | OpenAI | [Patriot Mobile Inc. S-1/A filed 2026-11-24 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/2148546/000110465926131695/0001104659-26-131695-index.htm) |  |
-| 2 | R4 | 2026-11-24 | Anthropic, PBC | [Zoom Communications, Inc. (ZM) 10-Q filed 2026-11-24 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1585521/000158552126000173/0001585521-26-000173-index.htm) |  |
-| 2 | R4 | 2026-11-24 | Anthropic, PBC | [Workday, Inc. (WDAY) 8-K filed 2026-11-24 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1327811/000132781126000057/0001327811-26-000057-index.htm) |  |
-| 2 | R4 | 2026-11-24 | Anthropic, PBC | [Patriot Mobile Inc. S-1/A filed 2026-11-24 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/2148546/000110465926131695/0001104659-26-131695-index.htm) |  |
-| 2 | R4 | 2026-11-24 | Anthropic, PBC | [CLEANSPARK, INC. (CLSK, CLSKW) 10-K filed 2026-11-24 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/827876/000119312526476040/0001193125-26-476040-index.htm) |  |
-| 2 | R2 | 2026-11-24 | OpenAI | [Federal case: Checchia v. OpenAI OpCo, LLC](https://www.courtlistener.com/docket/75013883/checchia-v-openai-opco-llc/) |  |
-| 2 | R2 | 2026-11-24 | OpenAI | [Federal case: Swint v. OpenAI OpCo, LLC](https://www.courtlistener.com/docket/75113344/swint-v-openai-opco-llc/) |  |
-| 2 | R2 | 2026-11-24 | OpenAI | [Federal case: SpaceX Super Intelligence LLC v. OpenAI Inc](https://www.courtlistener.com/docket/71191818/spacex-super-intelligence-llc-v-openai-inc/) |  |
-| 2 | R2 | 2026-11-24 | Anthropic, PBC | [Federal case: Round Hill Music LP v. Anthropic PBC](https://www.courtlistener.com/docket/74658311/round-hill-music-lp-v-anthropic-pbc/) |  |
-| 2 | R2 | 2026-11-24 | Anthropic, PBC | [Federal case: ABG EPE IP LLC v. Anthropic PBC](https://www.courtlistener.com/docket/75016087/abg-epe-ip-llc-v-anthropic-pbc/) |  |
-| 2 | R2 | 2026-11-24 | xAI | [Federal case: Al-Khatahtbeh v. X.AI Corp.](https://www.courtlistener.com/docket/75136939/al-khatahtbeh-v-xai-corp/) |  |
-| 2 | R2 | 2026-11-24 | NVIDIA | [Federal case: Hamilcar Barca IP LLC v. NVIDIA Corp.](https://www.courtlistener.com/docket/69945997/hamilcar-barca-ip-llc-v-nvidia-corp/) |  |
-| 2 | R2 | 2026-11-24 | NVIDIA | [Federal case: SiliconArts Technology US Inc. v. NVIDIA Corporation](https://www.courtlistener.com/docket/69771536/siliconarts-technology-us-inc-v-nvidia-corporation/) |  |
-| 2 | R2 | 2026-11-24 | Microsoft | [Federal case: Edge Networking Systems, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/68299975/edge-networking-systems-llc-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-11-24 | Microsoft | [Federal case: Sterling Computers Corporation v. Microsoft Corporation](https://www.courtlistener.com/docket/68446515/sterling-computers-corporation-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-11-24 | Microsoft | [Federal case: Exafer Ltd v. Microsoft Corporation](https://www.courtlistener.com/docket/17219726/exafer-ltd-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-11-24 | Alphabet / Google | [Federal case: Kwitny v. Google LLC](https://www.courtlistener.com/docket/71956788/kwitny-v-google-llc/) |  |
-| 2 | R2 | 2026-11-24 | Alphabet / Google | [Federal case: Network-1 Technologies, Inc. v. Google, L.L.C.](https://www.courtlistener.com/docket/4354514/network-1-technologies-inc-v-google-llc/) |  |
-| 2 | R2 | 2026-11-24 | Alphabet / Google | [Federal case: Network-1 Technologies, Inc. v. Google, L.L.C.](https://www.courtlistener.com/docket/4522893/network-1-technologies-inc-v-google-llc/) |  |
-| 2 | R2 | 2026-11-24 | Alphabet / Google | [Federal case: AMRS Creditors Trust v. Google LLC](https://www.courtlistener.com/docket/71059620/amrs-creditors-trust-v-google-llc/) |  |
-| 2 | R2 | 2026-11-24 | Amazon / AWS | [Federal case: Kermanshahi v. Amazon Web Services, Inc.](https://www.courtlistener.com/docket/73261701/kermanshahi-v-amazon-web-services-inc/) |  |
-| 2 | R2 | 2026-11-24 | Amazon / AWS | [Federal case: Tracy Boyden v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75081490/tracy-boyden-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-11-24 | Amazon / AWS | [Federal case: Nicholas Shoemake v. Amazon.com Services LLC](https://www.courtlistener.com/docket/69782237/nicholas-shoemake-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-11-24 | Amazon / AWS | [Federal case: De Vasquez v. Amazon.com Services LLC](https://www.courtlistener.com/docket/69899972/de-vasquez-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-11-24 | Amazon / AWS | [Federal case: Molosky v. Amazon Web Services, Inc.](https://www.courtlistener.com/docket/69604218/molosky-v-amazon-web-services-inc/) |  |
-| 2 | R2 | 2026-11-24 | Amazon / AWS | [Federal case: Siemasko v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/74812184/siemasko-v-amazoncom-services-llc/) |  |
