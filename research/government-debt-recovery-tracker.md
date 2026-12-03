@@ -278,3 +278,22 @@ Sources:
 - https://www.justice.gov/opa/media/1474651/dl
 
 Backlog: visually checked payment terms and visible signatures, reconciled principal (16,372,848.73 + 7,350,071.70 = 23,722,920.43). Follow DOJ Civil Division/CBP collection and accounting records for additional payment, interest and unallowable-cost adjustments. No substantiated link to CUFI, AIPAC or UDP. No inquiries submitted.
+
+
+## 2026-12-02 — Abbott infant formula settlement: reported payment and allocation reconciliation
+
+| ID | Obligor | Creditor / beneficiary | Legal basis | Agreed principal | Actual recovered | Outstanding as of 2026-12-02 |
+| --- | --- | --- | --- | ---: | --- | --- |
+| R-009 | Abbott Laboratories | United States and participating states (WIC/Medicaid) | Civil FCA and state claims, W.D. Mich. 1:22-cv-994 | $384,999,040 | Approximately $385 million plus fees and accrued interest, payer-reported in SEC filing; recipient receipts not independently verified | UNKNOWN at recipient-account level; company reports settlement paid |
+
+PROVEN: DOJ announcement 2026-09-14 states $348,700,868 federal and $36,298,172 state Medicaid/WIC components (sum $384,999,040). Abbott's Form 10-Q for period ended 2026-09-30, filed 2026-11-04, reports payment of approximately $385 million plus attorneys' fees and accrued interest. Historical payment newly documented, not a new December receipt. State Medicaid-only amount of $35,491,288 appears in Connecticut (2026-09-14) and California (2026-09-21) statements. Difference $806,884 from DOJ's broader state component is consistent with different program scope, but exact allocation remains unverified; do not count as missing or additional money. Federal plus Medicaid-only subtotal $384,192,156. New Jersey reports $904,569 Medicaid allocation comprising $391,876 federal share, estimated $153,808 state relator share, and $358,885 net state share (sum exactly $904,569); these are components, not extra recoveries or actual disbursement evidence. Do not equate federal settlement principal with total eventual federal retention or add state allocations again. No adjudication of liability. Abbott states no evidence established a causal link between its formula and illnesses/deaths prompting its 2022 recall. SUSPECTED: no additional wrongdoing inferred. UNVERIFIED: exact payment dates, fees/interest, signed agreements, recipient receipts, residual WIC allocation, relator distributions, and any balance beyond the reported payment. No substantiated relationship to CUFI, AIPAC or UDP.
+
+Sources:
+- https://www.justice.gov/usao-wdmi/pr/2026_0914_Abbott_Settlement_PR
+- https://www.sec.gov/Archives/edgar/data/1800/000162828026070154/abt-20260930.htm
+- https://www.sec.gov/Archives/edgar/data/1800/000162828026070154/0001628280-26-070154-index.htm
+- https://portal.ct.gov/ag/press-releases/2026-press-releases/abbott-settles-false-claims-act-allegations-related-to-powder-infant-formula
+- https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-us-coalition-secure-385-million-settlement-abbott-over
+- https://www.njoag.gov/abbott-laboratories-agrees-to-pay-over-384-million-to-settle-false-claims-act-allegations-related-to-infant-formula-and-nutritional-therapy-products/
+
+Backlog: completed cross-source principal and payment classification; actual collection and allocation records from DOJ, USDA, CMS and participating states pending. No inquiry submitted.
