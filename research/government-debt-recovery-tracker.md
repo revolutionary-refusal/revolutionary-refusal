@@ -297,3 +297,18 @@ Sources:
 - https://www.njoag.gov/abbott-laboratories-agrees-to-pay-over-384-million-to-settle-false-claims-act-allegations-related-to-infant-formula-and-nutritional-therapy-products/
 
 Backlog: completed cross-source principal and payment classification; actual collection and allocation records from DOJ, USDA, CMS and participating states pending. No inquiry submitted.
+
+
+## 2026-12-03 — Derichebourg Recycling USA: PPP settlement recovery
+
+| ID | Obligor | Creditor | Legal basis | Settlement amount | Actual recovered (gross) | Outstanding settlement amount | Evidence date |
+| --- | --- | --- | --- | ---: | ---: | ---: | --- |
+| R-010 | Derichebourg Recycling USA Inc. | United States (SBA PPP) | Civil False Claims Act settlement, W.D. Oklahoma | $2,000,000 | $2,000,000 (DOJ-reported paid) | $0 on reported settlement amount; other obligations unknown | 2026-12-03 |
+
+PROVEN: DOJ announced payment on 2026-12-03, rather than a promise to pay. Government alleges inaccurate affiliation certification on a January 2021 second-draw PPP application, followed by lender funding and SBA forgiveness. The company did not admit liability; the United States did not concede the claims. Whistleblower action and federal intervention are reported, but no relator share amount was disclosed. Original loan amount, forgiveness amount, payment date, signed settlement, case number, interest, net government retention and allocation are UNVERIFIED. Do not equate the settlement with original loan principal or add forgiveness to recovery. SBA general eligibility guidance independently confirms a maximum second-draw loan of $2 million for most borrowers; it does not identify this borrower's amount or resolve the specific affiliation allegation. SUSPECTED: no additional wrongdoing inferred. No substantiated financial connection to CUFI, AIPAC or UDP.
+
+Sources:
+- https://www.justice.gov/usao-wdok/pr/texas-based-company-pays-2-million-settle-allegations-submitting-false-claim-obtain
+- https://www.sba.gov/loans/covid-era-programs/
+
+Backlog: payment classification completed; signed agreement, court docket, SBA loan-level record and receipt/distribution details pending. D-028 BMW nominal payment checkpoint 2026-12-03 rechecked against DOJ announcement: no new payment receipt retrieved; no default established. No inquiry submitted.
