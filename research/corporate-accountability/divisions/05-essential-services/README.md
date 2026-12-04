@@ -14,14 +14,16 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (134)
+## Records first seen in the last 30 days (136)
 
-By kind: regulatory-filing 56, lobbying-disclosure 51, regulator-notice 16, oversight-report 4, regulator-statement 3, company-statement 2, court-record 1, government-award 1
+By kind: regulatory-filing 56, lobbying-disclosure 51, regulator-notice 16, regulator-statement 4, oversight-report 4, company-statement 3, court-record 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-03 | European Commission | [Remarks by Commissioner Šefčovič at the press conference following the first MERCOSUR-European Union Trade Council](https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2694) |  |  |
+| 2026-12-03 | NVIDIA | [Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid](https://blogs.nvidia.com/blog/grid-data-centers/) | NVIDIA |  |
 | 2026-12-03 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Soluna Holdings, Inc (SLNH, SLNHP) 8-K filed 2026-12-03 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/64463/000149315226055152/0001493152-26-055152-index.htm) |  |  |
 | 2026-12-03 | Federal Register (Federal Communications Commission) | [Rule: Reforming the High-Cost Program for an All-IP Future, Connect America Fund: A National Broadband Plan for our Future High-Cost Universal Support](https://www.federalregister.gov/documents/2026/12/03/2026-24570/reforming-the-high-cost-program-for-an-all-ip-future-connect-america-fund-a-national-broadband-plan) |  |  |
 | 2026-12-03 | U.S. Government Accountability Office | [Science & Tech Spotlight: Moon Mining](https://www.gao.gov/products/gao-27-109433) |  |  |

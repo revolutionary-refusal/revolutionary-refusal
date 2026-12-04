@@ -14,14 +14,16 @@
 
 SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (117)
+## Records first seen in the last 30 days (119)
 
-By kind: regulatory-filing 66, regulator-notice 25, lobbying-disclosure 15, regulator-statement 9, complaint-database 2
+By kind: regulatory-filing 66, regulator-notice 27, lobbying-disclosure 15, regulator-statement 9, complaint-database 2
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-04 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/04/2026-24639/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |
+| 2026-12-04 | Federal Register (Federal Reserve System) | [Rule: Collection of Checks and Other Items by Federal Reserve Banks and Funds Transfers Through the Fedwire Funds Service and the FedNow Service; Regulation J](https://www.federalregister.gov/documents/2026/12/04/2026-24595/collection-of-checks-and-other-items-by-federal-reserve-banks-and-funds-transfers-through-the) |  |  |
 | 2026-12-03 | Federal Register (Federal Deposit Insurance Corporation) | [Notice: Update to Notice of Financial Institutions for Which the Federal Deposit Insurance Corporation Has Been Appointed Either Receiver, Liquidator, or Manager](https://www.federalregister.gov/documents/2026/12/03/2026-24445/update-to-notice-of-financial-institutions-for-which-the-federal-deposit-insurance-corporation-has) |  |  |
 | 2026-12-02 | Federal Register (Treasury Department, Comptroller of the Currency) | [Rule: Financial Data Transparency Act Joint Data Standards; Redesignation of Regulations](https://www.federalregister.gov/documents/2026/12/02/2026-24423/financial-data-transparency-act-joint-data-standards-redesignation-of-regulations) |  |  |
 | 2026-12-02 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/02/2026-24417/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |
