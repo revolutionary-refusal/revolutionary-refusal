@@ -312,3 +312,20 @@ Sources:
 - https://www.sba.gov/loans/covid-era-programs/
 
 Backlog: payment classification completed; signed agreement, court docket, SBA loan-level record and receipt/distribution details pending. D-028 BMW nominal payment checkpoint 2026-12-03 rechecked against DOJ announcement: no new payment receipt retrieved; no default established. No inquiry submitted.
+
+
+## 2026-12-04 — Galata Chemicals and Turbo Air: distinct PPP settlement obligations
+
+| ID | Obligor | Creditor | Legal basis | Settlement principal | Actual recovered | Outstanding as of 2026-12-04 |
+| --- | --- | --- | --- | ---: | --- | --- |
+| D-029 | Galata Chemicals LLC | United States (SBA) | Civil FCA settlement, D.N.J. 26-5736 | $2,902,879 | UNKNOWN | UNKNOWN; four scheduled installments |
+| D-030 | Turbo Air, Inc. | United States (SBA) | Civil FCA settlement, N.D. Tex. 3:25-CV-1317-X | $3,000,000 | UNKNOWN | UNKNOWN; payment schedule not retrieved |
+
+PROVEN: DOJ announcements dated 2026-12-04 and Galata signed settlement (pp. 3–5, 15–18). Galata latest visible signature 2026-11-11; paragraph 25 defines effectiveness by last signature. Nominal installment dates: 2026-12-11 $725,720; 2027-02-09 $725,720; 2027-04-10 $725,720; 2027-08-08 $725,719. Dates are calendar arithmetic, not confirmation of business-day adjustments or amendments. Paragraph 1 omits the word days in the second installment clause; 90 days is a contextual interpretation. Restitution included in principal: $2,073,485 = loan $1,999,900 + forgiven interest $13,588 + SBA lender fee $59,997, as described in government contentions. Relator receives 10% of each collected installment, aggregate $290,287.90 if fully paid; remainder $2,612,591.10 before other costs, not actual net retention. Separate $20,000.06 relator legal costs not government recovery. Paragraph 15 conditions dismissal on first receipt. Turbo Air original loan $2 million; relator allocation $300,000 included in settlement distribution. Combined distinct settlement obligations $5,902,879, not cash recovery. Both matters resolve allegations without a determination of liability; DOJ reports cooperation. No link to CUFI, AIPAC or UDP established. SUSPECTED: no additional misconduct inferred. UNVERIFIED: receipts, current balances, Turbo Air signed agreement and schedule, court dismissal and any modified terms. No double count of underlying loans or restitution.
+
+Sources:
+- https://www.justice.gov/usao-nj/pr/essex-county-chemical-company-settles-matter-alleging-receipt-improper-cares-act-loans
+- https://www.justice.gov/usao-nj/media/1475791/dl?inline=
+- https://www.justice.gov/usao-ndtx/pr/commercial-refrigerator-manufacturer-settles-ppp-lawsuit-3-million
+
+Backlog: Galata agreement pages and signatures visually checked; first installment checkpoint 2026-12-11; confirm receipts and dismissal docket, and obtain Turbo Air agreement. No requests submitted.
