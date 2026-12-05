@@ -14,14 +14,29 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Palantir Technologies, Andreessen Horowitz
 
-## Records first seen in the last 30 days (653)
+## Records first seen in the last 30 days (668)
 
-By kind: court-record 386, lobbying-disclosure 203, regulator-statement 25, regulator-notice 18, regulatory-filing 16, oversight-report 3, complaint-database 2
+By kind: court-record 400, lobbying-disclosure 203, regulator-statement 25, regulator-notice 18, regulatory-filing 17, oversight-report 3, complaint-database 2
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-04 | U.S. Securities and Exchange Commission (EDGAR) | [AMAZON COM INC filed 8-K (Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm) | Amazon / AWS |  |
+| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rockman v. OpenAI Inc.](https://www.courtlistener.com/docket/73172964/rockman-v-openai-inc/) | OpenAI |  |
+| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Komor v. Anthropic, PBC](https://www.courtlistener.com/docket/75335672/komor-v-anthropic-pbc/) | Anthropic, PBC |  |
+| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Monolithic 3DTM Inc. v. Nvidia Corporation](https://www.courtlistener.com/docket/74656005/monolithic-3dtm-inc-v-nvidia-corporation/) | NVIDIA |  |
+| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Bird v. Microsoft Corporation](https://www.courtlistener.com/docket/70626692/bird-v-microsoft-corporation/) | Microsoft |  |
+| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Champion Local School District v. Microsoft Corporation](https://www.courtlistener.com/docket/72311108/champion-local-school-district-v-microsoft-corporation/) | Microsoft |  |
+| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Kincannon v. Microsoft Corporation](https://www.courtlistener.com/docket/71829838/kincannon-v-microsoft-corporation/) | Microsoft |  |
+| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Voxer, Inc. v. Google, LLC](https://www.courtlistener.com/docket/70800252/voxer-inc-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: H.S. v. Google LLC](https://www.courtlistener.com/docket/75057020/hs-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Lee v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/71277912/lee-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Berry v. Amazon.com Services LLC](https://www.courtlistener.com/docket/68178939/berry-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: NMSBPCSLDHB v. Amazon.Com Services LLC](https://www.courtlistener.com/docket/68179610/nmsbpcsldhb-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Athena Security, LLP v. Amazon.com, Inc.](https://www.courtlistener.com/docket/72309531/athena-security-llp-v-amazoncom-inc/) | Amazon / AWS |  |
+| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Brass Jar, Inc. v. Amazon.com, Inc. et, al.](https://www.courtlistener.com/docket/74806504/brass-jar-inc-v-amazoncom-inc-et-al/) | Amazon / AWS |  |
+| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Tucker County Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75334321/tucker-county-schools-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: OverDrive, Inc. v. OpenAI OpCo, LLC](https://www.courtlistener.com/docket/71932115/overdrive-inc-v-openai-opco-llc/) | OpenAI |  |
 | 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: In Re: OpenAI, Inc. Copyright Infringement Litigation](https://www.courtlistener.com/docket/70880280/in-re-openai-inc-copyright-infringement-litigation/) | OpenAI |  |
 | 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Xing Xai Her](https://www.courtlistener.com/docket/74696270/xing-xai-her/) | xAI |  |
@@ -207,22 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Martinez v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/68319146/martinez-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Thomas v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73699477/thomas-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Spinosa v. Amazon.com Services Inc.](https://www.courtlistener.com/docket/74921464/spinosa-v-amazoncom-services-inc/) | Amazon / AWS |  |
-| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: St Justin v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73525629/st-justin-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Board of Education of the County of McDowell v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75157247/board-of-education-of-the-county-of-mcdowell-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ridgewood Local School District v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75179680/ridgewood-local-school-district-v-meta-platforms-inc-formerly-known-as/) | Meta Platforms |  |
-| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Westchester Public Schools District 92 1/2 v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75179359/westchester-public-schools-district-92-12-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: ummit Academy Community School for Alternative Learners of Middletown v. Meta Platforms, Inc., fka Facebook, Inc.](https://www.courtlistener.com/docket/75179770/ummit-academy-community-school-for-alternative-learners-of-middletown-v/) | Meta Platforms |  |
-| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Dermott Public Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75176026/dermott-public-schools-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Scituate Public Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75179216/scituate-public-schools-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Marshall v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75167309/marshall-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ellwood Christian Academy v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75179693/ellwood-christian-academy-v-meta-platforms-inc-formerly-known-as/) | Meta Platforms |  |
-| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Gendron v. Google LLC](https://www.courtlistener.com/docket/72533900/gendron-v-google-llc/) | Alphabet / Google |  |
-| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Alan Dale Dickinson v. Amazon.com, Inc.](https://www.courtlistener.com/docket/74907514/alan-dale-dickinson-v-amazoncom-inc/) | Amazon / AWS |  |
-| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: MAZIE v. META PLATFORMS, INC.](https://www.courtlistener.com/docket/73420534/mazie-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: KIPP Delta Public Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75134470/kipp-delta-public-schools-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-11-27 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Gallia County Local Schools v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75179529/gallia-county-local-schools-v-meta-platforms-inc-formerly-known-as/) | Meta Platforms |  |
-| 2026-11-26 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rederford v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74912844/rederford-v-amazoncom-services-llc/) | Amazon / AWS |  |
 
-_453 older rows omitted here; all are in `ledger/`._
+_468 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
