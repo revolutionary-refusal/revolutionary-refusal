@@ -14,9 +14,9 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (942)
+## Records first seen in the last 30 days (944)
 
-By kind: court-record 458, regulatory-filing 277, company-statement 120, government-award 63, regulator-notice 11, oversight-report 5, regulator-statement 4, lobbying-disclosure 4
+By kind: court-record 458, regulatory-filing 277, company-statement 120, government-award 63, regulator-notice 13, oversight-report 5, regulator-statement 4, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
@@ -223,6 +223,6 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Concord Music Group, Inc. v. Anthropic PBC](https://www.courtlistener.com/docket/68889092/concord-music-group-inc-v-anthropic-pbc/) | Anthropic, PBC |  |
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: BMG Rights Management (US) LLC v. Anthropic PBC](https://www.courtlistener.com/docket/72505829/bmg-rights-management-us-llc-v-anthropic-pbc/) | Anthropic, PBC |  |
 
-_742 older rows omitted here; all are in `ledger/`._
+_744 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

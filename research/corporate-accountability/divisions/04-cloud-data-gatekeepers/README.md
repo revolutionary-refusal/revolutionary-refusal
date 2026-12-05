@@ -14,14 +14,16 @@
 
 Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, Apple, IBM, Salesforce, Snowflake, Palantir Technologies, Equinix, Digital Realty, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (530)
+## Records first seen in the last 30 days (532)
 
-By kind: court-record 453, regulatory-filing 35, government-award 20, regulator-statement 10, company-statement 4, oversight-report 3, complaint-database 2, lobbying-disclosure 2, regulator-notice 1
+By kind: court-record 455, regulatory-filing 35, government-award 20, regulator-statement 10, company-statement 4, oversight-report 3, complaint-database 2, lobbying-disclosure 2, regulator-notice 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe - 25 v. Apple, Inc.](https://www.courtlistener.com/docket/75069926/doe-25-v-apple-inc/) | Apple |  |
+| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Kapil v. Apple Inc.](https://www.courtlistener.com/docket/73711491/kapil-v-apple-inc/) | Apple |  |
 | 2026-12-04 | U.S. Securities and Exchange Commission (EDGAR) | [AMAZON COM INC filed 8-K (Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm) | Amazon / AWS |  |
 | 2026-12-04 | U.S. Securities and Exchange Commission (EDGAR) | [Snowflake Inc. filed 10-Q](https://www.sec.gov/Archives/edgar/data/1640147/000164014726000051/snow-20261031.htm) | Snowflake |  |
 | 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Bird v. Microsoft Corporation](https://www.courtlistener.com/docket/70626692/bird-v-microsoft-corporation/) | Microsoft |  |
@@ -220,9 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Dawson v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74848483/dawson-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Claudia Brown v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/72515928/claudia-brown-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Barry W. Rosen v. Amazon.com, Inc.](https://www.courtlistener.com/docket/68201992/barry-w-rosen-v-amazoncom-inc/) | Amazon / AWS |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Weldon v. Amazon.com, Inc. (CONSENT)](https://www.courtlistener.com/docket/68080667/weldon-v-amazoncom-inc-consent/) | Amazon / AWS |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Henry County School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75130290/henry-county-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_330 older rows omitted here; all are in `ledger/`._
+_332 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

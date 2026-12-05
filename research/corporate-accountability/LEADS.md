@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-05T02:55:16+00:00 UTC / 2026-12-05 04:55 Asia/Jerusalem.
+Generated 2026-12-05T15:39:59+00:00 UTC / 2026-12-05 17:39 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 7, R2 547, R3 18, R4 124, R5 41, R6 21, R7 12
+Leads by rule: R1 7, R2 549, R3 18, R4 124, R5 41, R6 21, R7 12
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -114,6 +114,8 @@ Leads by rule: R1 7, R2 547, R3 18, R4 124, R5 41, R6 21, R7 12
 | 2 | R2 | 2026-12-04 | Apple | [Federal case: GG Technologies, Inc. v. APPLE INC.](https://www.courtlistener.com/docket/75063336/gg-technologies-inc-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-04 | Apple | [Federal case: Petteway v. Apple Inc](https://www.courtlistener.com/docket/75335372/petteway-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-04 | Apple | [Federal case: MemoryWeb, LLC v. Apple, Inc.](https://www.courtlistener.com/docket/61631592/memoryweb-llc-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-04 | Apple | [Federal case: Doe - 25 v. Apple, Inc.](https://www.courtlistener.com/docket/75069926/doe-25-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-04 | Apple | [Federal case: Kapil v. Apple Inc.](https://www.courtlistener.com/docket/73711491/kapil-v-apple-inc/) |  |
 | 2 | R4 | 2026-12-03 | Anthropic, PBC, Salesforce | [Salesforce, Inc. (CRM) 10-Q filed 2026-12-03 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/0001108524-26-000260-index.htm) |  |
 | 2 | R2 | 2026-12-03 | OpenAI | [Federal case: Vredenburgh v. OpenAI OpCo, LLC](https://www.courtlistener.com/docket/74800416/vredenburgh-v-openai-opco-llc/) |  |
 | 2 | R2 | 2026-12-03 | Microsoft | [Federal case: GAVRIC v. MICROSOFT CORPORATION](https://www.courtlistener.com/docket/70474793/gavric-v-microsoft-corporation/) |  |
@@ -316,5 +318,3 @@ Leads by rule: R1 7, R2 547, R3 18, R4 124, R5 41, R6 21, R7 12
 | 2 | R2 | 2026-11-28 | Microsoft | [Federal case: Dayal Family LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/74775710/dayal-family-llc-v-microsoft-corporation/) |  |
 | 2 | R2 | 2026-11-27 | Alphabet / Google | [Federal case: Gendron v. Google LLC](https://www.courtlistener.com/docket/72533900/gendron-v-google-llc/) |  |
 | 2 | R2 | 2026-11-27 | Amazon / AWS | [Federal case: Alan Dale Dickinson v. Amazon.com, Inc.](https://www.courtlistener.com/docket/74907514/alan-dale-dickinson-v-amazoncom-inc/) |  |
-| 2 | R2 | 2026-11-27 | Meta Platforms | [Federal case: MAZIE v. META PLATFORMS, INC.](https://www.courtlistener.com/docket/73420534/mazie-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-27 | Meta Platforms | [Federal case: KIPP Delta Public Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75134470/kipp-delta-public-schools-v-meta-platforms-inc/) |  |
