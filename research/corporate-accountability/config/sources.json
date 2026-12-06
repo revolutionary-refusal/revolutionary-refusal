@@ -20,7 +20,9 @@
     "425",
     "DEFM14A",
     "10-K/A",
-    "8-K/A"
+    "8-K/A",
+    "NT 10-Q",
+    "NT 10-K"
   ],
   "sec_lookback_days": 21,
   "sec_8k_item_labels": {

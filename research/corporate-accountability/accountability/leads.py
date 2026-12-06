@@ -8,14 +8,15 @@ from __future__ import annotations
 import collections
 import datetime as dt
 
-STRUCTURE_FORMS = {"SC 13D", "SC 13D/A", "SCHEDULE 13D", "S-4", "425", "DEFM14A", "S-1", "S-1/A", "424B4"}
+STRUCTURE_FORMS = {"SC 13D", "SC 13D/A", "SCHEDULE 13D", "S-4", "425", "DEFM14A", "S-1", "S-1/A", "424B4",
+                   "NT 10-Q", "NT 10-K"}  # Form 12b-25 late-filing notices, like 8-K Item 4.02 non-reliance
 STRUCTURE_ITEMS = {"1.01", "1.02", "2.01", "2.06", "4.02", "5.01"}
 STRONG_SIGNALS = {"complaint-or-charge (allegation)", "settlement-or-order", "ruling", "market-investigation"}
 
 RULES = {
     "R1": "A regulator or oversight body published something naming a watched entity",
     "R2": "A federal court case naming a watched entity as a party was first observed",
-    "R3": "A watched entity filed an ownership, control, offering or material-agreement disclosure",
+    "R3": "A watched entity filed an ownership, control, offering or material-agreement disclosure, or a reporting-reliability notice (non-reliance, late filing)",
     "R4": "A watched entity was named in another company's SEC filing (dependency or investment disclosure)",
     "R5": "A federal contract of $1M or more to a watched entity was first observed",
     "R6": "A watched entity registered a new lobbying relationship or reported $500k+ in a quarter",

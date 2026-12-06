@@ -195,6 +195,21 @@ class TestAdaptersOffline(unittest.TestCase):
             sources.sec_fulltext(c)
         self.assertIn("forms=D&", seen[0])
 
+    def test_sec_submissions_keeps_late_filing_notice(self):
+        # Observed 2026-12-06: NVIDIA's NT 10-Q (Form 12b-25) filed 2026-12-04 was not collected because
+        # "NT 10-Q" was missing from sec_forms_of_interest.
+        sub = {"name": "NVIDIA CORP", "filings": {"recent": {
+            "form": ["NT 10-Q", "4"], "filingDate": ["2026-11-22", "2026-11-22"],
+            "accessionNumber": ["0001045810-26-000095", "0001197647-26-000015"],
+            "primaryDocument": ["q3fy27nt10-q.htm", "form4.xml"], "items": ["", ""], "reportDate": ["2026-10-25", ""]}}}
+        c = ctx()
+        c.entities = [e for e in ENTITIES if e["id"] == "nvidia"]
+        with mock.patch.object(sources, "CONTACT", "test@example.org"), \
+                mock.patch.object(sources, "fetch_json", return_value=sub):
+            out = sources.sec_submissions(c)
+        self.assertEqual([r["meta"]["form"] for r in out], ["NT 10-Q"])
+        self.assertEqual(leads.score_record(out[0]), [("R3", 3)])
+
     def test_rss_parsing_and_lookback(self):
         body = (FIX / "feed.xml").read_bytes()
         c = ctx()

@@ -82,6 +82,7 @@ Requires Python 3.9+ and nothing else. `SEC_CONTACT` is required by SEC's fair-a
 - No state-level sources yet (state AGs, public utility commissions), although D5 matters most there.
 - federalregister.gov document pages and their `full_text` HTML/TXT versions redirect honest automated clients to `unblock.federalregister.gov` (observed 2026-11-29). The JSON API (`/api/v1/documents/<number>.json`) and the GovInfo PDF (`govinfo.gov/content/pkg/FR-<date>/pdf/<number>.pdf`) still answer, so findings cite those. Ledger records keep the canonical federalregister.gov URL, which works in a browser.
 - EDGAR full-text search applies an amendment form as an extra AND filter, so `forms=D,D/A` matched nothing. From 2026-11-29 the adapter drops `X/A` when `X` is also listed, because root forms already include their amendments (`fulltext_forms`, tested offline). Form D records before that date are missing from the ledger.
+- Late-filing notices (Form 12b-25: `NT 10-Q`, `NT 10-K`) were not among the watched form types until 2026-12-06. NVIDIA's NT 10-Q of 2026-12-04 was found by manual review (F-019), not by the collector. From 2026-12-06 these forms are collected and trigger R3, as 8-K Item 4.02 non-reliance already did (tested offline). Notices filed before that date are missing from the ledger.
 
 ## Origin
 
