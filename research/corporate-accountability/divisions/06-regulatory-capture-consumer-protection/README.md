@@ -14,14 +14,16 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Palantir Technologies, Andreessen Horowitz
 
-## Records first seen in the last 30 days (679)
+## Records first seen in the last 30 days (682)
 
-By kind: court-record 410, lobbying-disclosure 203, regulator-statement 25, regulator-notice 19, regulatory-filing 17, oversight-report 3, complaint-database 2
+By kind: court-record 412, lobbying-disclosure 203, regulator-statement 25, regulator-notice 19, regulatory-filing 18, oversight-report 3, complaint-database 2
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: ANANGONO v. AMAZON.COM SERVICES, LLC](https://www.courtlistener.com/docket/75077710/anangono-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Blanchard obo B.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75354088/blanchard-obo-bc-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: R.E. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75280027/re-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: J.S. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75292099/js-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mingo County Board of Education v. Meta Platforms,Inc.](https://www.courtlistener.com/docket/74936533/mingo-county-board-of-education-v-meta-platformsinc/) | Meta Platforms |  |
@@ -32,6 +34,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Coulterville Community Unit School District No. 1 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75247922/coulterville-community-unit-school-district-no-1-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: H.T. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75275185/ht-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Milam v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75295649/milam-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-04 | U.S. Securities and Exchange Commission (EDGAR) | [NVIDIA CORP filed NT 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm) | NVIDIA |  |
 | 2026-12-04 | U.S. Securities and Exchange Commission (EDGAR) | [AMAZON COM INC filed 8-K (Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm) | Amazon / AWS |  |
 | 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rockman v. OpenAI Inc.](https://www.courtlistener.com/docket/73172964/rockman-v-openai-inc/) | OpenAI |  |
 | 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Komor v. Anthropic, PBC](https://www.courtlistener.com/docket/75335672/komor-v-anthropic-pbc/) | Anthropic, PBC |  |
@@ -219,10 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Jones v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75235344/jones-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-11-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Parmar v. Google LLC](https://www.courtlistener.com/docket/74726352/parmar-v-google-llc/) | Alphabet / Google |  |
 | 2026-11-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Stonelake v. Meta Platforms Inc](https://www.courtlistener.com/docket/69747324/stonelake-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-11-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Academia Sinica v. Microsoft Corporation](https://www.courtlistener.com/docket/73346866/academia-sinica-v-microsoft-corporation/) | Microsoft |  |
-| 2026-11-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sandpiper CDN, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/74262795/sandpiper-cdn-llc-v-microsoft-corporation/) | Microsoft |  |
-| 2026-11-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Dayal Family LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/74775710/dayal-family-llc-v-microsoft-corporation/) | Microsoft |  |
 
-_479 older rows omitted here; all are in `ledger/`._
+_482 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

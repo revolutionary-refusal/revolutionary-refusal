@@ -2,22 +2,23 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-06T00:08:07+00:00 UTC / 2026-12-06 02:08 Asia/Jerusalem.
+Generated 2026-12-06T08:55:08+00:00 UTC / 2026-12-06 10:55 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
 - **R1** A regulator or oversight body published something naming a watched entity
 - **R2** A federal court case naming a watched entity as a party was first observed
-- **R3** A watched entity filed an ownership, control, offering or material-agreement disclosure
+- **R3** A watched entity filed an ownership, control, offering or material-agreement disclosure, or a reporting-reliability notice (non-reliance, late filing)
 - **R4** A watched entity was named in another company's SEC filing (dependency or investment disclosure)
 - **R5** A federal contract of $1M or more to a watched entity was first observed
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 7, R2 559, R3 18, R4 124, R5 41, R6 21, R7 12
+Leads by rule: R1 7, R2 561, R3 19, R4 124, R5 41, R6 21, R7 12
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
+| 3 | R3 | 2026-12-04 | NVIDIA | [NVIDIA CORP filed NT 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm) |  |
 | 3 | R1 | 2026-12-02 | Microsoft | [Microsoft’s business software ecosystem](https://www.gov.uk/cma-cases/microsofts-business-software-ecosystem) |  |
 | 3 | R1 | 2026-12-02 | Microsoft | [Proposed decision: SMS investigation into Microsoft’s business software ecosystem](https://www.gov.uk/government/consultations/proposed-decision-sms-investigation-into-microsofts-business-software-ecosystem) |  |
 | 3 | R3 | 2026-11-25 | Anthropic, PBC | [Anthropic, PBC filed 8-K (Item 1.01: Entry into a material definitive agreement; Item 3.02; Item 3.03; Item 5.03; Item 7.01: Regulation FD disclosure; Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) |  |
@@ -69,6 +70,8 @@ Leads by rule: R1 7, R2 559, R3 18, R4 124, R5 41, R6 21, R7 12
 | 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: Coulterville Community Unit School District No. 1 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75247922/coulterville-community-unit-school-district-no-1-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: H.T. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75275185/ht-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: Milam v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75295649/milam-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-05 | Amazon / AWS | [Federal case: ANANGONO v. AMAZON.COM SERVICES, LLC](https://www.courtlistener.com/docket/75077710/anangono-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: Blanchard obo B.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75354088/blanchard-obo-bc-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-04 | Amazon / AWS | [Federal case: Guidry v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74848107/guidry-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-12-04 | Meta Platforms | [Federal case: Dickinson v. Meta Platforms Inc](https://www.courtlistener.com/docket/73172218/dickinson-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-04 | OpenAI | [Federal case: OverDrive, Inc. v. OpenAI OpCo, LLC](https://www.courtlistener.com/docket/71932115/overdrive-inc-v-openai-opco-llc/) |  |
@@ -315,6 +318,3 @@ Leads by rule: R1 7, R2 559, R3 18, R4 124, R5 41, R6 21, R7 12
 | 2 | R2 | 2026-11-30 | Apple | [Federal case: UUSI, LLC v. Apple, Inc.](https://www.courtlistener.com/docket/7585439/uusi-llc-v-apple-inc/) |  |
 | 2 | R2 | 2026-11-30 | Apple | [Federal case: Garfias v. Apple Inc.](https://www.courtlistener.com/docket/73462500/garfias-v-apple-inc/) |  |
 | 2 | R2 | 2026-11-30 | Apple | [Federal case: Crestone IP Management, LLC v. Apple Inc.](https://www.courtlistener.com/docket/73629279/crestone-ip-management-llc-v-apple-inc/) |  |
-| 2 | R2 | 2026-11-30 | Apple | [Federal case: BridgeNine Corp. v. Apple Inc.](https://www.courtlistener.com/docket/74934213/bridgenine-corp-v-apple-inc/) |  |
-| 2 | R2 | 2026-11-30 | Apple | [Federal case: Povanesso v. Apple, Inc.](https://www.courtlistener.com/docket/73360345/povanesso-v-apple-inc/) |  |
-| 2 | R2 | 2026-11-30 | Apple | [Federal case: Romero v. Apple, Inc.](https://www.courtlistener.com/docket/75238664/romero-v-apple-inc/) |  |
