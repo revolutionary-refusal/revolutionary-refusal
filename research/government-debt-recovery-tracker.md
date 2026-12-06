@@ -329,3 +329,27 @@ Sources:
 - https://www.justice.gov/usao-ndtx/pr/commercial-refrigerator-manufacturer-settles-ppp-lawsuit-3-million
 
 Backlog: Galata agreement pages and signatures visually checked; first installment checkpoint 2026-12-11; confirm receipts and dismissal docket, and obtain Turbo Air agreement. No requests submitted.
+
+
+## 2026-12-05 — Criminal restitution: Medicare and pandemic relief
+
+| ID | Obligor | Creditor / victim | Legal basis | Ordered amount | Actual recovered | Outstanding as of 2026-12-05 |
+| --- | --- | --- | --- | ---: | --- | --- |
+| D-031 | Lynn Galbraith | United States / Medicare (reported victim; judgment allocation pending) | Criminal health care fraud, C.D. Cal. 8:26-cr-00089-JAK | $2,140,606 (DOJ-reported order, 2026-12-03) | UNKNOWN | UNKNOWN |
+| D-032 | Reginald Douglas | Victims of wire fraud including public programs; judgment allocation pending | Criminal restitution, N.D. Ga. | Approximately $4,800,000 (DOJ-reported order, 2026-12-03) | UNKNOWN | UNKNOWN |
+| D-033 | Rashad Avery | Victim allocation pending | Related criminal restitution, N.D. Ga. | $316,469.67 (prior order reported 2026-12-04) | UNKNOWN | UNKNOWN |
+| D-034 | Chris Elvins Constant | Victim allocation pending | Related criminal restitution, N.D. Ga. | $6,397,932.12 (prior order reported 2026-12-04) | UNKNOWN | UNKNOWN |
+
+PROVEN: DOJ reports Galbraith's guilty plea 2026-08-27 and restitution ordered 2026-12-03. Filed information dated 2026-06-21, paragraphs 13 and 16 (visually inspected pages 1, 4, 5), alleges $2,266,694.88 in claims and $2,140,606.07 in Medicare payments during approximately 2021-04-01–2024-02-29. Difference $126,088.81 is billed but not paid according to these figures, not additional debt. The charging instrument names Azure Hospice Care, Inc.; it alleges payments through JPMorgan Chase, with no allegation of bank wrongdoing. DOJ's reported restitution is seven cents below the charging instrument's payment figure; rounding is a plausible explanation, not proof of judgment terms. The August plea release corroborates approximate payments and the court calendar confirms case and sentencing date. HHS OIG republishes DOJ's announcement, not independent receipt verification. Do not count the claims, payment and restitution together; the named debtor is the individual, not automatically the company or bank.
+
+DOJ's 2026-12-04 announcement reports Douglas's guilty plea 2026-08-18 and sentence 2026-12-03 plus two related previously ordered restitution amounts. These three orders may overlap in victim losses; no combined recoverable total is asserted. The 2025-08-15 initial case announcement alleged over $9 million in loans across defendants; this is not a final loss finding and must not be added to restitution. The later announcement reports over $6.3 million in loss attributed to Douglas, a distinct measure from the approximately $4.8 million order. Five other guilty pleas await sentencing; four defendants face pending charges and retain presumption of innocence. No additional misconduct inferred (SUSPECTED: none). UNVERIFIED: signed judgments, exact Douglas amount, joint-and-several allocations, public versus private victim amounts, payment schedules, collections, forfeiture credits, and current balances. No substantiated financial link to CUFI, AIPAC or UDP.
+
+Sources:
+- https://www.justice.gov/fraud/media/1447361/dl
+- https://www.justice.gov/usao-cdca/pr/anaheim-woman-pleads-guilty-submitting-more-22-million-fraudulent-hospice-care-claims
+- https://www.justice.gov/usao-cdca/pr/nurse-who-ran-oc-hospice-care-facility-sentenced-15-months-federal-prison-running
+- https://www.oig.hhs.gov/fraud/enforcement/nurse-who-ran-oc-hospice-care-facility-sentenced-to-15-months-in-federal-prison-for-running-multimillion-dollar-medicare-fraud/
+- https://www.justice.gov/usao-ndga/pr/leader-pandemic-fraud-scheme-sentenced-over-five-years-federal-prison
+- https://www.justice.gov/usao-ndga/pr/ten-individuals-charged-9-million-federal-loan-fraud-and-money-laundering
+
+Backlog: completed amount classification and cross-source comparison; obtain signed judgments and victim/payment schedules, DOJ Financial Litigation Unit collection and credit records; retain 2027-01-14, 2027-02-03 and 2027-02-17 related sentencing checkpoints. No requests submitted.
