@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-05T15:39:59+00:00 UTC / 2026-12-05 17:39 Asia/Jerusalem.
+Generated 2026-12-06T00:08:07+00:00 UTC / 2026-12-06 02:08 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 7, R2 549, R3 18, R4 124, R5 41, R6 21, R7 12
+Leads by rule: R1 7, R2 559, R3 18, R4 124, R5 41, R6 21, R7 12
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -59,6 +59,16 @@ Leads by rule: R1 7, R2 549, R3 18, R4 124, R5 41, R6 21, R7 12
 | 3 | R5 | 2025-01-31 | Oracle | [Federal contract: Department of Agriculture to ORACLE AMERICA, INC., $27,450,515 (award 12314425F0071)](https://www.usaspending.gov/award/CONT_AWD_12314425F0071_1205_12314424G0070_1205) |  |
 | 3 | R5 | 2024-07-17 | Microsoft | [Federal contract: Department of Agriculture to MICROSOFT CORPORATION, $114,888,285 (award 12314424F0350)](https://www.usaspending.gov/award/CONT_AWD_12314424F0350_1205_12314424G0011_1205) |  |
 | 3 | R5 | 2021-06-14 | Amazon / AWS | [Federal contract: General Services Administration to AMAZON WEB SERVICES, INC., $104,554,319 (award 47QDCB21F0015)](https://www.usaspending.gov/award/CONT_AWD_47QDCB21F0015_4732_47QTCA19D000C_4732) |  |
+| 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: R.E. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75280027/re-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: J.S. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75292099/js-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: Mingo County Board of Education v. Meta Platforms,Inc.](https://www.courtlistener.com/docket/74936533/mingo-county-board-of-education-v-meta-platformsinc/) |  |
+| 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: Fouke School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75291951/fouke-school-district-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: L.B. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75275849/lb-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: Pendleton County Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75179606/pendleton-county-schools-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: A.H. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75273923/ah-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: Coulterville Community Unit School District No. 1 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75247922/coulterville-community-unit-school-district-no-1-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: H.T. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75275185/ht-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: Milam v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75295649/milam-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-04 | Amazon / AWS | [Federal case: Guidry v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74848107/guidry-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-12-04 | Meta Platforms | [Federal case: Dickinson v. Meta Platforms Inc](https://www.courtlistener.com/docket/73172218/dickinson-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-04 | OpenAI | [Federal case: OverDrive, Inc. v. OpenAI OpCo, LLC](https://www.courtlistener.com/docket/71932115/overdrive-inc-v-openai-opco-llc/) |  |
@@ -308,13 +318,3 @@ Leads by rule: R1 7, R2 549, R3 18, R4 124, R5 41, R6 21, R7 12
 | 2 | R2 | 2026-11-30 | Apple | [Federal case: BridgeNine Corp. v. Apple Inc.](https://www.courtlistener.com/docket/74934213/bridgenine-corp-v-apple-inc/) |  |
 | 2 | R2 | 2026-11-30 | Apple | [Federal case: Povanesso v. Apple, Inc.](https://www.courtlistener.com/docket/73360345/povanesso-v-apple-inc/) |  |
 | 2 | R2 | 2026-11-30 | Apple | [Federal case: Romero v. Apple, Inc.](https://www.courtlistener.com/docket/75238664/romero-v-apple-inc/) |  |
-| 2 | R2 | 2026-11-30 | Apple | [Federal case: Despins v. Apple Inc.](https://www.courtlistener.com/docket/68241987/despins-v-apple-inc/) |  |
-| 2 | R2 | 2026-11-29 | Alphabet / Google | [Federal case: Parmar v. Google LLC](https://www.courtlistener.com/docket/74726352/parmar-v-google-llc/) |  |
-| 2 | R2 | 2026-11-29 | Meta Platforms | [Federal case: Stonelake v. Meta Platforms Inc](https://www.courtlistener.com/docket/69747324/stonelake-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-28 | Amazon / AWS | [Federal case: Ligeri v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73697335/ligeri-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-11-28 | Amazon / AWS | [Federal case: Rodriguez v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75072950/rodriguez-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-11-28 | Microsoft | [Federal case: Academia Sinica v. Microsoft Corporation](https://www.courtlistener.com/docket/73346866/academia-sinica-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-11-28 | Microsoft | [Federal case: Sandpiper CDN, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/74262795/sandpiper-cdn-llc-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-11-28 | Microsoft | [Federal case: Dayal Family LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/74775710/dayal-family-llc-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-11-27 | Alphabet / Google | [Federal case: Gendron v. Google LLC](https://www.courtlistener.com/docket/72533900/gendron-v-google-llc/) |  |
-| 2 | R2 | 2026-11-27 | Amazon / AWS | [Federal case: Alan Dale Dickinson v. Amazon.com, Inc.](https://www.courtlistener.com/docket/74907514/alan-dale-dickinson-v-amazoncom-inc/) |  |

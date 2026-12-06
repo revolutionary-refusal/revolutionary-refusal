@@ -14,14 +14,26 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (944)
+## Records first seen in the last 30 days (956)
 
-By kind: court-record 458, regulatory-filing 277, company-statement 120, government-award 63, regulator-notice 13, oversight-report 5, regulator-statement 4, lobbying-disclosure 4
+By kind: court-record 468, regulatory-filing 277, company-statement 122, government-award 63, regulator-notice 13, oversight-report 5, regulator-statement 4, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+|  | Anthropic | [Anthropic published a new page: joint statement cryptography (title derived from URL)](https://www.anthropic.com/news/joint-statement-cryptography) | Anthropic, PBC |  |
+| 2026-12-05 | OpenAI | [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) | Anthropic, PBC, OpenAI |  |
+| 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: R.E. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75280027/re-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: J.S. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75292099/js-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mingo County Board of Education v. Meta Platforms,Inc.](https://www.courtlistener.com/docket/74936533/mingo-county-board-of-education-v-meta-platformsinc/) | Meta Platforms |  |
+| 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Fouke School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75291951/fouke-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: L.B. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75275849/lb-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Pendleton County Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75179606/pendleton-county-schools-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: A.H. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75273923/ah-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Coulterville Community Unit School District No. 1 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75247922/coulterville-community-unit-school-district-no-1-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: H.T. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75275185/ht-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Milam v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75295649/milam-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-04 | U.S. Securities and Exchange Commission (EDGAR) | [AMAZON COM INC filed 8-K (Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm) | Amazon / AWS |  |
 | 2026-12-04 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [WEC ENERGY GROUP, INC. (WEC) 8-K filed 2026-12-04 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/783325/000078332526000117/0000783325-26-000117-index.htm) | OpenAI |  |
 | 2026-12-04 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Snowflake Inc. (SNOW) 10-Q filed 2026-12-04 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1640147/000164014726000051/0001640147-26-000051-index.htm) | OpenAI, Snowflake |  |
@@ -210,19 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Big Hollow School District 38 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75141608/big-hollow-school-district-38-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Beechwood Independent School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74695693/beechwood-independent-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Phillips v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75124289/phillips-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Washington v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75123803/washington-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Eleazer v. Oracle America, Inc.](https://www.courtlistener.com/docket/68935593/3/) | Oracle |  |
-| 2026-12-01 | Federal Register (Federal Deposit Insurance Corporation) | [Notice: Request for Information Regarding Information Technology Exams](https://www.federalregister.gov/documents/2026/12/01/2026-24372/request-for-information-regarding-information-technology-exams) |  | rulemaking |
-| 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Rubrik, Inc. (RBRK) 8-K filed 2026-11-30 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/0001943896-26-000063-index.htm) | Anthropic, PBC |  |
-| 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [ONE Nuclear Energy Inc. (ONEN) 8-K filed 2026-11-30 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/1846416/000149315226054663/0001493152-26-054663-index.htm) |  |  |
-| 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [ONE Nuclear Energy Inc. (ONEN) 8-K filed 2026-11-30 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/1846416/000149315226054663/0001493152-26-054663-index.htm) |  |  |
-| 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [BALCHEM CORP (BCPC) 8-K filed 2026-11-30 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/9326/000114036126046095/0001140361-26-046095-index.htm) |  |  |
-| 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Mobility (USA) Corp S-4/A filed 2026-11-30 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2142558/000119312526482144/0001193125-26-482144-index.htm) |  |  |
-| 2026-11-30 | OpenAI | [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future) | OpenAI |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Many Worlds 2T Innovations LLC v. OpenAI OpCo, LLC](https://www.courtlistener.com/docket/74727267/many-worlds-2t-innovations-llc-v-openai-opco-llc/) | OpenAI |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Concord Music Group, Inc. v. Anthropic PBC](https://www.courtlistener.com/docket/68889092/concord-music-group-inc-v-anthropic-pbc/) | Anthropic, PBC |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: BMG Rights Management (US) LLC v. Anthropic PBC](https://www.courtlistener.com/docket/72505829/bmg-rights-management-us-llc-v-anthropic-pbc/) | Anthropic, PBC |  |
 
-_744 older rows omitted here; all are in `ledger/`._
+_756 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
