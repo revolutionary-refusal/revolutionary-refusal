@@ -353,3 +353,22 @@ Sources:
 - https://www.justice.gov/usao-ndga/pr/ten-individuals-charged-9-million-federal-loan-fraud-and-money-laundering
 
 Backlog: completed amount classification and cross-source comparison; obtain signed judgments and victim/payment schedules, DOJ Financial Litigation Unit collection and credit records; retain 2027-01-14, 2027-02-03 and 2027-02-17 related sentencing checkpoints. No requests submitted.
+
+
+## 2026-12-06 — PACAF IT procurement: second guilty plea and D-001 correction
+
+| ID | Obligor | Creditor / beneficiary | Legal basis | Amount | Actual recovered | Outstanding as of 2026-12-06 |
+| --- | --- | --- | --- | ---: | ---: | --- |
+| D-035 | Robert Manning | United States / DoD | Restitution commitment, D. Hawaii 1:26-cr-00121-SASP, guilty plea 2026-12-04 | At least $1,872,881 | UNKNOWN | UNKNOWN; final judgment pending verification |
+| R-011 | Robert Manning | United States | Criminal forfeiture, same case | $521,920 | $521,920 (DOJ-reported forfeited, not verified victim disbursement) | Not applicable; no additional forfeiture balance established |
+
+D-001 correction (append-only): Alan Haywood James, case 1:26-cr-00031-SASP, document 12 filed 2026-04-01, pp. 8–9 and 27: exact minimum restitution commitment $1,451,656.80, replacing rounded $1,450,000 for analysis (difference $1,656.80). Agreement requires delivery of that amount at least five business days before sentencing, applicable to assessments and restitution under judgment. No receipt or sentencing judgment retrieved. Joint-and-several liability for shared conduct expressly contemplated; do not add either defendant's restitution commitments to a unique recoverable balance.
+
+PROVEN: Manning information filed 2026-10-21 (pp. 1, 5 visually inspected) specified approximately $521,920 forfeiture; DOJ 2026-12-04 reports that exact amount forfeited and guilty plea on four counts. DOJ reports at least $14 million contract overpayment for Manning and identifies this as the second plea in the investigation. James's filed plea stipulates at least $37 million overpayment for the wider 2016–2025 conduct; overlapping periods and common investigation preclude adding $14m and $37m. No subtraction of forfeiture from restitution without documented victim credit. Forfeited funds are not automatically restitution collected. SUSPECTED: no additional wrongdoing inferred. UNVERIFIED: Manning signed plea, final judgments, sentencing dates, restitution collections, allocation and credit of forfeiture, contract-by-contract overlap. No financial connection to CUFI, AIPAC or UDP established.
+
+Sources:
+- https://www.justice.gov/opa/pr/contractor-pleads-guilty-conspiracy-involving-wire-fraud-money-laundering-bribery-and-bid
+- https://www.justice.gov/atr/media/1470311/dl?inline=
+- https://www.justice.gov/atr/media/1434041/dl
+
+Backlog: D-001 precision and payment terms verified; D-035/R-011 added. Next evidence: judgments in both cases, court clerk receipt and allocation records, forfeiture disposition and joint liability schedule. No requests submitted.
