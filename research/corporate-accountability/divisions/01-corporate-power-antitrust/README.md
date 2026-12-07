@@ -14,14 +14,16 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (772)
+## Records first seen in the last 30 days (774)
 
-By kind: court-record 501, regulatory-filing 115, regulator-statement 109, lobbying-disclosure 24, regulator-notice 18, oversight-report 5
+By kind: court-record 503, regulatory-filing 115, regulator-statement 109, lobbying-disclosure 24, regulator-notice 18, oversight-report 5
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-06 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Colon obo J.C. v. Google LLC](https://www.courtlistener.com/docket/75366712/colon-obo-jc-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-06 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Cechvala obo L.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75365838/cechvala-obo-lc-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: ANANGONO v. AMAZON.COM SERVICES, LLC](https://www.courtlistener.com/docket/75077710/anangono-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Blanchard obo B.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75354088/blanchard-obo-bc-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: R.E. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75280027/re-v-meta-platforms-inc/) | Meta Platforms |  |
@@ -220,9 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sandpiper CDN, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/70642050/sandpiper-cdn-llc-v-microsoft-corporation/) | Microsoft |  |
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Woods v. Microsoft Corporation](https://www.courtlistener.com/docket/73559590/woods-v-microsoft-corporation/) | Microsoft |  |
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Basich v. Microsoft Corporation](https://www.courtlistener.com/docket/72237819/basich-v-microsoft-corporation/) | Microsoft |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: MICROSOFT CORPORATION v. DOES 1-2](https://www.courtlistener.com/docket/14814778/microsoft-corporation-v-does-1-2/) | Microsoft |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: NetLens Technologies Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/72202856/netlens-technologies-inc-v-microsoft-corporation/) | Microsoft |  |
 
-_572 older rows omitted here; all are in `ledger/`._
+_574 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

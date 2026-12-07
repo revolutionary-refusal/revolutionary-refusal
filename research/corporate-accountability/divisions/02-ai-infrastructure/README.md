@@ -14,14 +14,16 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (959)
+## Records first seen in the last 30 days (961)
 
-By kind: court-record 470, regulatory-filing 278, company-statement 122, government-award 63, regulator-notice 13, oversight-report 5, regulator-statement 4, lobbying-disclosure 4
+By kind: court-record 472, regulatory-filing 278, company-statement 122, government-award 63, regulator-notice 13, oversight-report 5, regulator-statement 4, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-06 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Colon obo J.C. v. Google LLC](https://www.courtlistener.com/docket/75366712/colon-obo-jc-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-06 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Cechvala obo L.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75365838/cechvala-obo-lc-v-meta-platforms-inc/) | Meta Platforms |  |
 |  | Anthropic | [Anthropic published a new page: joint statement cryptography (title derived from URL)](https://www.anthropic.com/news/joint-statement-cryptography) | Anthropic, PBC |  |
 | 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: ANANGONO v. AMAZON.COM SERVICES, LLC](https://www.courtlistener.com/docket/75077710/anangono-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Blanchard obo B.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75354088/blanchard-obo-bc-v-meta-platforms-inc/) | Meta Platforms |  |
@@ -220,9 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Truesight Communications LLC v. Google LLC](https://www.courtlistener.com/docket/75082694/truesight-communications-llc-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sophia, individually and as parent and next friend of R.W. and V.W., minors v. Google LLC](https://www.courtlistener.com/docket/75274491/sophia-individually-and-as-parent-and-next-friend-of-rw-and-vw-minors/) | Alphabet / Google |  |
 | 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Amazon.com, Inc. v. Khong](https://www.courtlistener.com/docket/74977658/amazoncom-inc-v-khong/) | Amazon / AWS |  |
-| 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wallace v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/72420394/wallace-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: SimpliSmart LLC v. AMAZON.COM, INC.](https://www.courtlistener.com/docket/75279783/simplismart-llc-v-amazoncom-inc/) | Amazon / AWS |  |
 
-_759 older rows omitted here; all are in `ledger/`._
+_761 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

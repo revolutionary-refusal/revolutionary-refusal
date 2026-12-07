@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-06T15:42:14+00:00 UTC / 2026-12-06 17:42 Asia/Jerusalem.
+Generated 2026-12-07T00:16:21+00:00 UTC / 2026-12-07 02:16 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 7, R2 561, R3 19, R4 124, R5 41, R6 21, R7 12
+Leads by rule: R1 7, R2 563, R3 19, R4 124, R5 41, R6 21, R7 12
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -60,6 +60,8 @@ Leads by rule: R1 7, R2 561, R3 19, R4 124, R5 41, R6 21, R7 12
 | 3 | R5 | 2025-01-31 | Oracle | [Federal contract: Department of Agriculture to ORACLE AMERICA, INC., $27,450,515 (award 12314425F0071)](https://www.usaspending.gov/award/CONT_AWD_12314425F0071_1205_12314424G0070_1205) |  |
 | 3 | R5 | 2024-07-17 | Microsoft | [Federal contract: Department of Agriculture to MICROSOFT CORPORATION, $114,888,285 (award 12314424F0350)](https://www.usaspending.gov/award/CONT_AWD_12314424F0350_1205_12314424G0011_1205) |  |
 | 3 | R5 | 2021-06-14 | Amazon / AWS | [Federal contract: General Services Administration to AMAZON WEB SERVICES, INC., $104,554,319 (award 47QDCB21F0015)](https://www.usaspending.gov/award/CONT_AWD_47QDCB21F0015_4732_47QTCA19D000C_4732) |  |
+| 2 | R2 | 2026-12-06 | Alphabet / Google | [Federal case: Colon obo J.C. v. Google LLC](https://www.courtlistener.com/docket/75366712/colon-obo-jc-v-google-llc/) |  |
+| 2 | R2 | 2026-12-06 | Meta Platforms | [Federal case: Cechvala obo L.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75365838/cechvala-obo-lc-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: R.E. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75280027/re-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: J.S. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75292099/js-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: Mingo County Board of Education v. Meta Platforms,Inc.](https://www.courtlistener.com/docket/74936533/mingo-county-board-of-education-v-meta-platformsinc/) |  |
@@ -316,5 +318,3 @@ Leads by rule: R1 7, R2 561, R3 19, R4 124, R5 41, R6 21, R7 12
 | 2 | R2 | 2026-11-30 | Meta Platforms | [Federal case: Kim v. Meta Platforms Inc.](https://www.courtlistener.com/docket/73469187/kim-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-11-30 | Meta Platforms | [Federal case: Malden Public Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75170639/malden-public-schools-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-11-30 | Apple | [Federal case: UUSI, LLC v. Apple, Inc.](https://www.courtlistener.com/docket/7585439/uusi-llc-v-apple-inc/) |  |
-| 2 | R2 | 2026-11-30 | Apple | [Federal case: Garfias v. Apple Inc.](https://www.courtlistener.com/docket/73462500/garfias-v-apple-inc/) |  |
-| 2 | R2 | 2026-11-30 | Apple | [Federal case: Crestone IP Management, LLC v. Apple Inc.](https://www.courtlistener.com/docket/73629279/crestone-ip-management-llc-v-apple-inc/) |  |

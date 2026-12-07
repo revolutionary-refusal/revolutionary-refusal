@@ -14,14 +14,16 @@
 
 Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, Apple, IBM, Salesforce, Snowflake, Palantir Technologies, Equinix, Digital Realty, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (544)
+## Records first seen in the last 30 days (546)
 
-By kind: court-record 467, regulatory-filing 35, government-award 20, regulator-statement 10, company-statement 4, oversight-report 3, complaint-database 2, lobbying-disclosure 2, regulator-notice 1
+By kind: court-record 469, regulatory-filing 35, government-award 20, regulator-statement 10, company-statement 4, oversight-report 3, complaint-database 2, lobbying-disclosure 2, regulator-notice 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-06 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Colon obo J.C. v. Google LLC](https://www.courtlistener.com/docket/75366712/colon-obo-jc-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-06 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Cechvala obo L.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75365838/cechvala-obo-lc-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: ANANGONO v. AMAZON.COM SERVICES, LLC](https://www.courtlistener.com/docket/75077710/anangono-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Blanchard obo B.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75354088/blanchard-obo-bc-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: R.E. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75280027/re-v-meta-platforms-inc/) | Meta Platforms |  |
@@ -220,9 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Despins v. Apple Inc.](https://www.courtlistener.com/docket/68241987/despins-v-apple-inc/) | Apple |  |
 | 2026-11-30 | U.S. Consumer Financial Protection Bureau, Consumer Complaint Database | [CFPB complaints received 2026-11: 616,678 total; most-named companies: Experian Information Solutions Inc. 219,011, TRANSUNION INTERMEDIATE HOLDINGS, INC. 215,900, EQUIFAX, INC. 138,743, LEXISNEXIS 2,340, BANK OF AMERICA, NATIONAL ASSOCIATION 2,006](https://www.consumerfinance.gov/data-research/consumer-complaints/search/?date_received_min=2026-11-01&date_received_max=2026-11-30&tab=Trends) | Bank of America, Citigroup, Equifax, Experian, JPMorgan Chase, TransUnion, Wells Fargo |  |
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Zurfluh v. Google LLC](https://www.courtlistener.com/docket/74796685/zurfluh-v-google-llc/) | Alphabet / Google |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Arcell v. Google LLC](https://www.courtlistener.com/docket/75204749/arcell-v-google-llc/) | Alphabet / Google |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Melo v. Google LLC](https://www.courtlistener.com/docket/71680030/melo-v-google-llc/) | Alphabet / Google |  |
 
-_344 older rows omitted here; all are in `ledger/`._
+_346 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
