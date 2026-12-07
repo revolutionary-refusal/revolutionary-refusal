@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-07T00:16:21+00:00 UTC / 2026-12-07 02:16 Asia/Jerusalem.
+Generated 2026-12-07T19:39:05+00:00 UTC / 2026-12-07 21:39 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 7, R2 563, R3 19, R4 124, R5 41, R6 21, R7 12
+Leads by rule: R1 7, R2 590, R3 19, R4 126, R5 41, R6 21, R7 12
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -60,6 +60,35 @@ Leads by rule: R1 7, R2 563, R3 19, R4 124, R5 41, R6 21, R7 12
 | 3 | R5 | 2025-01-31 | Oracle | [Federal contract: Department of Agriculture to ORACLE AMERICA, INC., $27,450,515 (award 12314425F0071)](https://www.usaspending.gov/award/CONT_AWD_12314425F0071_1205_12314424G0070_1205) |  |
 | 3 | R5 | 2024-07-17 | Microsoft | [Federal contract: Department of Agriculture to MICROSOFT CORPORATION, $114,888,285 (award 12314424F0350)](https://www.usaspending.gov/award/CONT_AWD_12314424F0350_1205_12314424G0011_1205) |  |
 | 3 | R5 | 2021-06-14 | Amazon / AWS | [Federal contract: General Services Administration to AMAZON WEB SERVICES, INC., $104,554,319 (award 47QDCB21F0015)](https://www.usaspending.gov/award/CONT_AWD_47QDCB21F0015_4732_47QTCA19D000C_4732) |  |
+| 2 | R4 | 2026-12-07 | OpenAI | [BITMINE IMMERSION TECHNOLOGIES, INC. (BMNP, BMNR) 8-K filed 2026-12-07 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1829311/000149315226055522/0001493152-26-055522-index.htm) |  |
+| 2 | R4 | 2026-12-07 | Anthropic, PBC | [BITMINE IMMERSION TECHNOLOGIES, INC. (BMNP, BMNR) 8-K filed 2026-12-07 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1829311/000149315226055522/0001493152-26-055522-index.htm) |  |
+| 2 | R2 | 2026-12-07 | Anthropic, PBC | [Federal case: Encyclopaedia Britannica, Inc. v. Anthropic, PBC](https://www.courtlistener.com/docket/75385786/2/) |  |
+| 2 | R2 | 2026-12-07 | Microsoft | [Federal case: Massachusetts Institute of Technology v. Microsoft Corporation](https://www.courtlistener.com/docket/75118357/massachusetts-institute-of-technology-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-07 | Alphabet / Google | [Federal case: Cellspin Soft, Inc. v. Google LLC](https://www.courtlistener.com/docket/75335814/cellspin-soft-inc-v-google-llc/) |  |
+| 2 | R2 | 2026-12-07 | Alphabet / Google | [Federal case: Chambers v. Google LLC](https://www.courtlistener.com/docket/74936114/chambers-v-google-llc/) |  |
+| 2 | R2 | 2026-12-07 | Alphabet / Google | [Federal case: Metorka v. Google, LLC](https://www.courtlistener.com/docket/75026113/metorka-v-google-llc/) |  |
+| 2 | R2 | 2026-12-07 | Alphabet / Google | [Federal case: Brave Software, Inc. v. Google LLC](https://www.courtlistener.com/docket/75333921/brave-software-inc-v-google-llc/) |  |
+| 2 | R2 | 2026-12-07 | Alphabet / Google | [Federal case: Mumin v. Google LLC](https://www.courtlistener.com/docket/75386418/mumin-v-google-llc/) |  |
+| 2 | R2 | 2026-12-07 | Amazon / AWS | [Federal case: Chavez v. Amazon.com, INC](https://www.courtlistener.com/docket/72317987/chavez-v-amazoncom-inc/) |  |
+| 2 | R2 | 2026-12-07 | Amazon / AWS | [Federal case: Lugo v. Amazon.com, Inc.](https://www.courtlistener.com/docket/69238638/lugo-v-amazoncom-inc/) |  |
+| 2 | R2 | 2026-12-07 | Amazon / AWS | [Federal case: Smart Speaker LLC v. Amazon.com Services LLC](https://www.courtlistener.com/docket/70767217/smart-speaker-llc-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-07 | Amazon / AWS | [Federal case: (PS)Amazon v. Amazon.com, Inc.](https://www.courtlistener.com/docket/73549351/psamazon-v-amazoncom-inc/) |  |
+| 2 | R2 | 2026-12-07 | Amazon / AWS | [Federal case: Amazon.com Services v. NLRB](https://www.courtlistener.com/docket/73183493/amazoncom-services-v-nlrb/) |  |
+| 2 | R2 | 2026-12-07 | Amazon / AWS | [Federal case: Wolf v. Amazon.com Inc](https://www.courtlistener.com/docket/73276260/wolf-v-amazoncom-inc/) |  |
+| 2 | R2 | 2026-12-07 | Amazon / AWS | [Federal case: Hye-Knudsen v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74844761/hye-knudsen-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-07 | Amazon / AWS | [Federal case: C.D. v. Amazon.com, Inc.](https://www.courtlistener.com/docket/75126260/cd-v-amazoncom-inc/) |  |
+| 2 | R2 | 2026-12-07 | Amazon / AWS | [Federal case: Carlos Velasquez v. Amazon.com Services, Inc.](https://www.courtlistener.com/docket/75105793/carlos-velasquez-v-amazoncom-services-inc/) |  |
+| 2 | R2 | 2026-12-07 | Amazon / AWS | [Federal case: ANOKWUTE v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/74708324/anokwute-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-07 | Meta Platforms | [Federal case: META PLATFORMS, INC. v. FEDERAL TRADE COMMISSION](https://www.courtlistener.com/docket/68047513/meta-platforms-inc-v-federal-trade-commission/) |  |
+| 2 | R2 | 2026-12-07 | Meta Platforms | [Federal case: Augusta Independent School District, by and through the Augusta Independent Board of Education v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74788472/augusta-independent-school-district-by-and-through-the-augusta-independent/) |  |
+| 2 | R2 | 2026-12-07 | Meta Platforms | [Federal case: S. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75386226/s-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-07 | Meta Platforms | [Federal case: Seymour Community School Corporation v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75118068/seymour-community-school-corporation-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-07 | Meta Platforms | [Federal case: Ritchie County Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75386652/ritchie-county-schools-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-07 | Meta Platforms | [Federal case: S.F., individually and as next friend to minor child, H.F. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75139223/sf-individually-and-as-next-friend-to-minor-child-hf-v-meta/) |  |
+| 2 | R2 | 2026-12-07 | Meta Platforms | [Federal case: Crittenden County School District, by and through the Crittenden County Board of Education v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74915180/crittenden-county-school-district-by-and-through-the-crittenden-county/) |  |
+| 2 | R2 | 2026-12-07 | Apple | [Federal case: Gracjasz v. Apple Inc.](https://www.courtlistener.com/docket/73382531/gracjasz-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-07 | Apple | [Federal case: Apple Inc. v. Epic Games, Inc.](https://www.courtlistener.com/docket/73500212/apple-inc-v-epic-games-inc/) |  |
+| 2 | R2 | 2026-12-07 | Apple | [Federal case: TOT Power Control, S.L. v. Apple, Inc.](https://www.courtlistener.com/docket/60382389/tot-power-control-sl-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-06 | Alphabet / Google | [Federal case: Colon obo J.C. v. Google LLC](https://www.courtlistener.com/docket/75366712/colon-obo-jc-v-google-llc/) |  |
 | 2 | R2 | 2026-12-06 | Meta Platforms | [Federal case: Cechvala obo L.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75365838/cechvala-obo-lc-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: R.E. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75280027/re-v-meta-platforms-inc/) |  |
@@ -289,32 +318,3 @@ Leads by rule: R1 7, R2 563, R3 19, R4 124, R5 41, R6 21, R7 12
 | 2 | R2 | 2026-11-30 | Microsoft | [Federal case: Sandpiper CDN, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/70642050/sandpiper-cdn-llc-v-microsoft-corporation/) |  |
 | 2 | R2 | 2026-11-30 | Microsoft | [Federal case: Woods v. Microsoft Corporation](https://www.courtlistener.com/docket/73559590/woods-v-microsoft-corporation/) |  |
 | 2 | R2 | 2026-11-30 | Microsoft | [Federal case: Basich v. Microsoft Corporation](https://www.courtlistener.com/docket/72237819/basich-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-11-30 | Microsoft | [Federal case: MICROSOFT CORPORATION v. DOES 1-2](https://www.courtlistener.com/docket/14814778/microsoft-corporation-v-does-1-2/) |  |
-| 2 | R2 | 2026-11-30 | Microsoft | [Federal case: NetLens Technologies Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/72202856/netlens-technologies-inc-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-11-30 | Microsoft | [Federal case: Language Technologies Incorporated v. Microsoft Corporation](https://www.courtlistener.com/docket/68014916/language-technologies-incorporated-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-11-30 | Alphabet / Google | [Federal case: Smith v. Google, LLC](https://www.courtlistener.com/docket/67610968/smith-v-google-llc/) |  |
-| 2 | R2 | 2026-11-30 | Alphabet / Google | [Federal case: Macias v. Google LLC](https://www.courtlistener.com/docket/73304997/macias-v-google-llc/) |  |
-| 2 | R2 | 2026-11-30 | Alphabet / Google | [Federal case: Taylor v. Google LLC](https://www.courtlistener.com/docket/18620355/taylor-v-google-llc/) |  |
-| 2 | R2 | 2026-11-30 | Alphabet / Google | [Federal case: Brash, solely as Creditor Trustee v. Google LLC](https://www.courtlistener.com/docket/72216213/brash-solely-as-creditor-trustee-v-google-llc/) |  |
-| 2 | R2 | 2026-11-30 | Alphabet / Google | [Federal case: May v. Google LLC](https://www.courtlistener.com/docket/68310405/may-v-google-llc/) |  |
-| 2 | R2 | 2026-11-30 | Alphabet / Google | [Federal case: WSOU Investments LLC v. Google LLC](https://www.courtlistener.com/docket/17302637/wsou-investments-llc-v-google-llc/) |  |
-| 2 | R2 | 2026-11-30 | Alphabet / Google | [Federal case: K.Mizra LLC v. Google LLC](https://www.courtlistener.com/docket/73106634/kmizra-llc-v-google-llc/) |  |
-| 2 | R2 | 2026-11-30 | Alphabet / Google | [Federal case: Google v. Calhoun, County of](https://www.courtlistener.com/docket/70657110/google-v-calhoun-county-of/) |  |
-| 2 | R2 | 2026-11-30 | Alphabet / Google | [Federal case: Rahman v. Google LLC](https://www.courtlistener.com/docket/70578571/rahman-v-google-llc/) |  |
-| 2 | R2 | 2026-11-30 | Amazon / AWS | [Federal case: Ashmeade v. Amazon.com](https://www.courtlistener.com/docket/67420163/ashmeade-v-amazoncom/) |  |
-| 2 | R2 | 2026-11-30 | Amazon / AWS | [Federal case: Jones v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74747172/jones-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-11-30 | Amazon / AWS | [Federal case: Sapp v. Amazon.com](https://www.courtlistener.com/docket/70805123/sapp-v-amazoncom/) |  |
-| 2 | R2 | 2026-11-30 | Amazon / AWS | [Federal case: Dynamic Commercial Solutions, LLC v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74972762/dynamic-commercial-solutions-llc-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-11-30 | Amazon / AWS | [Federal case: Mutual of Wausau Insurance Corporation v. Amazon.com Inc](https://www.courtlistener.com/docket/74901830/mutual-of-wausau-insurance-corporation-v-amazoncom-inc/) |  |
-| 2 | R2 | 2026-11-30 | Amazon / AWS | [Federal case: Cervantes v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73436553/cervantes-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-11-30 | Amazon / AWS | [Federal case: Sougnabe v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74780649/sougnabe-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-11-30 | Meta Platforms | [Federal case: Wixen Music Publishing, Inc v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/72184965/wixen-music-publishing-inc-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-30 | Meta Platforms | [Federal case: F. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/67788494/f-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-30 | Meta Platforms | [Federal case: H. v. Meta Platforms, Inc. formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/64926285/h-v-meta-platforms-inc-formerly-known-as-facebook-inc/) |  |
-| 2 | R2 | 2026-11-30 | Meta Platforms | [Federal case: D. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75156596/d-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-30 | Meta Platforms | [Federal case: Vienna High School District No. 133 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75243498/vienna-high-school-district-no-133-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-30 | Meta Platforms | [Federal case: Walker v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75171596/walker-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-30 | Meta Platforms | [Federal case: MSAD No. 58 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75239041/msad-no-58-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-30 | Meta Platforms | [Federal case: Kim v. Meta Platforms Inc.](https://www.courtlistener.com/docket/73469187/kim-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-30 | Meta Platforms | [Federal case: Malden Public Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75170639/malden-public-schools-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-30 | Apple | [Federal case: UUSI, LLC v. Apple, Inc.](https://www.courtlistener.com/docket/7585439/uusi-llc-v-apple-inc/) |  |
