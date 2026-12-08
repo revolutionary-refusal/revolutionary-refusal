@@ -372,3 +372,22 @@ Sources:
 - https://www.justice.gov/atr/media/1434041/dl
 
 Backlog: D-001 precision and payment terms verified; D-035/R-011 added. Next evidence: judgments in both cases, court clerk receipt and allocation records, forfeiture disposition and joint liability schedule. No requests submitted.
+
+
+## 2026-12-07 — Rhythm Management Group: court-approved Medicare settlement
+
+| ID | Obligor | Creditor | Legal basis | Principal | Actual recovered | Outstanding as of 2026-12-07 |
+| --- | --- | --- | --- | ---: | --- | --- |
+| D-036 | Rhythm Management Group LLC (formerly PLLC), Rhythm Management Group Corp.; Rhonda Bray jointly liable for first $250,000 only plus applicable interest | United States / Medicare | SDNY civil FCA stipulation and order approved 2026-12-04 | $7,500,000 plus interest | UNKNOWN | UNKNOWN |
+
+PROVEN: Court-approved stipulation pp. 5–7, 24–28, signed by judge 2026-12-04; DOJ announcement 2026-12-07. Paragraphs 3 and 31 specify six installments with interest compounded annually at 4.125% from 2026-10-06 until payment. Nominal principal checkpoints: 2026-12-09 $250,000 (3 business days); 2026-12-24 $3,250,000 (14 business days, subject to applicable holiday/closure rules); 2027-06-04 $100,000; 2027-12-04 $200,000; 2028-06-04 $1,000,000; 2028-12-04 $2,700,000 (month anniversaries; weekend adjustments not assumed). Sum $7,500,000; includes $3,750,000 restitution and the $250,000 shared obligation, neither additional principal. Paragraph 4 permits security interests using consent judgments, not proof of actual liens or collections. Paragraph 19 (pp. 20–22) bars charging covered costs to public programs and requires identifying previously submitted unallowable costs and seeking adjustments within 90 days (nominal 2027-03-04). Additional recoveries unquantified.
+
+Counterevidence: p. 5 records CMS approval of the enrollment application submitted 2017-07-21; that approval does not establish that subsequent claims correctly identified the testing location. Parties admitted improper place-of-service billing in 2017–2021. The applicable rule is 42 CFR 410.33(e)(2); current text checked, historical versions not independently compared. HHS OIG repost is not independent evidence of receipts. SUSPECTED: no additional wrongdoing inferred. UNVERIFIED: actual payments, interest amounts, docket number (redacted), net retention, and cost adjustments. No link to CUFI/AIPAC/UDP established.
+
+Sources:
+- https://www.justice.gov/usao-sdny/media/1475786/dl
+- https://www.justice.gov/usao-sdny/media/1475781/dl
+- https://www.justice.gov/usao-sdny/pr/us-attorney-announces-75-million-settlement-diagnostic-testing-facility-and-its-former
+- https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.33
+
+Backlog: completed schedule and shared-liability reconciliation; first receipt checkpoint 2026-12-09; verify collections via court and DOJ Financial Litigation Unit records, cost adjustments via CMS and relevant fiscal contractors. No requests submitted.
