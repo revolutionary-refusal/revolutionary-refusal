@@ -14,14 +14,29 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (988)
+## Records first seen in the last 30 days (1003)
 
-By kind: court-record 496, regulatory-filing 281, company-statement 122, government-award 63, regulator-notice 13, oversight-report 5, regulator-statement 4, lobbying-disclosure 4
+By kind: court-record 507, regulatory-filing 283, company-statement 124, government-award 63, regulator-notice 13, oversight-report 5, regulator-statement 4, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Hyperscale Data, Inc. (GPUS, GPUS-PD) 8-K filed 2026-12-07 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/896493/000121465926015149/0001214659-26-015149-index.htm) |  |  |
+| 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [TCGX Acquisition Corp. (TCGX) S-4 filed 2026-12-07 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2137965/000119312526489861/0001193125-26-489861-index.htm) |  |  |
+| 2026-12-07 | NVIDIA | [American Manufacturing Needs You, NVIDIA’s Suppliers Say](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/) | NVIDIA |  |
+| 2026-12-07 | NVIDIA | [NVIDIA Open Models Invite Researchers to Break Ground Across Fields](https://blogs.nvidia.com/blog/neurips-open-models-research/) | NVIDIA |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Yakubu v. Microsoft Corporation](https://www.courtlistener.com/docket/69922964/yakubu-v-microsoft-corporation/) | Microsoft |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Swarm Technology LLC v. Amazon.com Incorporated](https://www.courtlistener.com/docket/59733000/swarm-technology-llc-v-amazoncom-incorporated/) | Amazon / AWS |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: NEW JERSEY MANUFACTURERS INSURANCE COMPANY v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/73471943/new-jersey-manufacturers-insurance-company-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Jaslynn Luong v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/74740569/jaslynn-luong-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: D. v. Meta Platforms, Inc. fka Facebook, inc.](https://www.courtlistener.com/docket/74932376/d-v-meta-platforms-inc-fka-facebook-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: M.H. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74657492/mh-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: D.B. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74800791/db-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: H.B. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74761254/hb-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Paige v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75039733/paige-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: T. v. Meta Platforms, Inc., fka Facebook, Inc.](https://www.courtlistener.com/docket/74978306/t-v-meta-platforms-inc-fka-facebook-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: K.D. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74645964/kd-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR) | [Tesla, Inc. filed 8-K (Item 8.01: Other events)](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm) | Tesla |  |
 | 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [BITMINE IMMERSION TECHNOLOGIES, INC. (BMNP, BMNR) 8-K filed 2026-12-07 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1829311/000149315226055522/0001493152-26-055522-index.htm) | OpenAI |  |
 | 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [BITMINE IMMERSION TECHNOLOGIES, INC. (BMNP, BMNR) 8-K filed 2026-12-07 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1829311/000149315226055522/0001493152-26-055522-index.htm) | Anthropic, PBC |  |
@@ -207,22 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: V.R. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75290309/vr-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Grenada School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75289820/grenada-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Osage Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75288989/osage-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ohio County School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74703079/ohio-county-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-02 | NVIDIA | [NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/) | NVIDIA |  |
-| 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: B.S.D Crown, Ltd. v. Amazon.com, Inc.](https://www.courtlistener.com/docket/66703115/bsd-crown-ltd-v-amazoncom-inc/) | Amazon / AWS |  |
-| 2026-12-01 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [BOX INC (BOX, BXCAP) 8-K filed 2026-12-01 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1372612/000119312526483685/0001193125-26-483685-index.htm) | OpenAI |  |
-| 2026-12-01 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [BOX INC (BOX, BXCAP) 8-K filed 2026-12-01 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1372612/000119312526483685/0001193125-26-483685-index.htm) | Anthropic, PBC |  |
-| 2026-12-01 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Hudson Pacific Properties, Inc. (HPP, HPP-PC) 8-K filed 2026-12-01 contains "xAI"](https://www.sec.gov/Archives/edgar/data/1482512/000148251226000092/0001482512-26-000092-index.htm) | xAI |  |
-| 2026-12-01 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Accelerant Holdings (ARX) DEFM14A filed 2026-12-01 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1997350/000110465926133447/0001104659-26-133447-index.htm) |  |  |
-| 2026-12-01 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Marvell Technology, Inc. (MRVL) S-4 filed 2026-12-01 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1835632/000110465926133358/0001104659-26-133358-index.htm) |  |  |
-| 2026-12-01 | OpenAI | [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026) | Amazon / AWS, OpenAI |  |
-| 2026-12-01 | NVIDIA | [NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’](https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/) | NVIDIA |  |
-| 2026-12-01 | NVIDIA | [NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/) | NVIDIA |  |
-| 2026-12-01 | NVIDIA | [NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/) | NVIDIA |  |
-| 2026-12-01 | NVIDIA | [NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/) | Amazon / AWS, NVIDIA |  |
-| 2026-12-01 | NVIDIA | [NVIDIA Advances Wireless Networks as Platforms for Physical AI](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/) | NVIDIA |  |
-| 2026-12-01 | NVIDIA | [NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit](https://blogs.nvidia.com/blog/geonemo-open-toolkit/) | NVIDIA |  |
 
-_788 older rows omitted here; all are in `ledger/`._
+_803 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

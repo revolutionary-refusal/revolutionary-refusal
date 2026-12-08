@@ -14,14 +14,26 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Palantir Technologies, Andreessen Horowitz
 
-## Records first seen in the last 30 days (708)
+## Records first seen in the last 30 days (720)
 
-By kind: court-record 438, lobbying-disclosure 203, regulator-statement 25, regulator-notice 19, regulatory-filing 18, oversight-report 3, complaint-database 2
+By kind: court-record 449, lobbying-disclosure 203, regulator-statement 25, regulator-notice 19, regulatory-filing 18, oversight-report 4, complaint-database 2
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-07 | U.S. Government Accountability Office | [Offshore Oil and Gas: Interior Should Take Action to Better Ensure Oil Spill Preparedness](https://www.gao.gov/products/gao-27-108438) |  |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Yakubu v. Microsoft Corporation](https://www.courtlistener.com/docket/69922964/yakubu-v-microsoft-corporation/) | Microsoft |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Swarm Technology LLC v. Amazon.com Incorporated](https://www.courtlistener.com/docket/59733000/swarm-technology-llc-v-amazoncom-incorporated/) | Amazon / AWS |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: NEW JERSEY MANUFACTURERS INSURANCE COMPANY v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/73471943/new-jersey-manufacturers-insurance-company-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Jaslynn Luong v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/74740569/jaslynn-luong-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: D. v. Meta Platforms, Inc. fka Facebook, inc.](https://www.courtlistener.com/docket/74932376/d-v-meta-platforms-inc-fka-facebook-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: M.H. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74657492/mh-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: D.B. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74800791/db-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: H.B. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74761254/hb-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Paige v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75039733/paige-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: T. v. Meta Platforms, Inc., fka Facebook, Inc.](https://www.courtlistener.com/docket/74978306/t-v-meta-platforms-inc-fka-facebook-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: K.D. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74645964/kd-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Encyclopaedia Britannica, Inc. v. Anthropic, PBC](https://www.courtlistener.com/docket/75385786/2/) | Anthropic, PBC |  |
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Massachusetts Institute of Technology v. Microsoft Corporation](https://www.courtlistener.com/docket/75118357/massachusetts-institute-of-technology-v-microsoft-corporation/) | Microsoft |  |
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Cellspin Soft, Inc. v. Google LLC](https://www.courtlistener.com/docket/75335814/cellspin-soft-inc-v-google-llc/) | Alphabet / Google |  |
@@ -210,19 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sougnabe v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74780649/sougnabe-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wixen Music Publishing, Inc v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/72184965/wixen-music-publishing-inc-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: F. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/67788494/f-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: H. v. Meta Platforms, Inc. formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/64926285/h-v-meta-platforms-inc-formerly-known-as-facebook-inc/) | Meta Platforms |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: D. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75156596/d-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Vienna High School District No. 133 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75243498/vienna-high-school-district-no-133-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Walker v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75171596/walker-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: MSAD No. 58 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75239041/msad-no-58-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Kim v. Meta Platforms Inc.](https://www.courtlistener.com/docket/73469187/kim-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Malden Public Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75170639/malden-public-schools-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-11-30 | U.S. Consumer Financial Protection Bureau, Consumer Complaint Database | [CFPB complaints received 2026-11: 616,678 total; most-named companies: Experian Information Solutions Inc. 219,011, TRANSUNION INTERMEDIATE HOLDINGS, INC. 215,900, EQUIFAX, INC. 138,743, LEXISNEXIS 2,340, BANK OF AMERICA, NATIONAL ASSOCIATION 2,006](https://www.consumerfinance.gov/data-research/consumer-complaints/search/?date_received_min=2026-11-01&date_received_max=2026-11-30&tab=Trends) | Bank of America, Citigroup, Equifax, Experian, JPMorgan Chase, TransUnion, Wells Fargo |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Lisa Xai Her](https://www.courtlistener.com/docket/73732232/lisa-xai-her/) | xAI |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Zurfluh v. Google LLC](https://www.courtlistener.com/docket/74796685/zurfluh-v-google-llc/) | Alphabet / Google |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Arcell v. Google LLC](https://www.courtlistener.com/docket/75204749/arcell-v-google-llc/) | Alphabet / Google |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Melo v. Google LLC](https://www.courtlistener.com/docket/71680030/melo-v-google-llc/) | Alphabet / Google |  |
 
-_508 older rows omitted here; all are in `ledger/`._
+_520 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

@@ -14,14 +14,16 @@
 
 SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (123)
+## Records first seen in the last 30 days (125)
 
-By kind: regulatory-filing 66, regulator-notice 29, lobbying-disclosure 15, regulator-statement 11, complaint-database 2
+By kind: regulatory-filing 68, regulator-notice 29, lobbying-disclosure 15, regulator-statement 11, complaint-database 2
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR) | [JPMORGAN CHASE & CO filed 8-K (Item 5.02: Departure or appointment of directors or officers)](https://www.sec.gov/Archives/edgar/data/19617/000001961726000424/jpm-20261207.htm) | JPMorgan Chase |  |
+| 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Hyperscale Data, Inc. (GPUS, GPUS-PD) 8-K filed 2026-12-07 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/896493/000121465926015149/0001214659-26-015149-index.htm) |  |  |
 | 2026-12-04 | UK Competition and Markets Authority (GOV.UK) | [Macquarie Asset Management / Energy Assets Group merger inquiry](https://www.gov.uk/cma-cases/macquarie-asset-management-slash-energy-assets-group-merger-inquiry) |  |  |
 | 2026-12-04 | European Commission | [Commission disburses nearly €1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699) |  |  |
 | 2026-12-04 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/04/2026-24639/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |

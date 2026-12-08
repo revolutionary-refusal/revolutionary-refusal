@@ -14,14 +14,26 @@
 
 Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, Apple, IBM, Salesforce, Snowflake, Palantir Technologies, Equinix, Digital Realty, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (572)
+## Records first seen in the last 30 days (584)
 
-By kind: court-record 495, regulatory-filing 35, government-award 20, regulator-statement 10, company-statement 4, oversight-report 3, complaint-database 2, lobbying-disclosure 2, regulator-notice 1
+By kind: court-record 506, regulatory-filing 36, government-award 20, regulator-statement 10, company-statement 4, oversight-report 3, complaint-database 2, lobbying-disclosure 2, regulator-notice 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Hyperscale Data, Inc. (GPUS, GPUS-PD) 8-K filed 2026-12-07 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/896493/000121465926015149/0001214659-26-015149-index.htm) |  |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Yakubu v. Microsoft Corporation](https://www.courtlistener.com/docket/69922964/yakubu-v-microsoft-corporation/) | Microsoft |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Swarm Technology LLC v. Amazon.com Incorporated](https://www.courtlistener.com/docket/59733000/swarm-technology-llc-v-amazoncom-incorporated/) | Amazon / AWS |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: NEW JERSEY MANUFACTURERS INSURANCE COMPANY v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/73471943/new-jersey-manufacturers-insurance-company-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Jaslynn Luong v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/74740569/jaslynn-luong-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: D. v. Meta Platforms, Inc. fka Facebook, inc.](https://www.courtlistener.com/docket/74932376/d-v-meta-platforms-inc-fka-facebook-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: M.H. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74657492/mh-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: D.B. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74800791/db-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: H.B. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74761254/hb-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Paige v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75039733/paige-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: T. v. Meta Platforms, Inc., fka Facebook, Inc.](https://www.courtlistener.com/docket/74978306/t-v-meta-platforms-inc-fka-facebook-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: K.D. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74645964/kd-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Massachusetts Institute of Technology v. Microsoft Corporation](https://www.courtlistener.com/docket/75118357/massachusetts-institute-of-technology-v-microsoft-corporation/) | Microsoft |  |
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Cellspin Soft, Inc. v. Google LLC](https://www.courtlistener.com/docket/75335814/cellspin-soft-inc-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Chambers v. Google LLC](https://www.courtlistener.com/docket/74936114/chambers-v-google-llc/) | Alphabet / Google |  |
@@ -210,19 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Montgomery v. Microsoft Corporation](https://www.courtlistener.com/docket/72244948/montgomery-v-microsoft-corporation/) | Microsoft |  |
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sandpiper CDN, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/70642050/sandpiper-cdn-llc-v-microsoft-corporation/) | Microsoft |  |
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Woods v. Microsoft Corporation](https://www.courtlistener.com/docket/73559590/woods-v-microsoft-corporation/) | Microsoft |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Basich v. Microsoft Corporation](https://www.courtlistener.com/docket/72237819/basich-v-microsoft-corporation/) | Microsoft |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: MICROSOFT CORPORATION v. DOES 1-2](https://www.courtlistener.com/docket/14814778/microsoft-corporation-v-does-1-2/) | Microsoft |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: NetLens Technologies Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/72202856/netlens-technologies-inc-v-microsoft-corporation/) | Microsoft |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Language Technologies Incorporated v. Microsoft Corporation](https://www.courtlistener.com/docket/68014916/language-technologies-incorporated-v-microsoft-corporation/) | Microsoft |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Smith v. Google, LLC](https://www.courtlistener.com/docket/67610968/smith-v-google-llc/) | Alphabet / Google |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Macias v. Google LLC](https://www.courtlistener.com/docket/73304997/macias-v-google-llc/) | Alphabet / Google |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Taylor v. Google LLC](https://www.courtlistener.com/docket/18620355/taylor-v-google-llc/) | Alphabet / Google |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Brash, solely as Creditor Trustee v. Google LLC](https://www.courtlistener.com/docket/72216213/brash-solely-as-creditor-trustee-v-google-llc/) | Alphabet / Google |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: May v. Google LLC](https://www.courtlistener.com/docket/68310405/may-v-google-llc/) | Alphabet / Google |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: WSOU Investments LLC v. Google LLC](https://www.courtlistener.com/docket/17302637/wsou-investments-llc-v-google-llc/) | Alphabet / Google |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: K.Mizra LLC v. Google LLC](https://www.courtlistener.com/docket/73106634/kmizra-llc-v-google-llc/) | Alphabet / Google |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Google v. Calhoun, County of](https://www.courtlistener.com/docket/70657110/google-v-calhoun-county-of/) | Alphabet / Google |  |
 
-_372 older rows omitted here; all are in `ledger/`._
+_384 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

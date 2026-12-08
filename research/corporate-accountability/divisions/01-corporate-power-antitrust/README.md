@@ -14,14 +14,27 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (803)
+## Records first seen in the last 30 days (817)
 
-By kind: court-record 530, regulatory-filing 115, regulator-statement 111, lobbying-disclosure 24, regulator-notice 18, oversight-report 5
+By kind: court-record 541, regulatory-filing 117, regulator-statement 112, lobbying-disclosure 24, regulator-notice 18, oversight-report 5
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR) | [Cigna Group filed 8-K (Item 5.02: Departure or appointment of directors or officers)](https://www.sec.gov/Archives/edgar/data/1739940/000114036126047210/ef20087197_8k.htm) | Cigna Group |  |
+| 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [TCGX Acquisition Corp. (TCGX) S-4 filed 2026-12-07 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2137965/000119312526489861/0001193125-26-489861-index.htm) |  |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Yakubu v. Microsoft Corporation](https://www.courtlistener.com/docket/69922964/yakubu-v-microsoft-corporation/) | Microsoft |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Swarm Technology LLC v. Amazon.com Incorporated](https://www.courtlistener.com/docket/59733000/swarm-technology-llc-v-amazoncom-incorporated/) | Amazon / AWS |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: NEW JERSEY MANUFACTURERS INSURANCE COMPANY v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/73471943/new-jersey-manufacturers-insurance-company-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Jaslynn Luong v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/74740569/jaslynn-luong-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: D. v. Meta Platforms, Inc. fka Facebook, inc.](https://www.courtlistener.com/docket/74932376/d-v-meta-platforms-inc-fka-facebook-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: M.H. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74657492/mh-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: D.B. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74800791/db-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: H.B. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74761254/hb-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Paige v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75039733/paige-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: T. v. Meta Platforms, Inc., fka Facebook, Inc.](https://www.courtlistener.com/docket/74978306/t-v-meta-platforms-inc-fka-facebook-inc/) | Meta Platforms |  |
+| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: K.D. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74645964/kd-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-07 | European Commission | [Opening remarks by Executive Vice-President Ribera on the adoption of the New Merger Guidelines](https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2710) |  |  |
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Encyclopaedia Britannica, Inc. v. Anthropic, PBC](https://www.courtlistener.com/docket/75385786/2/) | Anthropic, PBC |  |
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Massachusetts Institute of Technology v. Microsoft Corporation](https://www.courtlistener.com/docket/75118357/massachusetts-institute-of-technology-v-microsoft-corporation/) | Microsoft |  |
@@ -65,6 +78,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Coulterville Community Unit School District No. 1 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75247922/coulterville-community-unit-school-district-no-1-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: H.T. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75275185/ht-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-05 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Milam v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75295649/milam-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-04 | U.S. Department of Justice | [Contractor Pleads Guilty to Conspiracy Involving Wire Fraud, Money Laundering, Bribery, and Bid Rigging Related to Information Technology Contracts for the U.S. Air Force](https://www.justice.gov/opa/pr/contractor-pleads-guilty-conspiracy-involving-wire-fraud-money-laundering-bribery-and-bid) |  |  |
 | 2026-12-04 | U.S. Securities and Exchange Commission (EDGAR) | [NVIDIA CORP filed NT 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm) | NVIDIA |  |
 | 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe - 25 v. Apple, Inc.](https://www.courtlistener.com/docket/75069926/doe-25-v-apple-inc/) | Apple |  |
 | 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Kapil v. Apple Inc.](https://www.courtlistener.com/docket/73711491/kapil-v-apple-inc/) | Apple |  |
@@ -208,21 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe 336024 v. Apple, Inc.](https://www.courtlistener.com/docket/75095842/doe-336024-v-apple-inc/) | Apple |  |
 | 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wiesel v. Apple Inc.](https://www.courtlistener.com/docket/72487475/wiesel-v-apple-inc/) | Apple |  |
 | 2026-12-02 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/02/2026-24417/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |
-| 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: B.S.D Crown, Ltd. v. Amazon.com, Inc.](https://www.courtlistener.com/docket/66703115/bsd-crown-ltd-v-amazoncom-inc/) | Amazon / AWS |  |
-| 2026-12-01 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Accelerant Holdings (ARX) DEFM14A filed 2026-12-01 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1997350/000110465926133447/0001104659-26-133447-index.htm) |  |  |
-| 2026-12-01 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Marvell Technology, Inc. (MRVL) S-4 filed 2026-12-01 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1835632/000110465926133358/0001104659-26-133358-index.htm) |  |  |
-| 2026-12-01 | U.S. Department of Justice | [Justice Department Obtains Remedies to Restore Competition in Critical Construction Products](https://www.justice.gov/opa/pr/justice-department-obtains-remedies-restore-competition-critical-construction-products) |  |  |
-| 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Hu v. NVIDIA Corporation](https://www.courtlistener.com/docket/73459129/hu-v-nvidia-corporation/) | NVIDIA |  |
-| 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: SpeedNIC LLC v. NVIDIA Corp.](https://www.courtlistener.com/docket/73201200/speednic-llc-v-nvidia-corp/) | NVIDIA |  |
-| 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Empire Technology Development LLC v. NVIDIA Corporation](https://www.courtlistener.com/docket/71040275/empire-technology-development-llc-v-nvidia-corporation/) | NVIDIA |  |
-| 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: X1 Discovery, Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/68103093/x1-discovery-inc-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Roots Informatics LP v. Microsoft Corporation](https://www.courtlistener.com/docket/72191993/roots-informatics-lp-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe v. Microsoft Corporation](https://www.courtlistener.com/docket/67390101/doe-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Aranovsky v. Google LLC](https://www.courtlistener.com/docket/75091193/aranovsky-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Truesight Communications LLC v. Google LLC](https://www.courtlistener.com/docket/75082694/truesight-communications-llc-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sophia, individually and as parent and next friend of R.W. and V.W., minors v. Google LLC](https://www.courtlistener.com/docket/75274491/sophia-individually-and-as-parent-and-next-friend-of-rw-and-vw-minors/) | Alphabet / Google |  |
-| 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Amazon.com, Inc. v. Khong](https://www.courtlistener.com/docket/74977658/amazoncom-inc-v-khong/) | Amazon / AWS |  |
 
-_603 older rows omitted here; all are in `ledger/`._
+_617 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

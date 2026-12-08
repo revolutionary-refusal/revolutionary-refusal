@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-07T19:39:05+00:00 UTC / 2026-12-07 21:39 Asia/Jerusalem.
+Generated 2026-12-08T07:07:37+00:00 UTC / 2026-12-08 09:07 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 7, R2 590, R3 19, R4 126, R5 41, R6 21, R7 12
+Leads by rule: R1 7, R2 601, R3 19, R4 126, R5 41, R6 21, R7 12
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -89,6 +89,17 @@ Leads by rule: R1 7, R2 590, R3 19, R4 126, R5 41, R6 21, R7 12
 | 2 | R2 | 2026-12-07 | Apple | [Federal case: Gracjasz v. Apple Inc.](https://www.courtlistener.com/docket/73382531/gracjasz-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-07 | Apple | [Federal case: Apple Inc. v. Epic Games, Inc.](https://www.courtlistener.com/docket/73500212/apple-inc-v-epic-games-inc/) |  |
 | 2 | R2 | 2026-12-07 | Apple | [Federal case: TOT Power Control, S.L. v. Apple, Inc.](https://www.courtlistener.com/docket/60382389/tot-power-control-sl-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-07 | Microsoft | [Federal case: Yakubu v. Microsoft Corporation](https://www.courtlistener.com/docket/69922964/yakubu-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-07 | Amazon / AWS | [Federal case: Swarm Technology LLC v. Amazon.com Incorporated](https://www.courtlistener.com/docket/59733000/swarm-technology-llc-v-amazoncom-incorporated/) |  |
+| 2 | R2 | 2026-12-07 | Amazon / AWS | [Federal case: NEW JERSEY MANUFACTURERS INSURANCE COMPANY v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/73471943/new-jersey-manufacturers-insurance-company-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-07 | Amazon / AWS | [Federal case: Jaslynn Luong v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/74740569/jaslynn-luong-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-07 | Meta Platforms | [Federal case: D. v. Meta Platforms, Inc. fka Facebook, inc.](https://www.courtlistener.com/docket/74932376/d-v-meta-platforms-inc-fka-facebook-inc/) |  |
+| 2 | R2 | 2026-12-07 | Meta Platforms | [Federal case: M.H. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74657492/mh-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-07 | Meta Platforms | [Federal case: D.B. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74800791/db-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-07 | Meta Platforms | [Federal case: H.B. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74761254/hb-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-07 | Meta Platforms | [Federal case: Paige v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75039733/paige-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-07 | Meta Platforms | [Federal case: T. v. Meta Platforms, Inc., fka Facebook, Inc.](https://www.courtlistener.com/docket/74978306/t-v-meta-platforms-inc-fka-facebook-inc/) |  |
+| 2 | R2 | 2026-12-07 | Meta Platforms | [Federal case: K.D. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74645964/kd-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-06 | Alphabet / Google | [Federal case: Colon obo J.C. v. Google LLC](https://www.courtlistener.com/docket/75366712/colon-obo-jc-v-google-llc/) |  |
 | 2 | R2 | 2026-12-06 | Meta Platforms | [Federal case: Cechvala obo L.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75365838/cechvala-obo-lc-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-05 | Meta Platforms | [Federal case: R.E. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75280027/re-v-meta-platforms-inc/) |  |
@@ -307,14 +318,3 @@ Leads by rule: R1 7, R2 590, R3 19, R4 126, R5 41, R6 21, R7 12
 | 2 | R2 | 2026-11-30 | Apple | [Federal case: DALAL v. APPLE INC.](https://www.courtlistener.com/docket/70964223/dalal-v-apple-inc/) |  |
 | 2 | R2 | 2026-11-30 | Apple | [Federal case: INTERNATIONAL RIGHTS ADVOCATES v. APPLE, INC.](https://www.courtlistener.com/docket/72226103/international-rights-advocates-v-apple-inc/) |  |
 | 2 | R2 | 2026-11-30 | Apple | [Federal case: Red Rock Analytics, LLC v. Apple Inc.](https://www.courtlistener.com/docket/59806057/red-rock-analytics-llc-v-apple-inc/) |  |
-| 2 | R2 | 2026-11-30 | Apple | [Federal case: Aly v. Apple Inc.](https://www.courtlistener.com/docket/73221038/aly-v-apple-inc/) |  |
-| 2 | R4 | 2026-11-30 | Anthropic, PBC | [Rubrik, Inc. (RBRK) 8-K filed 2026-11-30 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/0001943896-26-000063-index.htm) |  |
-| 2 | R2 | 2026-11-30 | OpenAI | [Federal case: Many Worlds 2T Innovations LLC v. OpenAI OpCo, LLC](https://www.courtlistener.com/docket/74727267/many-worlds-2t-innovations-llc-v-openai-opco-llc/) |  |
-| 2 | R2 | 2026-11-30 | Anthropic, PBC | [Federal case: Concord Music Group, Inc. v. Anthropic PBC](https://www.courtlistener.com/docket/68889092/concord-music-group-inc-v-anthropic-pbc/) |  |
-| 2 | R2 | 2026-11-30 | Anthropic, PBC | [Federal case: BMG Rights Management (US) LLC v. Anthropic PBC](https://www.courtlistener.com/docket/72505829/bmg-rights-management-us-llc-v-anthropic-pbc/) |  |
-| 2 | R2 | 2026-11-30 | xAI | [Federal case: Doe 1 v. X.AI Corp.](https://www.courtlistener.com/docket/72495765/doe-1-v-xai-corp/) |  |
-| 2 | R2 | 2026-11-30 | xAI | [Federal case: Madison Saylor v. X.AI Corp.](https://www.courtlistener.com/docket/75119397/madison-saylor-v-xai-corp/) |  |
-| 2 | R2 | 2026-11-30 | Microsoft | [Federal case: Montgomery v. Microsoft Corporation](https://www.courtlistener.com/docket/72244948/montgomery-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-11-30 | Microsoft | [Federal case: Sandpiper CDN, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/70642050/sandpiper-cdn-llc-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-11-30 | Microsoft | [Federal case: Woods v. Microsoft Corporation](https://www.courtlistener.com/docket/73559590/woods-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-11-30 | Microsoft | [Federal case: Basich v. Microsoft Corporation](https://www.courtlistener.com/docket/72237819/basich-v-microsoft-corporation/) |  |

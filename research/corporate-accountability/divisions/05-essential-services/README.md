@@ -14,14 +14,15 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (138)
+## Records first seen in the last 30 days (139)
 
-By kind: regulatory-filing 58, lobbying-disclosure 51, regulator-notice 16, regulator-statement 4, oversight-report 4, company-statement 3, court-record 1, government-award 1
+By kind: regulatory-filing 59, lobbying-disclosure 51, regulator-notice 16, regulator-statement 4, oversight-report 4, company-statement 3, court-record 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR) | [Cigna Group filed 8-K (Item 5.02: Departure or appointment of directors or officers)](https://www.sec.gov/Archives/edgar/data/1739940/000114036126047210/ef20087197_8k.htm) | Cigna Group |  |
 | 2026-12-04 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [WEC ENERGY GROUP, INC. (WEC) 8-K filed 2026-12-04 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/783325/000078332526000117/0000783325-26-000117-index.htm) |  |  |
 | 2026-12-04 | U.S. Securities and Exchange Commission (EDGAR) | [NEXTERA ENERGY INC filed 8-K (Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/753308/000075330826000092/nee-20261204.htm) | NextEra Energy |  |
 | 2026-12-03 | European Commission | [Remarks by Commissioner Šefčovič at the press conference following the first MERCOSUR-European Union Trade Council](https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2694) |  |  |
