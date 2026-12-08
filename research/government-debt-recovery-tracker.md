@@ -391,3 +391,18 @@ Sources:
 - https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-410/subpart-B/section-410.33
 
 Backlog: completed schedule and shared-liability reconciliation; first receipt checkpoint 2026-12-09; verify collections via court and DOJ Financial Litigation Unit records, cost adjustments via CMS and relevant fiscal contractors. No requests submitted.
+
+
+## 2026-12-08 — SOH Dental Medicaid settlement: pre-announcement payment checkpoint
+
+| ID | Obligor | Creditor / beneficiary | Legal basis | Principal | Actual recovered | Outstanding as of 2026-12-08 |
+| --- | --- | --- | --- | ---: | ---: | --- |
+| D-037 | SOH of Texas, Samson Liu, PLLC | United States and Texas, with relator share payable from collections | Executed civil FCA settlement, N.D. Texas 3-24-cv-1298-B; latest dated signature 2026-09-23 | $3,900,000 | UNKNOWN | UNKNOWN |
+
+PROVEN: DOJ announced the agreement on 2026-12-08, 76 days after the latest dated signature in the published counterparts. Agreement pp. 3–6, 19–23 (PDF 24 pages; p. 3 and Texas and defendant signature images visually inspected; remaining signature dates from extracted text). Federal share $2,020,958.09 and Texas share $1,879,041.91 sum to $3,900,000. Included restitution $3,099,654.76 = $1,606,346.58 federal + $1,493,308.18 state. Payment schedule: $500,000 within 60 days of effectiveness, then four annual $850,000 installments, totaling $3,900,000. Nominal first deadline 2026-11-22 (Sunday; applicable adjustment not verified), before announcement; no payment or default established. Separate private relator fee obligation $52,500 within 60 days, excluded from public recovery. Relator receives 25% of each collection ($975,000 if fully paid); calculated combined public remainder $2,925,000, not actual cash. The United States receives the settlement installments and distributes the Texas and relator shares; no separate debtor payment to Texas or relator for these shares. Paragraph 14: 90-day identification of previously claimed unallowable costs (nominal 2026-12-22); further recoupment unquantified. Paragraph 17 provides 30-day cure after notice and 12% annual interest compounded daily in uncured default from default date; neither default nor interest assessed is established. Paragraph 18 conditional bankruptcy claim $9,298,964.28 less qualifying prior payments, not an additional current debt. Allegations concern referrals in 2018–2021; no civil liability determination. SUSPECTED: no additional wrongdoing inferred. UNVERIFIED: receipts, actual balances, deadline adjustments, amendments, cost adjustments, and distribution by government. No connection to CUFI/AIPAC/UDP established.
+
+Sources:
+- https://www.justice.gov/usao-ndtx/media/1476026/dl
+- https://www.justice.gov/usao-ndtx/pr/former-operator-texas-dental-practices-agrees-pay-39-million-resolve-allegations-false
+
+Backlog: D-037 added; prioritize first installment receipt and 2026-12-22 cost adjustment checkpoint, verify any default notice before classifying delinquency. Existing BMW, Rhythm, Galata checkpoints remain open. No requests submitted.
