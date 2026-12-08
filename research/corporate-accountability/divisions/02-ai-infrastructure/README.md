@@ -14,14 +14,24 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (1003)
+## Records first seen in the last 30 days (1013)
 
-By kind: court-record 507, regulatory-filing 283, company-statement 124, government-award 63, regulator-notice 13, oversight-report 5, regulator-statement 4, lobbying-disclosure 4
+By kind: court-record 507, regulatory-filing 288, company-statement 126, government-award 63, regulator-notice 14, regulator-statement 6, oversight-report 5, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Eightco Holdings Inc. (ORBS) 8-K filed 2026-12-08 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1892492/000149315226055777/0001493152-26-055777-index.htm) | OpenAI |  |
+| 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Yext, Inc. (YEXT) 8-K filed 2026-12-08 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1614178/000162828026077810/0001628280-26-077810-index.htm) | OpenAI |  |
+| 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Yext, Inc. (YEXT) 10-Q filed 2026-12-08 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1614178/000162828026077812/0001628280-26-077812-index.htm) | OpenAI |  |
+| 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [C. H. ROBINSON WORLDWIDE, INC. (CHRW) S-4/A filed 2026-12-08 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1043277/000114036126047296/0001140361-26-047296-index.htm) |  |  |
+| 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [AETHLON MEDICAL INC (AEMD) S-4 filed 2026-12-08 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/882291/000168316826009343/0001683168-26-009343-index.htm) |  |  |
+| 2026-12-08 | Federal Register (Commerce Department, Industry and Security Bureau) | [Notice: Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052](https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for) |  |  |
+| 2026-12-08 | U.S. Department of Justice | [Three Defendants Charged In Superseding Indictment With Conspiring To Divert U.S. Technology To China](https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) | NVIDIA | complaint-or-charge (allegation) |
+| 2026-12-08 | U.S. Department of Justice | [Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) | NVIDIA | complaint-or-charge (allegation) |
+| 2026-12-08 | OpenAI | [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access) | OpenAI |  |
+| 2026-12-08 | NVIDIA | [Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/) | NVIDIA |  |
 | 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Hyperscale Data, Inc. (GPUS, GPUS-PD) 8-K filed 2026-12-07 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/896493/000121465926015149/0001214659-26-015149-index.htm) |  |  |
 | 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [TCGX Acquisition Corp. (TCGX) S-4 filed 2026-12-07 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2137965/000119312526489861/0001193125-26-489861-index.htm) |  |  |
 | 2026-12-07 | NVIDIA | [American Manufacturing Needs You, NVIDIA’s Suppliers Say](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/) | NVIDIA |  |
@@ -212,17 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Google LLC v. Valtrus Innovations Ltd.](https://www.courtlistener.com/docket/72140023/google-llc-v-valtrus-innovations-ltd/) | Alphabet / Google |  |
 | 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Shaheryar Khan v. NSO Q Technology Group Sprint Communications, Google](https://www.courtlistener.com/docket/75252750/shaheryar-khan-v-nso-q-technology-group-sprint-communications-google/) | Alphabet / Google |  |
 | 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: M.W. v. Google LLC](https://www.courtlistener.com/docket/75147517/mw-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Associated Newspapers Ltd. v. Google LLC](https://www.courtlistener.com/docket/59836209/associated-newspapers-ltd-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Bingham v. Amazon.com, Inc.](https://www.courtlistener.com/docket/74846112/bingham-v-amazoncom-inc/) | Amazon / AWS |  |
-| 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Starken v. Amazon.com, Inc.](https://www.courtlistener.com/docket/69529642/starken-v-amazoncom-inc/) | Amazon / AWS |  |
-| 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Dill v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75037149/dill-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Chazy Union Free School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/69619353/chazy-union-free-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: St. Francis School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/69642917/st-francis-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: P.S., a minor represented by proposed Guardian Ad Litem, Jerri Smith v. Meta Platforms, Inc. fka Facebook, inc.](https://www.courtlistener.com/docket/75289827/ps-a-minor-represented-by-proposed-guardian-ad-litem-jerri-smith-v/) | Meta Platforms |  |
-| 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: V.R. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75290309/vr-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Grenada School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75289820/grenada-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Osage Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75288989/osage-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_803 older rows omitted here; all are in `ledger/`._
+_813 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

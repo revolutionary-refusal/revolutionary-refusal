@@ -14,14 +14,18 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (817)
+## Records first seen in the last 30 days (821)
 
-By kind: court-record 541, regulatory-filing 117, regulator-statement 112, lobbying-disclosure 24, regulator-notice 18, oversight-report 5
+By kind: court-record 541, regulatory-filing 120, regulator-statement 113, lobbying-disclosure 24, regulator-notice 18, oversight-report 5
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR) | [T-Mobile US, Inc. filed 8-K (Item 7.01: Regulation FD disclosure; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1283699/000119312526490052/d188855d8k.htm) | T-Mobile US |  |
+| 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [C. H. ROBINSON WORLDWIDE, INC. (CHRW) S-4/A filed 2026-12-08 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1043277/000114036126047296/0001140361-26-047296-index.htm) |  |  |
+| 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [AETHLON MEDICAL INC (AEMD) S-4 filed 2026-12-08 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/882291/000168316826009343/0001683168-26-009343-index.htm) |  |  |
+| 2026-12-08 | UK Competition and Markets Authority (GOV.UK) | [StubHub UK: consumer protection enforcement case](https://www.gov.uk/cma-cases/stubhub-consumer-protection-enforcement-case) |  |  |
 | 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR) | [Cigna Group filed 8-K (Item 5.02: Departure or appointment of directors or officers)](https://www.sec.gov/Archives/edgar/data/1739940/000114036126047210/ef20087197_8k.htm) | Cigna Group |  |
 | 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [TCGX Acquisition Corp. (TCGX) S-4 filed 2026-12-07 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2137965/000119312526489861/0001193125-26-489861-index.htm) |  |  |
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Yakubu v. Microsoft Corporation](https://www.courtlistener.com/docket/69922964/yakubu-v-microsoft-corporation/) | Microsoft |  |
@@ -218,11 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ohio County School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74703079/ohio-county-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Seda v. Apple Inc.](https://www.courtlistener.com/docket/72252598/seda-v-apple-inc/) | Apple |  |
 | 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Secure Communication Technologies, LLC v. Apple, Inc.](https://www.courtlistener.com/docket/71501736/secure-communication-technologies-llc-v-apple-inc/) | Apple |  |
-| 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Affinity Credit Union v. Apple Inc.](https://www.courtlistener.com/docket/63598992/2/) | Apple |  |
-| 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe 336024 v. Apple, Inc.](https://www.courtlistener.com/docket/75095842/doe-336024-v-apple-inc/) | Apple |  |
-| 2026-12-02 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wiesel v. Apple Inc.](https://www.courtlistener.com/docket/72487475/wiesel-v-apple-inc/) | Apple |  |
-| 2026-12-02 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/02/2026-24417/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |
 
-_617 older rows omitted here; all are in `ledger/`._
+_621 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

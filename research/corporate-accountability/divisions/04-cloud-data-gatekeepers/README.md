@@ -14,14 +14,16 @@
 
 Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, Apple, IBM, Salesforce, Snowflake, Palantir Technologies, Equinix, Digital Realty, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (584)
+## Records first seen in the last 30 days (586)
 
-By kind: court-record 506, regulatory-filing 36, government-award 20, regulator-statement 10, company-statement 4, oversight-report 3, complaint-database 2, lobbying-disclosure 2, regulator-notice 1
+By kind: court-record 506, regulatory-filing 36, government-award 20, regulator-statement 10, company-statement 5, oversight-report 4, complaint-database 2, lobbying-disclosure 2, regulator-notice 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-08 | U.S. Government Accountability Office | [Countering Scams: Effects of Federal Staff Reductions Are Unclear, and Prior GAO Recommendations Remain Open](https://www.gao.gov/products/gao-27-108925) |  |  |
+| 2026-12-08 | NVIDIA | [Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/) | NVIDIA |  |
 | 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Hyperscale Data, Inc. (GPUS, GPUS-PD) 8-K filed 2026-12-07 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/896493/000121465926015149/0001214659-26-015149-index.htm) |  |  |
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Yakubu v. Microsoft Corporation](https://www.courtlistener.com/docket/69922964/yakubu-v-microsoft-corporation/) | Microsoft |  |
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Swarm Technology LLC v. Amazon.com Incorporated](https://www.courtlistener.com/docket/59733000/swarm-technology-llc-v-amazoncom-incorporated/) | Amazon / AWS |  |
@@ -220,9 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Pistacchio v. Apple Inc.](https://www.courtlistener.com/docket/18521172/pistacchio-v-apple-inc/) | Apple |  |
 | 2026-12-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ted Entertainment, Inc. v. Apple, Inc.](https://www.courtlistener.com/docket/73145933/ted-entertainment-inc-v-apple-inc/) | Apple |  |
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Montgomery v. Microsoft Corporation](https://www.courtlistener.com/docket/72244948/montgomery-v-microsoft-corporation/) | Microsoft |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sandpiper CDN, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/70642050/sandpiper-cdn-llc-v-microsoft-corporation/) | Microsoft |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Woods v. Microsoft Corporation](https://www.courtlistener.com/docket/73559590/woods-v-microsoft-corporation/) | Microsoft |  |
 
-_384 older rows omitted here; all are in `ledger/`._
+_386 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

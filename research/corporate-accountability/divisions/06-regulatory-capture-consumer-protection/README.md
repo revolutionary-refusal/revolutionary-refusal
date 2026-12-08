@@ -14,14 +14,16 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Palantir Technologies, Andreessen Horowitz
 
-## Records first seen in the last 30 days (720)
+## Records first seen in the last 30 days (722)
 
-By kind: court-record 449, lobbying-disclosure 203, regulator-statement 25, regulator-notice 19, regulatory-filing 18, oversight-report 4, complaint-database 2
+By kind: court-record 449, lobbying-disclosure 203, regulator-statement 26, regulator-notice 19, regulatory-filing 18, oversight-report 5, complaint-database 2
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-08 | UK Competition and Markets Authority (GOV.UK) | [StubHub UK: consumer protection enforcement case](https://www.gov.uk/cma-cases/stubhub-consumer-protection-enforcement-case) |  |  |
+| 2026-12-08 | U.S. Government Accountability Office | [Countering Scams: Effects of Federal Staff Reductions Are Unclear, and Prior GAO Recommendations Remain Open](https://www.gao.gov/products/gao-27-108925) |  |  |
 | 2026-12-07 | U.S. Government Accountability Office | [Offshore Oil and Gas: Interior Should Take Action to Better Ensure Oil Spill Preparedness](https://www.gao.gov/products/gao-27-108438) |  |  |
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Yakubu v. Microsoft Corporation](https://www.courtlistener.com/docket/69922964/yakubu-v-microsoft-corporation/) | Microsoft |  |
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Swarm Technology LLC v. Amazon.com Incorporated](https://www.courtlistener.com/docket/59733000/swarm-technology-llc-v-amazoncom-incorporated/) | Amazon / AWS |  |
@@ -220,9 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mutual of Wausau Insurance Corporation v. Amazon.com Inc](https://www.courtlistener.com/docket/74901830/mutual-of-wausau-insurance-corporation-v-amazoncom-inc/) | Amazon / AWS |  |
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Cervantes v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73436553/cervantes-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sougnabe v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74780649/sougnabe-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wixen Music Publishing, Inc v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/72184965/wixen-music-publishing-inc-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-11-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: F. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/67788494/f-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_520 older rows omitted here; all are in `ledger/`._
+_522 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

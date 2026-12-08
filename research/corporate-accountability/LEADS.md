@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-08T07:07:37+00:00 UTC / 2026-12-08 09:07 Asia/Jerusalem.
+Generated 2026-12-08T20:29:06+00:00 UTC / 2026-12-08 22:29 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,10 +14,12 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 7, R2 601, R3 19, R4 126, R5 41, R6 21, R7 12
+Leads by rule: R1 9, R2 601, R3 19, R4 129, R5 41, R6 21, R7 12
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
+| 5 | R1 | 2026-12-08 | NVIDIA | [Three Defendants Charged In Superseding Indictment With Conspiring To Divert U.S. Technology To China](https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) | complaint-or-charge (allegation) |
+| 5 | R1 | 2026-12-08 | NVIDIA | [Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) | complaint-or-charge (allegation) |
 | 3 | R3 | 2026-12-04 | NVIDIA | [NVIDIA CORP filed NT 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm) |  |
 | 3 | R1 | 2026-12-02 | Microsoft | [Microsoft’s business software ecosystem](https://www.gov.uk/cma-cases/microsofts-business-software-ecosystem) |  |
 | 3 | R1 | 2026-12-02 | Microsoft | [Proposed decision: SMS investigation into Microsoft’s business software ecosystem](https://www.gov.uk/government/consultations/proposed-decision-sms-investigation-into-microsofts-business-software-ecosystem) |  |
@@ -60,6 +62,9 @@ Leads by rule: R1 7, R2 601, R3 19, R4 126, R5 41, R6 21, R7 12
 | 3 | R5 | 2025-01-31 | Oracle | [Federal contract: Department of Agriculture to ORACLE AMERICA, INC., $27,450,515 (award 12314425F0071)](https://www.usaspending.gov/award/CONT_AWD_12314425F0071_1205_12314424G0070_1205) |  |
 | 3 | R5 | 2024-07-17 | Microsoft | [Federal contract: Department of Agriculture to MICROSOFT CORPORATION, $114,888,285 (award 12314424F0350)](https://www.usaspending.gov/award/CONT_AWD_12314424F0350_1205_12314424G0011_1205) |  |
 | 3 | R5 | 2021-06-14 | Amazon / AWS | [Federal contract: General Services Administration to AMAZON WEB SERVICES, INC., $104,554,319 (award 47QDCB21F0015)](https://www.usaspending.gov/award/CONT_AWD_47QDCB21F0015_4732_47QTCA19D000C_4732) |  |
+| 2 | R4 | 2026-12-08 | OpenAI | [Eightco Holdings Inc. (ORBS) 8-K filed 2026-12-08 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1892492/000149315226055777/0001493152-26-055777-index.htm) |  |
+| 2 | R4 | 2026-12-08 | OpenAI | [Yext, Inc. (YEXT) 8-K filed 2026-12-08 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1614178/000162828026077810/0001628280-26-077810-index.htm) |  |
+| 2 | R4 | 2026-12-08 | OpenAI | [Yext, Inc. (YEXT) 10-Q filed 2026-12-08 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1614178/000162828026077812/0001628280-26-077812-index.htm) |  |
 | 2 | R4 | 2026-12-07 | OpenAI | [BITMINE IMMERSION TECHNOLOGIES, INC. (BMNP, BMNR) 8-K filed 2026-12-07 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1829311/000149315226055522/0001493152-26-055522-index.htm) |  |
 | 2 | R4 | 2026-12-07 | Anthropic, PBC | [BITMINE IMMERSION TECHNOLOGIES, INC. (BMNP, BMNR) 8-K filed 2026-12-07 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1829311/000149315226055522/0001493152-26-055522-index.htm) |  |
 | 2 | R2 | 2026-12-07 | Anthropic, PBC | [Federal case: Encyclopaedia Britannica, Inc. v. Anthropic, PBC](https://www.courtlistener.com/docket/75385786/2/) |  |
@@ -313,8 +318,3 @@ Leads by rule: R1 7, R2 601, R3 19, R4 126, R5 41, R6 21, R7 12
 | 2 | R2 | 2026-11-30 | Meta Platforms | [Federal case: United States v. Information Associated with Facebook User ID 100057157567815 Possessed by Meta Platforms, Inc.](https://www.courtlistener.com/docket/74852336/united-states-v-information-associated-with-facebook-user-id/) |  |
 | 2 | R2 | 2026-11-30 | Meta Platforms | [Federal case: Summit Academy Community School Dayton v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75179849/summit-academy-community-school-dayton-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-11-30 | Meta Platforms | [Federal case: Oakland Board of Education v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/69623668/oakland-board-of-education-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-30 | Meta Platforms | [Federal case: Ihli v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75177471/ihli-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-30 | Meta Platforms | [Federal case: Jones v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75235344/jones-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-11-30 | Apple | [Federal case: DALAL v. APPLE INC.](https://www.courtlistener.com/docket/70964223/dalal-v-apple-inc/) |  |
-| 2 | R2 | 2026-11-30 | Apple | [Federal case: INTERNATIONAL RIGHTS ADVOCATES v. APPLE, INC.](https://www.courtlistener.com/docket/72226103/international-rights-advocates-v-apple-inc/) |  |
-| 2 | R2 | 2026-11-30 | Apple | [Federal case: Red Rock Analytics, LLC v. Apple Inc.](https://www.courtlistener.com/docket/59806057/red-rock-analytics-llc-v-apple-inc/) |  |
