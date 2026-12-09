@@ -14,14 +14,15 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (141)
+## Records first seen in the last 30 days (142)
 
-By kind: regulatory-filing 60, lobbying-disclosure 51, regulator-notice 16, oversight-report 5, regulator-statement 4, company-statement 3, court-record 1, government-award 1
+By kind: regulatory-filing 61, lobbying-disclosure 51, regulator-notice 16, oversight-report 5, regulator-statement 4, company-statement 3, court-record 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR) | [T-Mobile US, Inc. filed 8-K (Item 5.02: Departure or appointment of directors or officers)](https://www.sec.gov/Archives/edgar/data/1283699/000119312526491005/d199747d8k.htm) | T-Mobile US |  |
 | 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR) | [T-Mobile US, Inc. filed 8-K (Item 7.01: Regulation FD disclosure; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1283699/000119312526490052/d188855d8k.htm) | T-Mobile US |  |
 | 2026-12-08 | U.S. Government Accountability Office | [Department of Energy: Actions Needed to Strengthen Clean Energy Project Reviews](https://www.gao.gov/products/gao-27-109168) |  |  |
 | 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR) | [Cigna Group filed 8-K (Item 5.02: Departure or appointment of directors or officers)](https://www.sec.gov/Archives/edgar/data/1739940/000114036126047210/ef20087197_8k.htm) | Cigna Group |  |
