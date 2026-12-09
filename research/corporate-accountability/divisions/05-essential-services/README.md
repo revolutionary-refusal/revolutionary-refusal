@@ -14,14 +14,20 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (142)
+## Records first seen in the last 30 days (148)
 
-By kind: regulatory-filing 61, lobbying-disclosure 51, regulator-notice 16, oversight-report 5, regulator-statement 4, company-statement 3, court-record 1, government-award 1
+By kind: regulatory-filing 66, lobbying-disclosure 51, regulator-notice 16, oversight-report 6, regulator-statement 4, company-statement 3, court-record 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926135787/tm2627455d15_425.htm) | NextEra Energy |  |
+| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926135665/tm2627455d12_425.htm) | NextEra Energy |  |
+| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [DOMINION ENERGY, INC filed 425](https://www.sec.gov/Archives/edgar/data/715957/000119312526491309/d188810d425.htm) | Dominion Energy |  |
+| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [DOMINION ENERGY, INC filed 8-K (Item 7.01: Regulation FD disclosure; Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/715957/000119312526491306/d188810d8k.htm) | Dominion Energy |  |
+| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [Constellation Energy Corp filed 8-K (Item 5.02: Departure or appointment of directors or officers; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm) | Constellation Energy |  |
+| 2026-12-09 | U.S. Government Accountability Office | [Airport Infrastructure: Selected Airports' Perspectives on Planning, Installing, and Operating Renewable Power Projects](https://www.gao.gov/products/gao-27-108507) |  |  |
 | 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR) | [T-Mobile US, Inc. filed 8-K (Item 5.02: Departure or appointment of directors or officers)](https://www.sec.gov/Archives/edgar/data/1283699/000119312526491005/d199747d8k.htm) | T-Mobile US |  |
 | 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR) | [T-Mobile US, Inc. filed 8-K (Item 7.01: Regulation FD disclosure; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1283699/000119312526490052/d188855d8k.htm) | T-Mobile US |  |
 | 2026-12-08 | U.S. Government Accountability Office | [Department of Energy: Actions Needed to Strengthen Clean Energy Project Reviews](https://www.gao.gov/products/gao-27-109168) |  |  |

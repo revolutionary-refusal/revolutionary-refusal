@@ -14,14 +14,15 @@
 
 SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (127)
+## Records first seen in the last 30 days (128)
 
-By kind: regulatory-filing 69, regulator-notice 29, lobbying-disclosure 15, regulator-statement 12, complaint-database 2
+By kind: regulatory-filing 70, regulator-notice 29, lobbying-disclosure 15, regulator-statement 12, complaint-database 2
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [Apollo Global Management, Inc. filed 8-K (Item 5.02: Departure or appointment of directors or officers; Item 7.01: Regulation FD disclosure; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1858681/000185868126000074/apo-20261208.htm) | Apollo Global Management |  |
 | 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [BROADRIDGE FINANCIAL SOLUTIONS, INC. (BR) 8-K filed 2026-12-08 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/0001140361-26-047409-index.htm) |  |  |
 | 2026-12-08 | European Commission | [EIB and Commission announce €25 million in EU grants to build shelters and protect civilians in Ukraine](https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2734) |  |  |
 | 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR) | [JPMORGAN CHASE & CO filed 8-K (Item 5.02: Departure or appointment of directors or officers)](https://www.sec.gov/Archives/edgar/data/19617/000001961726000424/jpm-20261207.htm) | JPMorgan Chase |  |
