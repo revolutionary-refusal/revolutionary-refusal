@@ -60,6 +60,33 @@ Israeli police allege that Qatar-linked lobbyists paid two of Netanyahu's top ai
 
 Israeli opposition figures went further: Naftali Bennett called Qatargate the most serious treason in Israel's history. That is a political charge, not a finding. [Times of Israel](https://timesofisrael.com/bennett-qatargate-is-most-serious-act-of-treason-in-israeli-history-pm-must-resign/)
 
+### More on the Israeli case
+
+From the [Wikipedia article on the affair](https://en.wikipedia.org/wiki/Qatari_connection_affair) and the [Jewish Virtual Library](https://www.jewishvirtuallibrary.org/the-qatargate-scandal), both read in full:
+
+- **Charges sought:** Urich and Feldstein were arrested on March 31, 2025, on suspicion of contact with a foreign agent, bribery, fraud, breach of trust and money laundering. Netanyahu was questioned the same day.
+- **More names:** former adviser Yisrael Einhorn (now advising Serbia's president, questioned in Serbia in July 2025); longtime spokesman Ofer Golan (named in Channel 12's February 2025 report; announced his resignation in April 2026); Jerusalem Post editor Zvika Klein (questioned after visiting Qatar at its government's invitation); Gil Birger. Wikipedia names Hamad bin Thamer Al Thani as the key Qatari figure.
+- **The payment route, as alleged:** a judge's April 2025 summary found "reasonable suspicion" that Jay Footlik's firm, The Third Circle, tasked Urich with promoting Qatar's mediator role and criticizing Egypt's. An arrest warrant for Footlik was issued in August 2025.
+- **An earlier World Cup campaign:** Haaretz reported in May 2025 on "Project Lighthouse," a pro-Qatar image campaign around the 2022 World Cup paid for indirectly by Qatar through a UK firm.
+- **The Shin Bet fight:** Netanyahu moved to fire Shin Bet chief Ronen Bar in March 2025 while Shin Bet was helping run the probe. The attorney general called the move invalid over a conflict of interest, and the Supreme Court later ruled the dismissal unlawful.
+- **August 2026:** Mossad director Roman Gofman was confirmed as staying out of the case because of close ties to the suspects.
+- **Unverified leak:** in July 2024, MEMRI published leaked documents ("Project Raven") alleging planned Qatari cash of up to $50 million for Likud, to reach Netanyahu. Likud strongly denied it. No court or police finding supports it.
+
+JVL cites a December 2025 article headlined "Indicted ex-aide" but doesn't say who was indicted or on what. Whether anyone has been indicted in Qatargate is unconfirmed here. Wikipedia's article also has some date inconsistencies in its citations.
+
+## Qatar → the European Parliament (a separate "Qatargate")
+
+Brussels had its own "Qatargate" in 2022, a different case from Israel's: Belgian prosecutors allege Qatar and Morocco bribed European Parliament members and staff to influence its decisions. Source: [Wikipedia](https://en.wikipedia.org/wiki/Qatar_corruption_scandal_at_the_European_Parliament), read in full.
+
+- **How it started:** Belgian security services began watching former Italian MEP Antonio Panzeri in spring 2022 after another European intelligence service tipped them off that he had taken bribes from Morocco.
+- **December 9, 2022:** about 20 raids. Arrested: Parliament Vice-President Eva Kaili; her partner Francesco Giorgi, a former parliamentary aide; Panzeri; and Niccolò Figà-Talamanca of the NGO No Peace Without Justice. MEPs Marc Tarabella and Andrea Cozzolino followed in February 2023, and former MEP Marie Arena was charged in early 2025.
+- **Cash:** more than €1 million seized, with about €600,000 at Panzeri's home. Wikipedia gives €1.5 million in one section without reconciling the two figures.
+- **Qatar's alleged role:** Giorgi testified that Qatar had funneled cash to Panzeri since 2019, partly through the NGO Fight Impunity.
+- **Morocco's alleged role:** a 2019 arrangement reportedly paid Panzeri and Giorgi €50,000 a year each to lobby for Morocco. Panzeri says Moroccan payments came before any Qatari ones.
+- **Qatar's response:** it "categorically rejects" the accusations, later blamed the UAE for orchestrating the scandal, and warned of harm to EU–Qatar energy ties.
+- **Status, as of April 2026:** Panzeri pleaded guilty under a cooperation deal in January 2023. Kaili denies all charges. In February 2026 an appeals court ruled the investigation had no significant flaws and could proceed. No trial date had been set, and no one has been convicted at trial.
+- **Reforms:** Parliament tightened its rules on declaring interests, lobbying and meetings with foreign diplomats in September 2023. Critics say oversight still has no outside check.
+
 ## Qatar and the Gulf → Kushner
 
 Jared Kushner's investment firm runs largely on Gulf sovereign money, including Qatar's, while he serves as the U.S. negotiator with Hamas.
@@ -108,4 +135,4 @@ Arrows show who acted toward whom in the documented record; the double arrow bet
 
 ## How this was sourced
 
-One page was opened in full: Israel National News on the NYT report. Every other item comes from search excerpts of the linked articles, so check the originals before quoting. Sources span Israeli, Qatari-funded, U.S. and Gulf outlets; where a claim comes from a government or a party to the conflict, the text says so.
+Four pages were read in full: Israel National News on the NYT report, two Wikipedia articles (the Israeli and European Qatargate cases) and the Jewish Virtual Library's Qatargate page. Every other item comes from search excerpts of the linked articles, so check the originals before quoting. Wikipedia is a starting point, not a primary source. Sources span Israeli, Qatari-funded, U.S. and Gulf outlets; where a claim comes from a government or a party to the conflict, the text says so.
