@@ -406,3 +406,21 @@ Sources:
 - https://www.justice.gov/usao-ndtx/pr/former-operator-texas-dental-practices-agrees-pay-39-million-resolve-allegations-false
 
 Backlog: D-037 added; prioritize first installment receipt and 2026-12-22 cost adjustment checkpoint, verify any default notice before classifying delinquency. Existing BMW, Rhythm, Galata checkpoints remain open. No requests submitted.
+
+
+## 2026-12-09 — PPP settlements: distinguish announced obligations from collections
+
+| ID | Obligor | Creditor | Legal basis | Reported settlement amount | Actual recovered | Outstanding as of 2026-12-09 |
+| --- | --- | --- | --- | ---: | --- | --- |
+| D-038 | Basden Steel Corporation and Big B Crane, LLC (combined; individual allocations unknown) | United States / SBA; relator share | FCA settlement announced 2026-12-08, N.D. Texas 3:25-CV-2065-B | $11,690,943.53 | UNKNOWN | UNKNOWN |
+| D-039 | Schmalz Inc. | United States / SBA | FCA settlement announced 2026-12-09, E.D. North Carolina 5:25-CV-00230-M | More than $1,500,000; exact amount UNKNOWN | UNKNOWN | UNKNOWN |
+
+PROVEN (agency announcements, not executed agreements): Basden obtained one first-draw PPP loan; Big B obtained first- and second-draw loans; DOJ reports all three were forgiven. The government alleged ineligibility based on common management and combined employee count. Reported relator SITBD, LLC share approximately $1,169,094.35; arithmetic remainder approximately $10,521,849.18 before other adjustments, conditional on full collection, not verified government retention. No determination of civil liability; both companies cooperated. Schmalz announcement headline uses recovery terminology, but the body establishes an agreement to pay and supplies neither a receipt nor exact principal. Schmalz denies the allegations; no judicial determination or admission of liability. Do not treat either announced amount as received cash, add original forgiven loans to settlement principal, or assign the combined Basden/Big B amount to each company separately.
+
+SUSPECTED: no additional wrongdoing inferred. UNVERIFIED: signed agreements, original loan amounts, lender identities, payment terms, individual allocations, collection receipts and outstanding balances. No substantiated link to CUFI/AIPAC/UDP. Public docket searches did not yield the executed agreements.
+
+Sources:
+- https://www.justice.gov/usao-ndtx/pr/north-texas-construction-companies-settle-ppp-lawsuit-116-million
+- https://www.justice.gov/usao-ednc/pr/doj-recovers-more-15-million-after-schmalz-inc-allegedly-exploited-pandemic-relief
+
+Backlog: D-036 nominal first $250,000 installment checkpoint 2026-12-09; no public receipt located, no default inferred. Preserve Galata 2026-12-11 and SOH 2026-12-22 checkpoints; seek public evidence of payment, not outreach. No inquiries, complaints or records requests submitted.
