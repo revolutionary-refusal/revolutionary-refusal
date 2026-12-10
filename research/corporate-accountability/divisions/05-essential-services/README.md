@@ -14,14 +14,18 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (148)
+## Records first seen in the last 30 days (152)
 
-By kind: regulatory-filing 66, lobbying-disclosure 51, regulator-notice 16, oversight-report 6, regulator-statement 4, company-statement 3, court-record 1, government-award 1
+By kind: regulatory-filing 67, lobbying-disclosure 51, regulator-notice 17, oversight-report 6, regulator-statement 5, company-statement 4, court-record 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-10 | Federal Register (Energy Department, Federal Energy Regulatory Commission) | [Notice: Natural Gas Pipeline Company of America, LLC; Notice of Schedule for the Preparation of an Environmental Assessment for the Proposed Amarillo Expansion Project](https://www.federalregister.gov/documents/2026/12/10/2026-25085/natural-gas-pipeline-company-of-america-llc-notice-of-schedule-for-the-preparation-of-an) |  |  |
+| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [AT&T INC. filed 8-K (Item 5.02: Departure or appointment of directors or officers; Item 9.01)](https://www.sec.gov/Archives/edgar/data/732717/000119312526492125/d94739d8k.htm) | AT&T |  |
+| 2026-12-09 | U.S. Federal Trade Commission | [FTC Order Will Help Preserve Competition in Markets for Retina Specialists](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-will-help-preserve-competition-markets-retina-specialists) |  |  |
+| 2026-12-09 | OpenAI | [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use) | OpenAI |  |
 | 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926135787/tm2627455d15_425.htm) | NextEra Energy |  |
 | 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926135665/tm2627455d12_425.htm) | NextEra Energy |  |
 | 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [DOMINION ENERGY, INC filed 425](https://www.sec.gov/Archives/edgar/data/715957/000119312526491309/d188810d425.htm) | Dominion Energy |  |

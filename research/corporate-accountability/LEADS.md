@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-09T21:04:48+00:00 UTC / 2026-12-09 23:04 Asia/Jerusalem.
+Generated 2026-12-10T09:41:39+00:00 UTC / 2026-12-10 11:41 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 10, R2 681, R3 23, R4 134, R5 43, R6 21, R7 12
+Leads by rule: R1 10, R2 698, R3 23, R4 136, R5 43, R6 21, R7 13
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -101,6 +101,25 @@ Leads by rule: R1 10, R2 681, R3 23, R4 134, R5 43, R6 21, R7 12
 | 2 | R2 | 2026-12-09 | Apple | [Federal case: HEWITT v. APPLE INC.](https://www.courtlistener.com/docket/72248090/hewitt-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-09 | Apple | [Federal case: BG Doe 1 v. Apple, Inc.](https://www.courtlistener.com/docket/74817051/bg-doe-1-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-09 | Apple | [Federal case: Tabandeh v. Apple Inc](https://www.courtlistener.com/docket/75392581/tabandeh-v-apple-inc/) |  |
+| 2 | R4 | 2026-12-09 | NVIDIA, OpenAI | [NVIDIA CORP (NVDA) 10-Q filed 2026-12-09 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm) |  |
+| 2 | R4 | 2026-12-09 | CoreWeave, OpenAI | [CoreWeave, Inc. (CRWV) 8-K filed 2026-12-09 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/0001769628-26-000490-index.htm) |  |
+| 2 | R2 | 2026-12-09 | OpenAI | [Federal case: Hernandez v. OpenAI](https://www.courtlistener.com/docket/75482973/hernandez-v-openai/) |  |
+| 2 | R2 | 2026-12-09 | Anthropic, PBC | [Federal case: Williams v. Anthropic PBC](https://www.courtlistener.com/docket/72332688/williams-v-anthropic-pbc/) |  |
+| 2 | R2 | 2026-12-09 | NVIDIA | [Federal case: Komor v. NVIDIA Corporation](https://www.courtlistener.com/docket/75484181/komor-v-nvidia-corporation/) |  |
+| 2 | R2 | 2026-12-09 | Microsoft | [Federal case: Schwab v. Microsoft Corporation](https://www.courtlistener.com/docket/73710101/schwab-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-09 | Microsoft | [Federal case: Johnson v. Microsoft Corporation](https://www.courtlistener.com/docket/73506908/johnson-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-09 | Alphabet / Google | [Federal case: HEADWATER RESEARCH LLC v. Google LLC](https://www.courtlistener.com/docket/73614532/headwater-research-llc-v-google-llc/) |  |
+| 2 | R2 | 2026-12-09 | Alphabet / Google | [Federal case: Parus Holdings Inc. v. Google, LLC](https://www.courtlistener.com/docket/66629004/parus-holdings-inc-v-google-llc/) |  |
+| 2 | R2 | 2026-12-09 | Alphabet / Google | [Federal case: Davisson v. Google LLC](https://www.courtlistener.com/docket/75038506/davisson-v-google-llc/) |  |
+| 2 | R2 | 2026-12-09 | Amazon / AWS | [Federal case: Navia Marie Hernandez v. Amazon.com Services LLC](https://www.courtlistener.com/docket/72165699/navia-marie-hernandez-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-09 | Amazon / AWS | [Federal case: Damian De Los Santos v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75248926/damian-de-los-santos-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-09 | Amazon / AWS | [Federal case: Pedro Valencia v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73378315/pedro-valencia-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-09 | Meta Platforms | [Federal case: Andrews v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75484379/andrews-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-09 | Meta Platforms | [Federal case: The White Mountain Apache Tribe v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/69524769/the-white-mountain-apache-tribe-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-09 | Meta Platforms | [Federal case: Lizama v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75484740/lizama-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-09 | Meta Platforms | [Federal case: ERB v. META PLATFORMS, INC.](https://www.courtlistener.com/docket/75460219/erb-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-09 | Apple | [Federal case: Truesight Communications LLC v. Apple Inc](https://www.courtlistener.com/docket/71606350/truesight-communications-llc-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-09 | Apple | [Federal case: Owens v. Apple Inc.](https://www.courtlistener.com/docket/75488953/owens-v-apple-inc/) |  |
 | 2 | R4 | 2026-12-08 | OpenAI | [Eightco Holdings Inc. (ORBS) 8-K filed 2026-12-08 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1892492/000149315226055777/0001493152-26-055777-index.htm) |  |
 | 2 | R4 | 2026-12-08 | OpenAI | [Yext, Inc. (YEXT) 8-K filed 2026-12-08 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1614178/000162828026077810/0001628280-26-077810-index.htm) |  |
 | 2 | R4 | 2026-12-08 | OpenAI | [Yext, Inc. (YEXT) 10-Q filed 2026-12-08 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1614178/000162828026077812/0001628280-26-077812-index.htm) |  |
@@ -299,22 +318,3 @@ Leads by rule: R1 10, R2 681, R3 23, R4 134, R5 43, R6 21, R7 12
 | 2 | R2 | 2026-12-03 | Amazon / AWS | [Federal case: Fulton v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73246478/fulton-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-12-03 | Amazon / AWS | [Federal case: Bastidas Yela v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75311527/bastidas-yela-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-12-03 | Amazon / AWS | [Federal case: Standard Fire Insurance Company v. Amazon.com, Inc.](https://www.courtlistener.com/docket/73244946/standard-fire-insurance-company-v-amazoncom-inc/) |  |
-| 2 | R2 | 2026-12-03 | Meta Platforms | [Federal case: Sliger v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75310864/sliger-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-03 | Meta Platforms | [Federal case: Metropolitan School District of Southwest Allen County v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75311290/metropolitan-school-district-of-southwest-allen-county-v-meta-platforms/) |  |
-| 2 | R2 | 2026-12-03 | Meta Platforms | [Federal case: T.H., individually and as next friend to minor child D.F. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75296138/th-individually-and-as-next-friend-to-minor-child-df-v-meta/) |  |
-| 2 | R2 | 2026-12-03 | Meta Platforms | [Federal case: Weld County School District Re-3J v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75315345/weld-county-school-district-re-3j-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-03 | Meta Platforms | [Federal case: Leipsic Local School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75179654/leipsic-local-school-district-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-03 | Meta Platforms | [Federal case: Appsoleut Coders LLP v. Meta Platforms Inc.](https://www.courtlistener.com/docket/70459841/appsoleut-coders-llp-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-03 | Meta Platforms | [Federal case: J.L., a minor represented by proposed Guardian Ad Litem, Linda Leidecker v. Meta Platforms, Inc., fka Facebook, Inc.](https://www.courtlistener.com/docket/75289648/jl-a-minor-represented-by-proposed-guardian-ad-litem-linda-leidecker-v/) |  |
-| 2 | R2 | 2026-12-03 | Meta Platforms | [Federal case: J.M. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75295650/jm-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-03 | Apple | [Federal case: Bertini v. Apple, Inc.](https://www.courtlistener.com/docket/68838614/bertini-v-apple-inc/) |  |
-| 2 | R2 | 2026-12-03 | Apple | [Federal case: Apicella v. Apple Inc.](https://www.courtlistener.com/docket/69934493/apicella-v-apple-inc/) |  |
-| 2 | R2 | 2026-12-03 | Apple | [Federal case: Jane Doe GS-0005 v. Apple Inc.](https://www.courtlistener.com/docket/75148233/jane-doe-gs-0005-v-apple-inc/) |  |
-| 2 | R2 | 2026-12-02 | Amazon / AWS | [Federal case: B.S.D Crown, Ltd. v. Amazon.com, Inc.](https://www.courtlistener.com/docket/66703115/bsd-crown-ltd-v-amazoncom-inc/) |  |
-| 2 | R4 | 2026-12-02 | OpenAI | [INSIGHT ENTERPRISES INC (NSIT) 8-K filed 2026-12-02 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/932696/000093269626000093/0000932696-26-000093-index.htm) |  |
-| 2 | R4 | 2026-12-02 | Anthropic, PBC | [INSIGHT ENTERPRISES INC (NSIT) 8-K filed 2026-12-02 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/932696/000093269626000093/0000932696-26-000093-index.htm) |  |
-| 2 | R4 | 2026-12-02 | Anthropic, PBC | [Kinetic Seas Inc. (KSEZ) 10-Q filed 2026-12-02 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1945619/000168316826009237/0001683168-26-009237-index.htm) |  |
-| 2 | R4 | 2026-12-02 | Anthropic, PBC | [ALEXANDRIA REAL ESTATE EQUITIES, INC. (ARE) 8-K filed 2026-12-02 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1035443/000103544326000084/0001035443-26-000084-index.htm) |  |
-| 2 | R2 | 2026-12-02 | Anthropic, PBC | [Federal case: Shakespeare v. Anthropic PBC](https://www.courtlistener.com/docket/73494355/shakespeare-v-anthropic-pbc/) |  |
-| 2 | R2 | 2026-12-02 | xAI | [Federal case: X.AI LLC v. Harwood](https://www.courtlistener.com/docket/73616819/xai-llc-v-harwood/) |  |
-| 2 | R2 | 2026-12-02 | xAI | [Federal case: X.AI LLC v. St Clair](https://www.courtlistener.com/docket/72147630/xai-llc-v-st-clair/) |  |

@@ -14,14 +14,17 @@
 
 SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (128)
+## Records first seen in the last 30 days (131)
 
-By kind: regulatory-filing 70, regulator-notice 29, lobbying-disclosure 15, regulator-statement 12, complaint-database 2
+By kind: regulatory-filing 72, regulator-notice 30, lobbying-disclosure 15, regulator-statement 12, complaint-database 2
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-10 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/10/2026-25066/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |
+| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [KKR & Co. Inc. filed 8-K (Item 8.01: Other events)](https://www.sec.gov/Archives/edgar/data/1404912/000114036126047536/ef20087272_8k.htm) | KKR |  |
+| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [VISA INC. filed DEF 14A](https://www.sec.gov/Archives/edgar/data/1403161/000130817926000453/v-20261209.htm) | Visa |  |
 | 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [Apollo Global Management, Inc. filed 8-K (Item 5.02: Departure or appointment of directors or officers; Item 7.01: Regulation FD disclosure; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1858681/000185868126000074/apo-20261208.htm) | Apollo Global Management |  |
 | 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [BROADRIDGE FINANCIAL SOLUTIONS, INC. (BR) 8-K filed 2026-12-08 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/0001140361-26-047409-index.htm) |  |  |
 | 2026-12-08 | European Commission | [EIB and Commission announce €25 million in EU grants to build shelters and protect civilians in Ukraine](https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2734) |  |  |
