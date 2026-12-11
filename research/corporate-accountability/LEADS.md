@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-10T09:41:39+00:00 UTC / 2026-12-10 11:41 Asia/Jerusalem.
+Generated 2026-12-11T05:54:32+00:00 UTC / 2026-12-11 07:54 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 10, R2 698, R3 23, R4 136, R5 43, R6 21, R7 13
+Leads by rule: R1 10, R2 723, R3 23, R4 136, R5 43, R6 21, R7 13
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -68,6 +68,31 @@ Leads by rule: R1 10, R2 698, R3 23, R4 136, R5 43, R6 21, R7 13
 | 3 | R5 | 2025-01-31 | Oracle | [Federal contract: Department of Agriculture to ORACLE AMERICA, INC., $27,450,515 (award 12314425F0071)](https://www.usaspending.gov/award/CONT_AWD_12314425F0071_1205_12314424G0070_1205) |  |
 | 3 | R5 | 2024-07-17 | Microsoft | [Federal contract: Department of Agriculture to MICROSOFT CORPORATION, $114,888,285 (award 12314424F0350)](https://www.usaspending.gov/award/CONT_AWD_12314424F0350_1205_12314424G0011_1205) |  |
 | 3 | R5 | 2021-06-14 | Amazon / AWS | [Federal contract: General Services Administration to AMAZON WEB SERVICES, INC., $104,554,319 (award 47QDCB21F0015)](https://www.usaspending.gov/award/CONT_AWD_47QDCB21F0015_4732_47QTCA19D000C_4732) |  |
+| 2 | R2 | 2026-12-10 | Microsoft | [Federal case: Comstock v. Microsoft Corporation](https://www.courtlistener.com/docket/73441361/comstock-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-10 | Microsoft | [Federal case: Snowflake ITM, Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/73187639/snowflake-itm-inc-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-10 | Microsoft | [Federal case: Proxense, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/67312721/proxense-llc-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-10 | Microsoft | [Federal case: Rockman v. Microsoft Corporation](https://www.courtlistener.com/docket/73419951/rockman-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-10 | Microsoft | [Federal case: MonolithIC 3D Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/75490931/monolithic-3d-inc-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-10 | Alphabet / Google | [Federal case: United States v. Google LLC schwansgirl@gmail.com](https://www.courtlistener.com/docket/75490562/united-states-v-google-llc-schwansgirlgmailcom/) |  |
+| 2 | R2 | 2026-12-10 | Alphabet / Google | [Federal case: United States v. Google LLC schwansgirl@gmail.com](https://www.courtlistener.com/docket/75490563/united-states-v-google-llc-schwansgirlgmailcom/) |  |
+| 2 | R2 | 2026-12-10 | Alphabet / Google | [Federal case: In re: Google Play Store Antitrust Litigation](https://www.courtlistener.com/docket/59195373/in-re-google-play-store-antitrust-litigation/) |  |
+| 2 | R2 | 2026-12-10 | Alphabet / Google | [Federal case: United States v. Google LLC schwansgirl@gmail.com](https://www.courtlistener.com/docket/75490559/united-states-v-google-llc-schwansgirlgmailcom/) |  |
+| 2 | R2 | 2026-12-10 | Alphabet / Google | [Federal case: United States v. Google LLC schwansgirl@gmail.com](https://www.courtlistener.com/docket/75490569/united-states-v-google-llc-schwansgirlgmailcom/) |  |
+| 2 | R2 | 2026-12-10 | Alphabet / Google | [Federal case: United States v. Google LLC schwansgirl@gmail.com](https://www.courtlistener.com/docket/75490564/united-states-v-google-llc-schwansgirlgmailcom/) |  |
+| 2 | R2 | 2026-12-10 | Amazon / AWS | [Federal case: Brown v. Amazon.com Services LLC](https://www.courtlistener.com/docket/72344742/brown-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-10 | Amazon / AWS | [Federal case: Newanforbi v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74725653/newanforbi-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-10 | Amazon / AWS | [Federal case: Rosales v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74828156/rosales-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-10 | Amazon / AWS | [Federal case: Mares v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/73378584/mares-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-10 | Amazon / AWS | [Federal case: Rawlings v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/75005042/rawlings-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-10 | Meta Platforms | [Federal case: Aguilar v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75490664/aguilar-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-10 | Meta Platforms | [Federal case: Mullen Industries LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/73451811/mullen-industries-llc-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-10 | Meta Platforms | [Federal case: A. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75495376/a-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-10 | Meta Platforms | [Federal case: Meta Platforms, Inc. v. Rawtani](https://www.courtlistener.com/docket/74905253/meta-platforms-inc-v-rawtani/) |  |
+| 2 | R2 | 2026-12-10 | Oracle | [Federal case: Lorenc v. Oracle Corporation](https://www.courtlistener.com/docket/73631665/lorenc-v-oracle-corporation/) |  |
+| 2 | R2 | 2026-12-10 | Apple | [Federal case: Doe D.S. v. Apple Inc.](https://www.courtlistener.com/docket/75495539/doe-ds-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-10 | Apple | [Federal case: Liu v. Apple Inc](https://www.courtlistener.com/docket/72116901/liu-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-10 | Apple | [Federal case: Cavalier v. Apple Inc.](https://www.courtlistener.com/docket/69564586/cavalier-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-10 | Apple | [Federal case: Lee v. Apple, Inc.](https://www.courtlistener.com/docket/75171071/lee-v-apple-inc/) |  |
 | 2 | R4 | 2026-12-09 | Anthropic, PBC | [JOHN WILEY & SONS, INC. (WLY, WLYB) 10-Q filed 2026-12-09 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/107140/000162828026078071/0001628280-26-078071-index.htm) |  |
 | 2 | R2 | 2026-12-09 | xAI | [Federal case: XAY MARA RAMOS QUINONES](https://www.courtlistener.com/docket/67522589/xay-mara-ramos-quinones/) |  |
 | 2 | R2 | 2026-12-09 | Microsoft | [Federal case: Boone Newsmedia, Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/75480719/boone-newsmedia-inc-v-microsoft-corporation/) |  |
@@ -293,28 +318,3 @@ Leads by rule: R1 10, R2 698, R3 23, R4 136, R5 43, R6 21, R7 13
 | 2 | R2 | 2026-12-03 | Amazon / AWS | [Federal case: Headwater Research LLC v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73204500/headwater-research-llc-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-12-03 | Amazon / AWS | [Federal case: Stewart v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73541445/stewart-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-12-03 | Amazon / AWS | [Federal case: Lyons v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/75278112/lyons-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-03 | Meta Platforms | [Federal case: Minnesota Transitions Charter School v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75307567/minnesota-transitions-charter-school-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-03 | Meta Platforms | [Federal case: School District of Greenwood v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75118337/school-district-of-greenwood-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-03 | Meta Platforms | [Federal case: Despins v. Meta Platforms Inc.](https://www.courtlistener.com/docket/68242195/despins-v-meta-platforms-inc/) |  |
-| 2 | R4 | 2026-12-03 | OpenAI | [DOCUSIGN, INC. (DOCU) 8-K filed 2026-12-03 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/0001261333-26-000108-index.htm) |  |
-| 2 | R4 | 2026-12-03 | OpenAI | [Sprinklr, Inc. (CXM) 10-Q filed 2026-12-03 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1569345/000156934526000051/0001569345-26-000051-index.htm) |  |
-| 2 | R4 | 2026-12-03 | Anthropic, PBC | [DOCUSIGN, INC. (DOCU) 8-K filed 2026-12-03 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/0001261333-26-000108-index.htm) |  |
-| 2 | R2 | 2026-12-03 | OpenAI | [Federal case: Ted Entertainment, Inc. v. OpenAI Inc.](https://www.courtlistener.com/docket/73145732/ted-entertainment-inc-v-openai-inc/) |  |
-| 2 | R2 | 2026-12-03 | Anthropic, PBC | [Federal case: Bartz v. Anthropic PBC](https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/) |  |
-| 2 | R2 | 2026-12-03 | xAI | [Federal case: Carter v. X.AI Corp.](https://www.courtlistener.com/docket/74841662/carter-v-xai-corp/) |  |
-| 2 | R2 | 2026-12-03 | Microsoft | [Federal case: QOMPLX LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/71225242/qomplx-llc-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-12-03 | Microsoft | [Federal case: Jones v. Microsoft Corporation](https://www.courtlistener.com/docket/75019868/jones-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-12-03 | Alphabet / Google | [Federal case: Keyavi Data Corp. v. Google LLC](https://www.courtlistener.com/docket/75299061/keyavi-data-corp-v-google-llc/) |  |
-| 2 | R2 | 2026-12-03 | Alphabet / Google | [Federal case: Gemini Data, Inc. v. Google LLC](https://www.courtlistener.com/docket/69154659/gemini-data-inc-v-google-llc/) |  |
-| 2 | R2 | 2026-12-03 | Alphabet / Google | [Federal case: In re Google Bulk Sensitive Data Rule Litigation](https://www.courtlistener.com/docket/72303117/in-re-google-bulk-sensitive-data-rule-litigation/) |  |
-| 2 | R2 | 2026-12-03 | Alphabet / Google | [Federal case: Google LLC v. EcoFactor, Inc.](https://www.courtlistener.com/docket/59873416/google-llc-v-ecofactor-inc/) |  |
-| 2 | R2 | 2026-12-03 | Alphabet / Google | [Federal case: Google LLC v. Bonta](https://www.courtlistener.com/docket/75074302/google-llc-v-bonta/) |  |
-| 2 | R2 | 2026-12-03 | Alphabet / Google | [Federal case: WSOU Investments LLC v. Google LLC](https://www.courtlistener.com/docket/17302642/wsou-investments-llc-v-google-llc/) |  |
-| 2 | R2 | 2026-12-03 | Alphabet / Google | [Federal case: WSOU Investments LLC v. Google LLC](https://www.courtlistener.com/docket/17302638/wsou-investments-llc-v-google-llc/) |  |
-| 2 | R2 | 2026-12-03 | Alphabet / Google | [Federal case: Gonzalez v. Google LLC](https://www.courtlistener.com/docket/75242265/gonzalez-v-google-llc/) |  |
-| 2 | R2 | 2026-12-03 | Alphabet / Google | [Federal case: ThroughPuter, Inc. v. Google LLC](https://www.courtlistener.com/docket/71576924/throughputer-inc-v-google-llc/) |  |
-| 2 | R2 | 2026-12-03 | Alphabet / Google | [Federal case: Cellular South Inc v. Google, LLC](https://www.courtlistener.com/docket/69657572/cellular-south-inc-v-google-llc/) |  |
-| 2 | R2 | 2026-12-03 | Alphabet / Google | [Federal case: Gavalas v. Google LLC](https://www.courtlistener.com/docket/72359502/gavalas-v-google-llc/) |  |
-| 2 | R2 | 2026-12-03 | Amazon / AWS | [Federal case: Fulton v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73246478/fulton-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-03 | Amazon / AWS | [Federal case: Bastidas Yela v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75311527/bastidas-yela-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-03 | Amazon / AWS | [Federal case: Standard Fire Insurance Company v. Amazon.com, Inc.](https://www.courtlistener.com/docket/73244946/standard-fire-insurance-company-v-amazoncom-inc/) |  |

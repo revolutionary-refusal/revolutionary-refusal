@@ -14,14 +14,17 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (152)
+## Records first seen in the last 30 days (155)
 
-By kind: regulatory-filing 67, lobbying-disclosure 51, regulator-notice 17, oversight-report 6, regulator-statement 5, company-statement 4, court-record 1, government-award 1
+By kind: regulatory-filing 69, lobbying-disclosure 51, regulator-notice 17, regulator-statement 6, oversight-report 6, company-statement 4, court-record 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-10 | U.S. Securities and Exchange Commission (EDGAR) | [Elevance Health, Inc. filed 8-K (Item 5.02: Departure or appointment of directors or officers)](https://www.sec.gov/Archives/edgar/data/1156039/000115603926000077/elv-20261209.htm) | Elevance Health |  |
+| 2026-12-10 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Burtech Acquisition Corp II (BRKH, BRKHU, BRKHW) 8-K filed 2026-12-10 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/2098707/000121390026128442/0001213900-26-128442-index.htm) |  |  |
+| 2026-12-10 | UK Competition and Markets Authority (GOV.UK) | [BT / TalkTalk merger inquiry](https://www.gov.uk/cma-cases/bt-slash-talktalk-merger-inquiry) |  |  |
 | 2026-12-10 | Federal Register (Energy Department, Federal Energy Regulatory Commission) | [Notice: Natural Gas Pipeline Company of America, LLC; Notice of Schedule for the Preparation of an Environmental Assessment for the Proposed Amarillo Expansion Project](https://www.federalregister.gov/documents/2026/12/10/2026-25085/natural-gas-pipeline-company-of-america-llc-notice-of-schedule-for-the-preparation-of-an) |  |  |
 | 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [AT&T INC. filed 8-K (Item 5.02: Departure or appointment of directors or officers; Item 9.01)](https://www.sec.gov/Archives/edgar/data/732717/000119312526492125/d94739d8k.htm) | AT&T |  |
 | 2026-12-09 | U.S. Federal Trade Commission | [FTC Order Will Help Preserve Competition in Markets for Retina Specialists](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-will-help-preserve-competition-markets-retina-specialists) |  |  |

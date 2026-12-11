@@ -14,14 +14,16 @@
 
 SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (131)
+## Records first seen in the last 30 days (133)
 
-By kind: regulatory-filing 72, regulator-notice 30, lobbying-disclosure 15, regulator-statement 12, complaint-database 2
+By kind: regulatory-filing 73, regulator-notice 30, lobbying-disclosure 15, regulator-statement 12, complaint-database 2, company-statement 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-10 | U.S. Securities and Exchange Commission (EDGAR) | [CITIGROUP INC filed 8-K (Item 5.02: Departure or appointment of directors or officers; Item 9.01)](https://www.sec.gov/Archives/edgar/data/831001/000110465926136290/c-20261209x8k.htm) | Citigroup |  |
+| 2026-12-10 | OpenAI | [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing) | OpenAI |  |
 | 2026-12-10 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/10/2026-25066/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |
 | 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [KKR & Co. Inc. filed 8-K (Item 8.01: Other events)](https://www.sec.gov/Archives/edgar/data/1404912/000114036126047536/ef20087272_8k.htm) | KKR |  |
 | 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [VISA INC. filed DEF 14A](https://www.sec.gov/Archives/edgar/data/1403161/000130817926000453/v-20261209.htm) | Visa |  |
