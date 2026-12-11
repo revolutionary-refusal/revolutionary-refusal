@@ -424,3 +424,35 @@ Sources:
 - https://www.justice.gov/usao-ednc/pr/doj-recovers-more-15-million-after-schmalz-inc-allegedly-exploited-pandemic-relief
 
 Backlog: D-036 nominal first $250,000 installment checkpoint 2026-12-09; no public receipt located, no default inferred. Preserve Galata 2026-12-11 and SOH 2026-12-22 checkpoints; seek public evidence of payment, not outreach. No inquiries, complaints or records requests submitted.
+
+
+## 2026-12-10 — municipal funds, campaign diversion and Amtrak health plan
+
+| ID | Obligor | Creditor / beneficiary | Legal basis | Ordered amount | Actual recovered | Outstanding as of 2026-12-10 |
+| --- | --- | --- | --- | ---: | ---: | --- |
+| D-040 | John Suplizio | City of DuBois, Pennsylvania | Criminal restitution reported 2026-12-10; W.D. Pa. 3:23-cr-00019 | $500,000 | UNKNOWN against this order | UNKNOWN |
+| R-012 | Suplizio matter | City of DuBois | Seized cash returned to city, DOJ reports separately from D-040 | Not an additional order | Approximately $93,000 | Not applicable |
+| D-041 | Dana Williamson | IRS | Criminal tax restitution; E.D. Cal. 2:25-cr-00258-TLN | $504,523 | UNKNOWN | UNKNOWN |
+| D-042 | Dana Williamson | Count 1 victim (campaign funds, not government revenue) | Criminal restitution, shared liability under plea | $225,000 | UNKNOWN | UNKNOWN |
+| D-043 | Hallum Gelzer | Amtrak health care plan (not automatically federal Treasury funds) | Criminal restitution reported 2026-12-09; D.N.J. 2:23-cr-00515-MCA | $1,655,516 | UNKNOWN | UNKNOWN |
+
+PROVEN (DOJ reports of sentencing, underlying documents where specified): Suplizio's $500,000 order is expressly additional to approximately $93,000 already returned. The $1.5m-plus theft figure is not an outstanding debt calculation. IRS and DOJ May 2026 reports identify four unauthorized bank accounts and city fees diverted from commercial payers. The city received federal assistance but this does not establish that each dollar stolen was a federal grant. Superseding indictment doc 62, filed 2024-09-24, p. 13 (court-stamped copy on third-party host, PDF page 23), alleges 15 checks totaling $131,003.17 to a personal JPMorgan Chase Visa account; no bank misconduct alleged or inferred. Co-defendant Roberta Shaffer pleaded guilty 2026-05-27; latest DOJ announcement sets sentencing for 2026-12-18, superseding earlier dates. Check shared restitution before aggregating.
+
+Williamson plea doc 32 filed 2026-05-14, pp. 3–4 visually checked: $225,000 campaign loss subject to joint and several liability with co-conspirators ordered to pay for the same offense; $504,523 IRS restitution to be credited against corresponding tax liability, not added again to civil tax debt. Monetary penalties due at sentencing under plea; payment schedule in final judgment not obtained. DOJ 2026-12-10 reports both amounts ordered, $729,523 total. Only IRS portion is a federal public-revenue obligation. DOJ release has apparent editorial inconsistencies: surrender date stated as 2026-01-21 predates sentencing, and deduction figure contains extraneous word “million”; neither used as a verified fact. PPP-related obstruction conduct is not a separate quantified recovery. Campbell sentencing status 2026-12-17; McCluskie sentencing 2027-04-22 per latest DOJ report.
+
+Gelzer charging information doc 60 filed 2023-06-27, pp. 1 and 4 visually checked: $1,655,516 reimbursements attributed to shared conduct, approximately $9,150 personal receipts alleged. DOJ sentencing report 2026-12-09 confirms matching order. Devon Burt's $959,072 order reported 2026-10-07 relates to same scheme; Amtrak OIG and DOJ corroborate overlap risk, not exact joint liability. Do not sum individual orders as unique loss or add to scheme-wide $11m-plus fraudulent claims. Employee payroll premiums partly fund plan; do not classify as exclusively taxpayer loss.
+
+SUSPECTED: no additional wrongdoing inferred. UNVERIFIED: signed sentencing judgments, receipt dates and exact seized amount, payment schedules, shared liability allocations, actual outstanding balances and additional recoveries. No financial link to CUFI/AIPAC/UDP established.
+
+Sources:
+- https://www.justice.gov/usao-wdpa/pr/former-dubois-city-manager-sentenced-prison-embezzling-and-laundering-15-million-city
+- https://www.irs.gov/compliance/criminal-investigation/former-dubois-city-employee-pleads-guilty-to-helping-to-embezzle-and-launder-1-point-5-million-from-city-funds
+- https://duboislive.com/supersedingindictment.pdf#page=23 (court document hosted by third party)
+- https://www.justice.gov/usao-edca/pr/california-political-consultant-and-former-public-official-sentenced-2-years-prison
+- https://www.justice.gov/usao-edca/media/1440761/dl?inline=
+- https://www.justice.gov/usao-nj/pr/new-jersey-man-sentenced-15-months-prison-role-11-million-scheme-defraud-amtrak-health
+- https://www.justice.gov/criminal/criminal-fraud/file/1589256/dl
+- https://www.justice.gov/usao-nj/pr/former-amtrak-employee-sentenced-20-months-prison-conspiring-defraud-amtrak-health-care
+- https://amtrakoig.gov/news/investigations-press-release/amtrak-oig-uncovers-largest-amtrak-employee-criminal-conspiracy
+
+Backlog: Galata 2026-12-11 nominal checkpoint remains; Shaffer 2026-12-18; Campbell 2026-12-17; SOH 2026-12-22; McCluskie 2027-04-22. Verify judgments and collection receipts, without outreach. No complaints, inquiries or requests submitted.
