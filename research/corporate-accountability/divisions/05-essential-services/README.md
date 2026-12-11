@@ -14,14 +14,19 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (155)
+## Records first seen in the last 30 days (160)
 
-By kind: regulatory-filing 69, lobbying-disclosure 51, regulator-notice 17, regulator-statement 6, oversight-report 6, company-statement 4, court-record 1, government-award 1
+By kind: regulatory-filing 71, lobbying-disclosure 51, regulator-notice 19, oversight-report 7, regulator-statement 6, company-statement 4, court-record 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-11 | U.S. Securities and Exchange Commission (EDGAR) | [Constellation Energy Corp filed 8-K/A (Item 5.02: Departure or appointment of directors or officers; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1868275/000186827526000130/ceg-20261207.htm) | Constellation Energy |  |
+| 2026-12-11 | U.S. Securities and Exchange Commission (EDGAR) | [Cigna Group filed 8-K (Item 7.01: Regulation FD disclosure)](https://www.sec.gov/Archives/edgar/data/1739940/000114036126047735/ci-20261211.htm) | Cigna Group |  |
+| 2026-12-11 | Federal Register (Energy Department, Federal Energy Regulatory Commission) | [Notice: Notice of Staff Attendance at North American Electric Reliability Corporation Virtual Technical Conference](https://www.federalregister.gov/documents/2026/12/11/2026-25207/notice-of-staff-attendance-at-north-american-electric-reliability-corporation-virtual-technical) |  |  |
+| 2026-12-11 | Federal Register (Federal Communications Commission) | [Rule: Partitioning, Disaggregation, and Leasing of Spectrum; Review of the Commission's Rules Governing the 896-901/935-940 MHz Band; Use of the 5.850-5.925 GHz Band; Transforming the 2.5 GHz Band](https://www.federalregister.gov/documents/2026/12/11/2026-25272/partitioning-disaggregation-and-leasing-of-spectrum-review-of-the-commissions-rules-governing-the) |  |  |
+| 2026-12-11 | U.S. Government Accountability Office | [Health Care Funding: Federal Funding for Certain Organizations Providing Health-Related Services, 2022 Through 2025](https://www.gao.gov/products/gao-27-108666) |  |  |
 | 2026-12-10 | U.S. Securities and Exchange Commission (EDGAR) | [Elevance Health, Inc. filed 8-K (Item 5.02: Departure or appointment of directors or officers)](https://www.sec.gov/Archives/edgar/data/1156039/000115603926000077/elv-20261209.htm) | Elevance Health |  |
 | 2026-12-10 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Burtech Acquisition Corp II (BRKH, BRKHU, BRKHW) 8-K filed 2026-12-10 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/2098707/000121390026128442/0001213900-26-128442-index.htm) |  |  |
 | 2026-12-10 | UK Competition and Markets Authority (GOV.UK) | [BT / TalkTalk merger inquiry](https://www.gov.uk/cma-cases/bt-slash-talktalk-merger-inquiry) |  |  |
