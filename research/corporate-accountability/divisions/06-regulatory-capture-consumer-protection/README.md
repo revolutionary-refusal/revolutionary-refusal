@@ -14,14 +14,20 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Palantir Technologies, Andreessen Horowitz
 
-## Records first seen in the last 30 days (837)
+## Records first seen in the last 30 days (848)
 
-By kind: court-record 549, lobbying-disclosure 203, regulator-statement 29, regulator-notice 26, regulatory-filing 22, oversight-report 6, complaint-database 2
+By kind: court-record 555, lobbying-disclosure 203, regulator-notice 31, regulator-statement 29, regulatory-filing 22, oversight-report 6, complaint-database 2
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-12 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Caveon Smith v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75503782/caveon-smith-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-12 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Caveon Smith v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75406857/caveon-smith-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-12 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Vilaire v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73305361/vilaire-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-12 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Simpson v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/71469494/simpson-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-12 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sedlock v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75243022/sedlock-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Munoz v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75502074/munoz-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-11 | Federal Register (Labor Department, Employment and Training Administration) | [Rule: Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States](https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals) |  |  |
 | 2026-12-11 | Federal Register (Health and Human Services Department, Children and Families Administration) | [Rule: Reducing Federal Burden for Head Start Programs](https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs) |  |  |
 | 2026-12-11 | U.S. Government Accountability Office | [Financial Audit: Consumer Financial Protection Bureau's FY 2026 and FY 2025 Financial Statements](https://www.gao.gov/products/gao-27-109112) |  |  |
@@ -216,13 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Emmerich Newspapers, Incorporated v. Google, LLC](https://www.courtlistener.com/docket/73188849/emmerich-newspapers-incorporated-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Arcell v. Google LLC](https://www.courtlistener.com/docket/63259189/arcell-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Schwarz v. Google LLC](https://www.courtlistener.com/docket/69854780/schwarz-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: PRIDGEN v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/70472901/pridgen-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rios v. Amazon.com Services LLC](https://www.courtlistener.com/docket/71886157/rios-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Engelson v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75308645/engelson-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Nicholson v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75290697/nicholson-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Hernandez v. Amazon.com Services LLC](https://www.courtlistener.com/docket/72370926/hernandez-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wagner v. Amazon.com, Inc.](https://www.courtlistener.com/docket/70751664/wagner-v-amazoncom-inc/) | Amazon / AWS |  |
 
-_637 older rows omitted here; all are in `ledger/`._
+_648 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

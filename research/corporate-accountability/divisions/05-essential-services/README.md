@@ -14,9 +14,9 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (160)
+## Records first seen in the last 30 days (163)
 
-By kind: regulatory-filing 71, lobbying-disclosure 51, regulator-notice 19, oversight-report 7, regulator-statement 6, company-statement 4, court-record 1, government-award 1
+By kind: regulatory-filing 71, lobbying-disclosure 51, regulator-notice 22, oversight-report 7, regulator-statement 6, company-statement 4, court-record 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
@@ -180,6 +180,9 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-10-14 | U.S. Lobbying Disclosure Act filings (LDA.gov) | [Lobbying: GOOGLE CLIENT SERVICES LLC — 3rd Quarter - Report 2026, registrant PACESETTER STRATEGIES FORMERLY KNOWN AS K. BLACK STRATEGIES LLC](https://lda.gov/filings/public/filing/49c1260f-f13d-4c45-ae8c-7cb08f98e212/print/) | Alphabet / Google |  |
 | 2026-10-14 | U.S. Lobbying Disclosure Act filings (LDA.gov) | [Lobbying: META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES — 3rd Quarter - Report 2026, registrant VENABLE LLP, reported $40,000](https://lda.gov/filings/public/filing/ee37be48-d106-4f12-b7cb-ee2204c82e2b/print/) | Meta Platforms |  |
 | 2026-10-01 | USAspending.gov (U.S. Treasury) | [Federal contract: Department of Justice to AMAZON WEB SERVICES, INC., $3,000,000 (award 15DDHQ26F00000866)](https://www.usaspending.gov/award/CONT_AWD_15DDHQ26F00000866_1524_15JPSS21A00000237_1501) | Amazon / AWS |  |
+| 2026-12-14 | Federal Register (Nuclear Regulatory Commission) | [Notice: NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact](https://www.federalregister.gov/documents/2026/12/14/2026-25385/nextera-energy-duane-arnold-llc-duane-arnold-energy-center-environmental-assessment-and-finding-of) | NextEra Energy |  |
+| 2026-12-14 | Federal Register (Energy Department, Federal Energy Regulatory Commission) | [Notice: Columbia Gas Transmission, LLC; Notice of Application and Establishing Intervention Deadline](https://www.federalregister.gov/documents/2026/12/14/2026-25356/columbia-gas-transmission-llc-notice-of-application-and-establishing-intervention-deadline) |  |  |
+| 2026-12-14 | Federal Register (Federal Communications Commission) | [Notice: Information Collections Being Reviewed by the Federal Communications Commission](https://www.federalregister.gov/documents/2026/12/14/2026-25293/information-collections-being-reviewed-by-the-federal-communications-commission) |  |  |
 | 2026-11-30 | Federal Register (Federal Communications Commission) | [Notice: Information Collection Being Reviewed by the Federal Communications Commission](https://www.federalregister.gov/documents/2026/11/30/2026-24280/information-collection-being-reviewed-by-the-federal-communications-commission) |  |  |
 | 2026-11-30 | Federal Register (Federal Communications Commission) | [Notice: Information Collection Being Submitted for Review and Approval to Office of Management and Budget](https://www.federalregister.gov/documents/2026/11/30/2026-24277/information-collection-being-submitted-for-review-and-approval-to-office-of-management-and-budget) |  |  |
 

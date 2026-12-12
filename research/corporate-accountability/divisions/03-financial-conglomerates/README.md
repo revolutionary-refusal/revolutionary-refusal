@@ -14,9 +14,9 @@
 
 SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (134)
+## Records first seen in the last 30 days (137)
 
-By kind: regulatory-filing 73, regulator-notice 30, lobbying-disclosure 15, regulator-statement 13, complaint-database 2, company-statement 1
+By kind: regulatory-filing 73, regulator-notice 33, lobbying-disclosure 15, regulator-statement 13, complaint-database 2, company-statement 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
@@ -147,6 +147,9 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-10-17 | U.S. Lobbying Disclosure Act filings (LDA.gov) | [Lobbying: JPMORGAN CHASE HOLDINGS LLC — 3rd Quarter - Report 2026, registrant BALLARD PARTNERS, reported $60,000](https://lda.gov/filings/public/filing/4da10bcc-491c-408e-9680-2131faed2325/print/) | JPMorgan Chase |  |
 | 2026-10-16 | U.S. Lobbying Disclosure Act filings (LDA.gov) | [Lobbying: JPMORGAN CHASE HOLDINGS LLC — 3rd Quarter - Report 2026, registrant S-3 GROUP, reported $50,000](https://lda.gov/filings/public/filing/ad303f80-54a9-4275-8b7f-ed63b7b6b765/print/) | JPMorgan Chase |  |
 | 2026-10-15 | U.S. Lobbying Disclosure Act filings (LDA.gov) | [Lobbying: BLACKROCK FUND SERVICES GROUP, LLC — 3rd Quarter - Report 2026, registrant THE PETRIZZO GROUP, INC., reported $45,000](https://lda.gov/filings/public/filing/214aa859-52d8-4d47-b7f3-fef2bd1f8927/print/) | BlackRock |  |
+| 2026-12-14 | Federal Register (Securities and Exchange Commission) | [Proposed Rule: Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule](https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap) |  | rulemaking |
+| 2026-12-14 | Federal Register (Federal Deposit Insurance Corporation) | [Notice: Reporting Forms and Instructions Associated with Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers](https://www.federalregister.gov/documents/2026/12/14/2026-25362/reporting-forms-and-instructions-associated-with-requirements-and-standards-for-fdic-supervised) |  |  |
+| 2026-12-14 | Federal Register (Federal Deposit Insurance Corporation) | [Rule: Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions](https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured) |  |  |
 | 2026-12-07 | Federal Register (Federal Reserve System) | [Notice: Notice of Proposals To Engage in or To Acquire Companies Engaged in Permissible Nonbanking Activities](https://www.federalregister.gov/documents/2026/12/07/2026-24791/notice-of-proposals-to-engage-in-or-to-acquire-companies-engaged-in-permissible-nonbanking) |  |  |
 | 2026-12-07 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company](https://www.federalregister.gov/documents/2026/12/07/2026-24790/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company) |  |  |
 | 2026-11-30 | Federal Register (Federal Reserve System, Consumer Financial Protection Bureau) | [Rule: Truth in Lending (Regulation Z)](https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z) |  |  |

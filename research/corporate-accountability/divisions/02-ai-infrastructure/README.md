@@ -14,14 +14,20 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (1189)
+## Records first seen in the last 30 days (1197)
 
-By kind: court-record 628, regulatory-filing 320, company-statement 136, government-award 65, regulator-notice 20, regulator-statement 9, oversight-report 7, lobbying-disclosure 4
+By kind: court-record 634, regulatory-filing 320, company-statement 136, government-award 65, regulator-notice 22, regulator-statement 9, oversight-report 7, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-12 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Caveon Smith v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75503782/caveon-smith-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-12 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Caveon Smith v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75406857/caveon-smith-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-12 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Vilaire v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73305361/vilaire-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-12 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Simpson v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/71469494/simpson-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-12 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sedlock v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75243022/sedlock-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Munoz v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75502074/munoz-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-11 | U.S. Securities and Exchange Commission (EDGAR) | [Constellation Energy Corp filed 8-K/A (Item 5.02: Departure or appointment of directors or officers; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1868275/000186827526000130/ceg-20261207.htm) | Constellation Energy |  |
 | 2026-12-11 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Artiva Biotherapeutics, Inc. (ARTV) 8-K filed 2026-12-11 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1817241/000119312526493831/0001193125-26-493831-index.htm) |  |  |
 | 2026-12-11 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Newbury Street II Acquisition Corp (NTWO, NTWOU, NTWOW) S-4/A filed 2026-12-11 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2028027/000118518526005986/0001185185-26-005986-index.htm) |  |  |
@@ -216,13 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Jaslynn Luong v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/74740569/jaslynn-luong-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: D. v. Meta Platforms, Inc. fka Facebook, inc.](https://www.courtlistener.com/docket/74932376/d-v-meta-platforms-inc-fka-facebook-inc/) | Meta Platforms |  |
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: M.H. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74657492/mh-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: D.B. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74800791/db-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: H.B. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74761254/hb-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Paige v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75039733/paige-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: T. v. Meta Platforms, Inc., fka Facebook, Inc.](https://www.courtlistener.com/docket/74978306/t-v-meta-platforms-inc-fka-facebook-inc/) | Meta Platforms |  |
-| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: K.D. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74645964/kd-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-07 | U.S. Securities and Exchange Commission (EDGAR) | [Tesla, Inc. filed 8-K (Item 8.01: Other events)](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm) | Tesla |  |
 
-_989 older rows omitted here; all are in `ledger/`._
+_997 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-11T23:34:36+00:00 UTC / 2026-12-12 01:34 Asia/Jerusalem.
+Generated 2026-12-12T22:14:46+00:00 UTC / 2026-12-13 00:14 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,12 +14,13 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 10, R2 744, R3 23, R4 136, R5 43, R6 21, R7 13
+Leads by rule: R1 11, R2 751, R3 23, R4 136, R5 43, R6 21, R7 13
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
 | 5 | R1 | 2026-12-08 | NVIDIA | [Three Defendants Charged In Superseding Indictment With Conspiring To Divert U.S. Technology To China](https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) | complaint-or-charge (allegation) |
 | 5 | R1 | 2026-12-08 | NVIDIA | [Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) | complaint-or-charge (allegation) |
+| 3 | R1 | 2026-12-12 | NextEra Energy | [Notice: NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact](https://www.federalregister.gov/documents/2026/12/14/2026-25385/nextera-energy-duane-arnold-llc-duane-arnold-energy-center-environmental-assessment-and-finding-of) |  |
 | 3 | R3 | 2026-12-09 | Digital Realty | [DIGITAL REALTY TRUST, INC. filed 8-K (Item 1.01: Entry into a material definitive agreement; Item 2.03: Creation of a direct financial obligation; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1297996/000119312526492021/d158533d8k.htm) |  |
 | 3 | R3 | 2026-12-09 | NextEra Energy | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926135787/tm2627455d15_425.htm) |  |
 | 3 | R3 | 2026-12-09 | NextEra Energy | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926135665/tm2627455d12_425.htm) |  |
@@ -68,6 +69,11 @@ Leads by rule: R1 10, R2 744, R3 23, R4 136, R5 43, R6 21, R7 13
 | 3 | R5 | 2025-01-31 | Oracle | [Federal contract: Department of Agriculture to ORACLE AMERICA, INC., $27,450,515 (award 12314425F0071)](https://www.usaspending.gov/award/CONT_AWD_12314425F0071_1205_12314424G0070_1205) |  |
 | 3 | R5 | 2024-07-17 | Microsoft | [Federal contract: Department of Agriculture to MICROSOFT CORPORATION, $114,888,285 (award 12314424F0350)](https://www.usaspending.gov/award/CONT_AWD_12314424F0350_1205_12314424G0011_1205) |  |
 | 3 | R5 | 2021-06-14 | Amazon / AWS | [Federal contract: General Services Administration to AMAZON WEB SERVICES, INC., $104,554,319 (award 47QDCB21F0015)](https://www.usaspending.gov/award/CONT_AWD_47QDCB21F0015_4732_47QTCA19D000C_4732) |  |
+| 2 | R2 | 2026-12-12 | Amazon / AWS | [Federal case: Caveon Smith v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75503782/caveon-smith-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-12 | Amazon / AWS | [Federal case: Caveon Smith v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75406857/caveon-smith-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-12 | Amazon / AWS | [Federal case: Vilaire v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73305361/vilaire-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-12 | Meta Platforms | [Federal case: Simpson v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/71469494/simpson-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-12 | Meta Platforms | [Federal case: Sedlock v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75243022/sedlock-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-11 | Anthropic, PBC | [Federal case: Anthropic, PBC v. United States Department of War, et al.](https://www.courtlistener.com/docket/75052464/anthropic-pbc-v-united-states-department-of-war-et-al/) |  |
 | 2 | R2 | 2026-12-11 | xAI | [Federal case: Haley v. X.AI Corp.](https://www.courtlistener.com/docket/73458129/haley-v-xai-corp/) |  |
 | 2 | R2 | 2026-12-11 | Microsoft | [Federal case: Arslani v. Microsoft Corporation](https://www.courtlistener.com/docket/72509053/arslani-v-microsoft-corporation/) |  |
@@ -89,6 +95,8 @@ Leads by rule: R1 10, R2 744, R3 23, R4 136, R5 43, R6 21, R7 13
 | 2 | R2 | 2026-12-11 | Apple | [Federal case: Alshara v. Apple, Inc](https://www.courtlistener.com/docket/73444431/alshara-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-11 | Apple | [Federal case: Mila US Inc v. Apple Inc.](https://www.courtlistener.com/docket/73687202/mila-us-inc-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-11 | Apple | [Federal case: ALLANI v. Apple, Inc.](https://www.courtlistener.com/docket/68824791/allani-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-11 | Amazon / AWS | [Federal case: Munoz v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75502074/munoz-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-11 | Apple | [Federal case: Ramirez v. Apple, Inc.](https://www.courtlistener.com/docket/73671732/ramirez-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-10 | Microsoft | [Federal case: Comstock v. Microsoft Corporation](https://www.courtlistener.com/docket/73441361/comstock-v-microsoft-corporation/) |  |
 | 2 | R2 | 2026-12-10 | Microsoft | [Federal case: Snowflake ITM, Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/73187639/snowflake-itm-inc-v-microsoft-corporation/) |  |
 | 2 | R2 | 2026-12-10 | Microsoft | [Federal case: Proxense, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/67312721/proxense-llc-v-microsoft-corporation/) |  |
@@ -310,11 +318,3 @@ Leads by rule: R1 10, R2 744, R3 23, R4 136, R5 43, R6 21, R7 13
 | 2 | R4 | 2026-12-04 | Anthropic, PBC, Snowflake | [Snowflake Inc. (SNOW) 10-Q filed 2026-12-04 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1640147/000164014726000051/0001640147-26-000051-index.htm) |  |
 | 2 | R4 | 2026-12-04 | Anthropic, PBC | [VEEVA SYSTEMS INC (VEEV) 10-Q filed 2026-12-04 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000050/0001393052-26-000050-index.htm) |  |
 | 2 | R4 | 2026-12-04 | OpenAI | [WEC ENERGY GROUP, INC. (WEC) 8-K filed 2026-12-04 contains "Stargate" "OpenAI"](https://www.sec.gov/Archives/edgar/data/783325/000078332526000117/0000783325-26-000117-index.htm) |  |
-| 2 | R2 | 2026-12-04 | OpenAI | [Federal case: Rockman v. OpenAI Inc.](https://www.courtlistener.com/docket/73172964/rockman-v-openai-inc/) |  |
-| 2 | R2 | 2026-12-04 | Anthropic, PBC | [Federal case: Komor v. Anthropic, PBC](https://www.courtlistener.com/docket/75335672/komor-v-anthropic-pbc/) |  |
-| 2 | R2 | 2026-12-04 | NVIDIA | [Federal case: Monolithic 3DTM Inc. v. Nvidia Corporation](https://www.courtlistener.com/docket/74656005/monolithic-3dtm-inc-v-nvidia-corporation/) |  |
-| 2 | R2 | 2026-12-04 | Microsoft | [Federal case: Bird v. Microsoft Corporation](https://www.courtlistener.com/docket/70626692/bird-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-12-04 | Microsoft | [Federal case: Champion Local School District v. Microsoft Corporation](https://www.courtlistener.com/docket/72311108/champion-local-school-district-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-12-04 | Microsoft | [Federal case: Kincannon v. Microsoft Corporation](https://www.courtlistener.com/docket/71829838/kincannon-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-12-04 | Alphabet / Google | [Federal case: Voxer, Inc. v. Google, LLC](https://www.courtlistener.com/docket/70800252/voxer-inc-v-google-llc/) |  |
-| 2 | R2 | 2026-12-04 | Alphabet / Google | [Federal case: H.S. v. Google LLC](https://www.courtlistener.com/docket/75057020/hs-v-google-llc/) |  |
