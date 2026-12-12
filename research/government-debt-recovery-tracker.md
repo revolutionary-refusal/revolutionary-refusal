@@ -456,3 +456,30 @@ Sources:
 - https://amtrakoig.gov/news/investigations-press-release/amtrak-oig-uncovers-largest-amtrak-employee-criminal-conspiracy
 
 Backlog: Galata 2026-12-11 nominal checkpoint remains; Shaffer 2026-12-18; Campbell 2026-12-17; SOH 2026-12-22; McCluskie 2027-04-22. Verify judgments and collection receipts, without outreach. No complaints, inquiries or requests submitted.
+
+
+## 2026-12-11 — SEC judgment collection gap and child nutrition restitution
+
+| ID | Obligor | Creditor / beneficiary | Legal basis | Ordered amount | Actual recovered | Outstanding as of 2026-12-11 |
+| --- | --- | --- | --- | ---: | --- | --- |
+| D-044 | Michelle Silverstein aka Michelle Silverstein Bisnoff; Esos Rings, Inc. shares disgorgement and prejudgment interest | SEC, possible court-approved investor distribution | C.D. Cal. 2:23-cv-07553-CBM-MRW doc 12, judgment 2023-09-19 | $836,548 plus applicable postjudgment interest | $0 from Bisnoff per sentencing judge as reported 2026-12-11; both debtors reported $0 as of 2024-07-17 | Current joint collections and accrued interest UNKNOWN |
+| D-045 | Michelle Bisnoff | Criminal victims; SBA allocation not specified in release | Criminal restitution at sentencing 2026-12-10, reported 2026-12-11 | $1,419,525 | UNKNOWN | UNKNOWN |
+| D-046 | Aisha Hassan Hussein | Federal Child Nutrition Program victims; exact payee per judgment not retrieved | D. Minn. 24-cr-15, sentenced 2026-11-30 | $408,050 | UNKNOWN | UNKNOWN |
+| D-047 | Sahra Sharif Osman | Same program; exact payee per judgment not retrieved | D. Minn. 24-cr-15, sentenced 2026-12-10 | $714,755 | UNKNOWN | UNKNOWN |
+| D-048 | Suleman Yusuf Mohamed | Same program; exact payee per judgment not retrieved | D. Minn. 24-cr-15, sentenced 2026-12-10 | $8,662,287 | UNKNOWN | UNKNOWN |
+| D-049 | Shakur Abdinur Abdisalam | Same program; exact payee per judgment not retrieved | D. Minn. 24-cr-15, sentenced 2026-12-10 | $456,681 | UNKNOWN | UNKNOWN |
+
+PROVEN: SEC litigation release 25826 (2023-09-12) lists proposed civil penalty $233,229. Entered judgment doc 12 (2023-09-19), PDF pp. 4–5 visually inspected, instead orders $223,229 individual penalty plus $566,483 disgorgement and $46,836 prejudgment interest jointly owed with Esos ($613,319 shared component), totaling $836,548. The $10,000 difference is between proposed and entered amounts; reason not established. Judgment payable within 30 days (nominal 2023-10-19), provides postjudgment interest under 28 USC 1961 and permits civil collection enforcement and court-approved fund distribution. DOJ 2024-07-17 release corroborates entered amount and reports affidavit stating neither debtor paid. DOJ 2026-12-11 reports judge stated Bisnoff had paid none of SEC settlement or separate private employer judgment exceeding $20m. This supports a persistent individual collection gap, not a verified current combined balance or a finding that SEC took no enforcement action. Criminal restitution $1,419,525 newly reported following 2026-12-10 sentencing; DOJ reports a fraudulent $150,000 EIDL received, but SBA restitution allocation unknown. Do not add civil disgorgement, private judgment, loan and criminal restitution as unique public losses. Private judgment excluded from public obligation totals.
+
+DOJ 2026-12-11 reports four restitution orders in the same Feeding Our Future case; arithmetic sum $10,241,773, not unique recoverable loss. DOJ describes vendor Star Distribution receiving approximately $4.9m directly and $5.2m from meal sites; site-to-vendor payments include approximately $717k from Youth International and over $1m from Inspiring Youth. These are overlapping flows, not additional independent public losses. Joint liability and actual collection records not retrieved.
+
+SUSPECTED: no further wrongdoing inferred. UNVERIFIED: later SEC amendments/enforcement and payments by corporate debtor, accrued interest, precise victim allocations, signed criminal judgments, collection and forfeiture receipts, unique balances. No substantiated connection to monitored political organizations.
+
+Sources:
+- https://www.sec.gov/enforcement-litigation/litigation-releases/lr-25826
+- https://www.sec.gov/files/judg23-cv-07553silverstein.pdf#page=4
+- https://www.justice.gov/usao-cdca/pr/ceo-smart-ring-wearable-tech-company-arrested-securities-fraud-charges
+- https://www.justice.gov/usao-cdca/pr/smart-rings-ceo-sentenced-7-years-federal-prison-ponzi-scheme-duped-investors-lulled
+- https://www.justice.gov/usao-mn/pr/four-defendants-sentenced-total-143-months-prison-and-102-million-restitution-roles
+
+Backlog: Galata D-029 nominal $725,720 first installment checkpoint 2026-12-11 checked; no public receipt located, no default inferred. Verify SEC collection/enforcement docket and criminal restitution allocations; preserve 2026-12-17 Campbell, 2026-12-18 Shaffer, 2026-12-22 SOH and 2027-04-22 McCluskie checkpoints. No complaints, inquiries or records requests submitted.
