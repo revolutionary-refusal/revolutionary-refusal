@@ -483,3 +483,30 @@ Sources:
 - https://www.justice.gov/usao-mn/pr/four-defendants-sentenced-total-143-months-prison-and-102-million-restitution-roles
 
 Backlog: Galata D-029 nominal $725,720 first installment checkpoint 2026-12-11 checked; no public receipt located, no default inferred. Verify SEC collection/enforcement docket and criminal restitution allocations; preserve 2026-12-17 Campbell, 2026-12-18 Shaffer, 2026-12-22 SOH and 2027-04-22 McCluskie checkpoints. No complaints, inquiries or records requests submitted.
+
+
+## 2026-12-12 — SEC collections and contractor recoupment oversight (aggregate / questioned-cost watch, not new individual debts)
+
+Newly located historical primary records, following D-044. SEC FY2026 Agency Financial Report, Note 6, amounts converted from thousands of dollars:
+
+| As of | Gross disgorgement and penalties receivable | Allowance for uncollectible accounts | Net receivable |
+| --- | ---: | ---: | ---: |
+| 2025-09-30 | $7,550,677,000 | $7,345,294,000 | $205,383,000 |
+| 2026-09-30 | $6,883,826,000 | $6,695,818,000 | $188,008,000 |
+
+PROVEN (agency financial statement text): 2026 allowance is 97.27% of gross, compared with 97.28% in 2025. Gross declined $666,851,000; this is a balance change, NOT a collection figure. Net amount includes $19.2m designated to Treasury; other amounts may be for harmed investors. SEC Note 1.I describes removal of receivables delinquent for at least two years from gross and allowance; accounting write-off does not itself establish legal cancellation or payment. It excludes orders payable to courts or outside receivers from SEC receivables. FY2026 enforcement release 2026-113 (2026-11-10): $1.095bn new monetary orders, $235m deemed satisfied by separate court actions, $860m after that offset, approximately $731m distributed to investors. GAO-27-108840 (2026-11-16) reports $4.42bn collected in penalties and clean financial statement / internal control findings. Annual orders, cash collections, distributions and outstanding stock are distinct time bases; do not compute a collection rate by dividing unlike measures or add to D-044.
+
+**Contract recoupment watch — C2 Alaska, LLC / SEC:** SEC OIG final management letter dated 2026-07-02, pp. 1–4, identifies parent contract 50310221D0010 and task order 50310222F0082. As of 2026-05-05, OIG cites USAspending obligations $130.2m parent including $75.1m task order; do not sum. Nine of 82 paid invoices reviewed as of 2026-03-03. Questioned costs $5,463.31 = $67.56 excess general/administrative charges + $4,337.26 unsupported overtime + $534 unapproved overtime + $524.49 unsupported travel. These are paid questioned costs, not an established repayment order; actual recoupment, legally determined obligation, and outstanding balance UNKNOWN as of 2026-12-12. OIG notes 37 other task orders and possible wider billing issues; no extrapolation. SEC staff acknowledged findings and described corrective work; additional documentation did not fully resolve OIG concerns at letter date. Response deadline 2026-08-17 for management's recoupment and review actions; receipt or compliance not verified. No fraud finding inferred. Separate USAspending order 50310222F0086 confirms same parent and contractor, with reported $1,882,707.14 obligations / $1,500,763.14 outlays at retrieval; not evidence of defects on that order or an additional debt.
+
+SEC OIG semiannual report (period 2026-04-01 to 2026-09-30, printed p. 7 / PDF p. 13) confirms an active evaluation of delinquent collections and investor distributions covering FY2021–FY2025, with report expected in next reporting period (2026-10-01 to 2027-03-31; expectation not a statutory due date). No final evaluation retrieved. This corroborates that collection processes are under review, not that D-044 was mishandled. SUSPECTED: OIG identifies risk of more widespread invoice defects; no additional quantified loss or wrongdoing inferred. UNVERIFIED: recoupments, 2026-08-17 response, final evaluation, case-specific enforcement history and overlap with individual judgments. No financial link to monitored political groups established.
+
+Sources:
+- https://www.sec.gov/files/sec-2026-agency-financial-report.pdf#page=64 (Note 6; indexed text retrieved, screenshot failed)
+- https://www.sec.gov/newsroom/press-releases/2026-113-sec-announces-enforcement-annual-results-fiscal-year-2026
+- https://www.gao.gov/products/gao-27-108840
+- https://www.sec.gov/files/sec-oig-aud-fml-2026-07-02.pdf
+- https://www.oversight.gov/reports/other/final-management-letter-contract-management-concerns-identified-during-oig-evaluation
+- https://www.oversight.gov/sites/default/files/documents/reports/2026-11/SEC-OIG-SAR-FALL-2026.pdf#page=13
+- https://www.usaspending.gov/award/CONT_AWD_50310222F0086_5000_50310221D0010_5000
+
+Backlog: monitor final OIG evaluation and contractor corrective actions, obtain actual receipts/credits and exact task order transaction exports (target pages rendered no award data). No new D-number because aggregate and questioned costs are not individual adjudicated debts. Preserve D-029 Galata, D-036 Rhythm, Campbell 2026-12-17, Shaffer 2026-12-18, SOH 2026-12-22, McCluskie 2027-04-22 and subsequent installment checkpoints. No inquiries, complaints or requests submitted.
