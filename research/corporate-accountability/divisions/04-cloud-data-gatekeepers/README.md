@@ -14,14 +14,15 @@
 
 Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, Apple, IBM, Salesforce, Snowflake, Palantir Technologies, Equinix, Digital Realty, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (718)
+## Records first seen in the last 30 days (719)
 
-By kind: court-record 629, regulatory-filing 40, government-award 21, regulator-statement 11, company-statement 6, oversight-report 4, regulator-notice 3, complaint-database 2, lobbying-disclosure 2
+By kind: court-record 630, regulatory-filing 40, government-award 21, regulator-statement 11, company-statement 6, oversight-report 4, regulator-notice 3, complaint-database 2, lobbying-disclosure 2
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-13 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: The School Board of St. Lucie County, Florida v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75504189/the-school-board-of-st-lucie-county-florida-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-12 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Caveon Smith v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75503782/caveon-smith-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-12 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Caveon Smith v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75406857/caveon-smith-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-12 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Vilaire v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73305361/vilaire-v-amazoncom-services-llc/) | Amazon / AWS |  |
@@ -221,8 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Athena Security, LLP v. Amazon.com, Inc.](https://www.courtlistener.com/docket/72309531/athena-security-llp-v-amazoncom-inc/) | Amazon / AWS |  |
 | 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Brass Jar, Inc. v. Amazon.com, Inc. et, al.](https://www.courtlistener.com/docket/74806504/brass-jar-inc-v-amazoncom-inc-et-al/) | Amazon / AWS |  |
 | 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Tucker County Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75334321/tucker-county-schools-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-04 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: CardWare Inc. v. Apple Inc.](https://www.courtlistener.com/docket/69793971/cardware-inc-v-apple-inc/) | Apple |  |
 
-_518 older rows omitted here; all are in `ledger/`._
+_519 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

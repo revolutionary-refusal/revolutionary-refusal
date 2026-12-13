@@ -14,14 +14,15 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (1197)
+## Records first seen in the last 30 days (1198)
 
-By kind: court-record 634, regulatory-filing 320, company-statement 136, government-award 65, regulator-notice 22, regulator-statement 9, oversight-report 7, lobbying-disclosure 4
+By kind: court-record 635, regulatory-filing 320, company-statement 136, government-award 65, regulator-notice 22, regulator-statement 9, oversight-report 7, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-13 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: The School Board of St. Lucie County, Florida v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75504189/the-school-board-of-st-lucie-county-florida-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-12 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Caveon Smith v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75503782/caveon-smith-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-12 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Caveon Smith v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75406857/caveon-smith-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-12 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Vilaire v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73305361/vilaire-v-amazoncom-services-llc/) | Amazon / AWS |  |
@@ -221,8 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: NEW JERSEY MANUFACTURERS INSURANCE COMPANY v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/73471943/new-jersey-manufacturers-insurance-company-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Jaslynn Luong v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/74740569/jaslynn-luong-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: D. v. Meta Platforms, Inc. fka Facebook, inc.](https://www.courtlistener.com/docket/74932376/d-v-meta-platforms-inc-fka-facebook-inc/) | Meta Platforms |  |
-| 2026-12-07 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: M.H. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74657492/mh-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_997 older rows omitted here; all are in `ledger/`._
+_998 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-12T22:14:46+00:00 UTC / 2026-12-13 00:14 Asia/Jerusalem.
+Generated 2026-12-13T21:41:58+00:00 UTC / 2026-12-13 23:41 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 11, R2 751, R3 23, R4 136, R5 43, R6 21, R7 13
+Leads by rule: R1 11, R2 752, R3 23, R4 136, R5 43, R6 21, R7 13
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -69,6 +69,7 @@ Leads by rule: R1 11, R2 751, R3 23, R4 136, R5 43, R6 21, R7 13
 | 3 | R5 | 2025-01-31 | Oracle | [Federal contract: Department of Agriculture to ORACLE AMERICA, INC., $27,450,515 (award 12314425F0071)](https://www.usaspending.gov/award/CONT_AWD_12314425F0071_1205_12314424G0070_1205) |  |
 | 3 | R5 | 2024-07-17 | Microsoft | [Federal contract: Department of Agriculture to MICROSOFT CORPORATION, $114,888,285 (award 12314424F0350)](https://www.usaspending.gov/award/CONT_AWD_12314424F0350_1205_12314424G0011_1205) |  |
 | 3 | R5 | 2021-06-14 | Amazon / AWS | [Federal contract: General Services Administration to AMAZON WEB SERVICES, INC., $104,554,319 (award 47QDCB21F0015)](https://www.usaspending.gov/award/CONT_AWD_47QDCB21F0015_4732_47QTCA19D000C_4732) |  |
+| 2 | R2 | 2026-12-13 | Meta Platforms | [Federal case: The School Board of St. Lucie County, Florida v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75504189/the-school-board-of-st-lucie-county-florida-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-12 | Amazon / AWS | [Federal case: Caveon Smith v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75503782/caveon-smith-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-12-12 | Amazon / AWS | [Federal case: Caveon Smith v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75406857/caveon-smith-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-12-12 | Amazon / AWS | [Federal case: Vilaire v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73305361/vilaire-v-amazoncom-services-llc/) |  |
@@ -317,4 +318,3 @@ Leads by rule: R1 11, R2 751, R3 23, R4 136, R5 43, R6 21, R7 13
 | 2 | R4 | 2026-12-04 | OpenAI, Snowflake | [Snowflake Inc. (SNOW) 10-Q filed 2026-12-04 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1640147/000164014726000051/0001640147-26-000051-index.htm) |  |
 | 2 | R4 | 2026-12-04 | Anthropic, PBC, Snowflake | [Snowflake Inc. (SNOW) 10-Q filed 2026-12-04 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1640147/000164014726000051/0001640147-26-000051-index.htm) |  |
 | 2 | R4 | 2026-12-04 | Anthropic, PBC | [VEEVA SYSTEMS INC (VEEV) 10-Q filed 2026-12-04 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000050/0001393052-26-000050-index.htm) |  |
-| 2 | R4 | 2026-12-04 | OpenAI | [WEC ENERGY GROUP, INC. (WEC) 8-K filed 2026-12-04 contains "Stargate" "OpenAI"](https://www.sec.gov/Archives/edgar/data/783325/000078332526000117/0000783325-26-000117-index.htm) |  |
