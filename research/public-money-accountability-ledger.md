@@ -21,3 +21,18 @@ PROVEN: official FEC summaries retrieved today through 2026-11-23; closing cash 
 
 ### Government Debt Recovery Watch
 New SEC oversight/contract recoupment evidence recorded separately in existing debt ledger, not added as individual debt. No complaints, inquiries or records requests submitted.
+
+
+## 2026-12-13
+
+### Australia — Australia/Israel and Jewish Affairs Council (AIJAC)
+
+PROVEN: Senator Andrew McLachlan disclosed flights, accommodation, and hospitality for the Rambam Israel Fellowship Program from 24 June to 2 July 2023. The Senate filing names AIJAC as host (p. 7, item 12). AIJAC also reported hosting Australian parliamentarians through Rambam in 2012.
+
+UNVERIFIED: Trip value, who paid each expense, and the original source of funds. No public expenditure or political donation counted. The federal register covers third-party lobbying. This entry tracks sponsored travel and makes no claim about AIJAC’s registration status or influence on any decision.
+
+Follow-up: Match parliamentary travel disclosures to sponsor records by participant and trip date. Count each benefit once.
+
+- https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/-/media/774F4D174B254D2FBC3D483748B798FC.ashx#page=7
+- https://aijac.org.au/media-release/politicians-report-on-israel-visit/
+- https://www.ag.gov.au/integrity/australian-government-register-lobbyists
