@@ -36,3 +36,19 @@ Follow-up: Match parliamentary travel disclosures to sponsor records by particip
 - https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Senators_Interests/-/media/774F4D174B254D2FBC3D483748B798FC.ashx#page=7
 - https://aijac.org.au/media-release/politicians-report-on-israel-visit/
 - https://www.ag.gov.au/integrity/australian-government-register-lobbyists
+
+
+## 2026-12-13 — CUFI and UDP filing review (separate daily run)
+
+PROVEN: FEC identifies CUFI ACTION FUND as independent expenditure filer C90020926, not a political committee. Its 2020 Q4 summary reports $100,000 independent expenditures and $0 reportable contributions. The zero is not proof of zero general nonprofit donations. This historical FEC identity is a new primary-source lead relative to the existing ledger; match original Form 5 filings, payees, dates and the EIN before treating the FEC record as definitively the same tax entity. 2026 cycle page and itemized expenditure query inaccessible. No new original 990, LD-2, LD-203, SEC or USAspending transaction for CUFI retrieved; $40k grant mismatch remains open.
+
+PROVEN: FEC RFAI image 202601290300335942 dated 2026-01-29 (page 1 visually inspected), addressed to UDP C00799031, flags negative Schedule E entries in its 2025 mid-year report (2025-01-01 to 2025-06-30). Response due 2026-03-05. Agency distinguishes amendments to erroneous original expenditures from refunds/rebates reportable as Schedule A receipts. No response or amended report retrieved; no amount specified by letter and no finding of violation or late response. This is a historical, newly retrieved regulatory record relevant to reconciliation of reversals; does not establish defects in the 2026 post-general report. UDP summary remains unchanged through 2026-11-23; GLCF and AIPAC PAC reported receipts/disbursements unchanged. Detailed coverage still 2026-09-30. The $12m GLCF attribution and 2026-12-03 reporting checkpoint remain open. Preserve full amendment lineage and distinguish actual refund from correction; no inference of directed individual donations or other wrongdoing. No other monitoring tasks changed.
+
+Sources:
+- https://www.fec.gov/data/committee/C90020926/
+- https://docquery.fec.gov/pdf/942/202601290300335942/202601290300335942.pdf
+- https://www.fec.gov/data/committee/C00799031/
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
+
+Backlog: retain all preceding CUFI/UDP checkpoints and distinct Australia entry. No inquiries or complaints submitted.
