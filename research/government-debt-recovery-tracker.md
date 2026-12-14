@@ -510,3 +510,22 @@ Sources:
 - https://www.usaspending.gov/award/CONT_AWD_50310222F0086_5000_50310221D0010_5000
 
 Backlog: monitor final OIG evaluation and contractor corrective actions, obtain actual receipts/credits and exact task order transaction exports (target pages rendered no award data). No new D-number because aggregate and questioned costs are not individual adjudicated debts. Preserve D-029 Galata, D-036 Rhythm, Campbell 2026-12-17, Shaffer 2026-12-18, SOH 2026-12-22, McCluskie 2027-04-22 and subsequent installment checkpoints. No inquiries, complaints or requests submitted.
+
+
+## 2026-12-13 — CFPB pooled penalty fund and Synapse redress (distinct from public debt)
+
+PROVEN: GAO-27-109112 publicly released 2026-12-11; FY2026 CFPB Note 9 (PDF pp. 73–74 visually checked) reports the following Civil Penalty Fund liability roll-forward, USD:
+377,112,256 opening + 96,413,539 new allocations + 30,483,776 probable allocations accrual - 46,280,288 reversal of prior accrual - 142,099,688 distributions - 37,409,247 other adjustments = 278,220,348 ending (2026-09-30). Distributions are releases to payment vendors, not confirmed end-recipient receipts. Prior FY distributions to vendors $2,077,042,784; decrease $1,934,943,096 (93.16%). Other adjustments reflect case closures or revised compensation needs, not necessarily cash. The ending liability is the fund's accounting obligation, not debtor receivables or a new individual government debt. GAO reported a significant control deficiency relating to review of unusual/complex transactions and three early lease terminations; clean audit opinions and no reportable tested noncompliance; CFPB disputed severity. No established link between lease accounting issue and victim payments.
+
+PROVEN: Fund allocation list now confirms 2026-11-27 $30,483,776 for Synapse Financial Technologies, Inc., matching the FY2026 year-end accrual; do NOT count both. Earlier allocations $46,248,291 (2025-11-28) and $8,965,767 (2026-05-29), cumulative $85,697,834. The pooled fund is financed by penalties from multiple cases, not general tax revenue; these allocations are not recoveries from Synapse or receipts by victims. Entered judgment C.D. Cal. 1:25-ap-01052-MB doc 4, 2025-09-12 (PDF pp. 4, 7 visually checked), imposes $1 civil penalty, an allowed general unsecured claim against estate, creditor CFPB. Actual penalty collection and outstanding balance UNKNOWN. Judgment settled without adjudication, neither admits nor denies allegations except specified terms. CFPB reports partner-bank reconciliation shortfall estimated $60–90m; not a quantified judgment or public loss. Judgment defines partner-bank distributions by Evolve Bank & Trust, AMG National Trust Bank and Lineage Bank; no bank wrongdoing inferred. Harm calculation includes interest and credits bank payments; cannot subtract allocations mechanically from estimated shortfall. No new D-number assigned for pooled allocations; nominal $1 historical obligation recorded here separately. No confirmed Synapse-specific cash receipt or new individual restitution order today.
+
+SUSPECTED: no additional wrongdoing inferred. UNVERIFIED: case-level vendor releases, victim payments, estate penalty payment, current remaining losses, later bank payments. No connection to monitored political organizations established. Prior SEC contractor and court installment/sentencing checkpoints retained; no new payment confirmations obtained for them this run. No new SEC/USAspending exports retrieved. Prioritize fund allocation-to-vendor-to-victim reconciliation, rather than announcing more unverified repayments.
+
+Sources:
+- https://www.gao.gov/products/gao-27-109112
+- https://www.gao.gov/assets/gao-27-109112.pdf#page=73
+- https://www.consumerfinance.gov/enforcement/payments-harmed-consumers/civil-penalty-fund/
+- https://www.consumerfinance.gov/enforcement/actions/synapse-financial-technologies-inc/
+- https://files.consumerfinance.gov/f/documents/cfpb_synapse-fin-tech_stipulated-final-judgment-order_2025-09.pdf#page=7
+
+No inquiries, complaints or records requests submitted.
