@@ -529,3 +529,12 @@ Sources:
 - https://files.consumerfinance.gov/f/documents/cfpb_synapse-fin-tech_stipulated-final-judgment-order_2025-09.pdf#page=7
 
 No inquiries, complaints or records requests submitted.
+
+
+## 2026-12-14 — duplicate release check / no new recovery verified
+
+DOJ Office of Public Affairs release 26-1485 dated 2026-12-14 repeats the four Feeding Our Future restitution orders already recorded as D-046–D-049 on 2026-12-11: $408,050, $714,755, $8,662,287 and $456,681. Names, sentencing dates and case 24-cr-15 match. Do not add another $10,241,773. Actual collections and outstanding balances remain UNKNOWN; no new receipt or judgment retrieved. OIG reports dated 2026-12-14 MAR-27-01 and A260018P5R27002 show zero questioned costs and zero funds for better use; no individual debt entry inferred. No new SEC collection record or USAspending outlay export verified in this run. Prior SEC contractor, Synapse and all outstanding installment/sentencing checkpoints remain open, including 2026-12-17 Campbell, 2026-12-18 Shaffer and 2026-12-22 SOH. No new D-number assigned. No inquiries, complaints or records requests submitted.
+
+- https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our
+- https://www.oversight.gov/reports/management-advisory-review-compliance-return-person-work-directive
+- https://www.oversight.gov/reports/audit/environmental-safety-fire-protection-and-occupational-safety-and-health-deficiencies
