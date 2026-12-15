@@ -52,3 +52,24 @@ Sources:
 - https://www.fec.gov/data/committee/C00853861/
 
 Backlog: retain all preceding CUFI/UDP checkpoints and distinct Australia entry. No inquiries or complaints submitted.
+
+
+## 2026-12-14 — CUFI Action Fund lobbying-to-legislation financial trace; UDP reconciliation
+
+PROVEN: original LD-2 94e64ae1-c531-461d-846b-983edead7264, signed 2026-10-20, reports $200,000 total Q3 lobbying expenses. It explicitly names H.R.3307/S.4443 (Eastern Mediterranean Gateway Act), H.R.7540/S.3855 (FUTURES Act), FY2027 NDAA H.R.8800/S.4784, FY2026 Homeland Security appropriations/Nonprofit Security Grant Program and H.R.8595. No allocation by bill or payment to lawmakers established. H.R.3307 is on the House floor agenda for the week beginning 2026-12-14, updated 2026-12-14; no passage confirmed in retrieved floor records. Introduced H.R.11244 (FY2027 NDAA, 2026-12-08) section 5621 reproduces the substantive two provisions of H.R.3307 section 5 on strategic dialogues and prioritizing Eastern Mediterranean energy/security cooperation. This is textual corroboration, not proof CUFI caused adoption. CBO 2026-02-03 estimate for H.R.3307 as ordered reported 2026-01-21 is $1m discretionary outlays over FY2026–2030, conditional on appropriations, and zero direct spending/revenue effect; CBO 2026-12-11 weekly table (PDF page 2 visually checked) confirms no direct spending/revenue effect. Do not attribute that $1m estimate to NDAA section 5621 alone, count it as an award, or combine both bills as funded obligations. Original H.R.7540 proposes defense R&D including AI, quantum and cyber and reporting of industrial partnerships; no award to a particular contractor established. Next trace: enacted text, budget accounts, award IDs/outlays and named contractors for relevant programs; keep financial scope distinct from regional surveillance monitoring. No evidence of CUFI subsidy receipt or improper lobbying; grant mismatch remains unresolved.
+
+UDP/AIPAC PAC/GLCF official cash balances unchanged through 2026-11-23. FEC report API demo-key request failed; detailed coverage still 2026-09-30. Newly located SECONDARY FEC-derived period table (LegiList) gives rounded post-general opening cash $56,566,333, receipts $1,100,176, spending $14,203,219, closing $43,463,290; arithmetic matches to dollar, agrees with FEC closing $43,463,289.86 rounded. Independent source Election.org opened version shows pre-general cycle independent expenditures $53,603,927 rounded; versus official closing $54,242,612.88 implies approximately $638,686 increase, provisional until primary pre-general form and amendment lineage retrieved. Not a transaction reconciliation or unique expenditure total. Secondary donor table reports $30m from named AIPAC organization in two 2025 contributions (not necessarily AIPAC PAC C00797670); do not treat as verified transfer without originals or add to reported receipts. Retain December 3 checkpoint, $12m GLCF attribution, RFAI response, notice-level duplicate/reversal checks. No inference of donor direction. No new primary 990, award export or corporate filing establishing financial links. No inquiries or complaints submitted.
+
+Sources:
+- https://lda.gov/filings/public/filing/94e64ae1-c531-461d-846b-983edead7264/print/
+- https://docs.house.gov/floor/Default.aspx?date=2026-12-14
+- https://www.govinfo.gov/content/pkg/BILLS-119hr3307ih/html/BILLS-119hr3307ih.htm
+- https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm
+- https://www.cbo.gov/publication/62031
+- https://www.cbo.gov/system/files/2026-12/suspensions_week_of_12_14_2026_.pdf
+- https://www.govinfo.gov/content/pkg/BILLS-119hr7540ih/html/BILLS-119hr7540ih.htm
+- https://www.fec.gov/data/committee/C00799031/
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
+- https://legilist.com/fec/committee/C00799031/united-democracy-project-udp (secondary)
+- https://election.org/committee/united-democracy-project-udp-c00799031 (secondary)
