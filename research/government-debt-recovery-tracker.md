@@ -538,3 +538,32 @@ DOJ Office of Public Affairs release 26-1485 dated 2026-12-14 repeats the four F
 - https://www.justice.gov/opa/pr/four-defendants-sentenced-total-143-months-prison-and-102m-restitution-roles-feeding-our
 - https://www.oversight.gov/reports/management-advisory-review-compliance-return-person-work-directive
 - https://www.oversight.gov/reports/audit/environmental-safety-fire-protection-and-occupational-safety-and-health-deficiencies
+
+
+## 2026-12-15 — Berko civil/criminal cross-check; public and tribal recovery
+
+| ID | Debtor | Obligation / reported recovery | Original amount | Creditor / beneficiary | Actual payment and outstanding as of 2026-12-15 |
+| --- | --- | --- | ---: | --- | --- |
+| D-050 | Asante K. Berko | SEC civil judgment 1:20-cv-01789, entered 2021-06-23, payable within 30 days (2021-07-23) | $329,163.92 | SEC for US Treasury | UNKNOWN / UNKNOWN |
+| D-051 | Asante K. Berko | Criminal forfeiture reported ordered 2026-12-15, 20-CR-328 (DG) | $2,568,900 | US government; final disposition unknown | UNKNOWN / UNKNOWN |
+| D-052 | Asante K. Berko | Criminal fine reported ordered 2026-12-15 | $50,000 | US government; allocation per judgment not obtained | UNKNOWN / UNKNOWN |
+| D-053 | Tami Fincher | Restitution reported ordered 2026-12-10, announced 2026-12-14 and updated 2026-12-15 | $69,527.36 | City of Edison / final payee per judgment unverified | UNKNOWN / UNKNOWN |
+
+PROVEN: SEC-hosted entered civil judgment doc 17, pp.3–5 (page 4 visually inspected; page 3 screenshot failed, extracted text available) requires $275,000 disgorgement + $54,163.92 prejudgment interest = $329,163.92, payable to SEC for Treasury, and postjudgment interest on overdue amounts. Consent without admission/denial except specified bankruptcy provision; subsequent criminal conviction 2026-08-06. EDNY sentencing release 2026-12-15 gives exact $2,568,900 forfeiture; DOJ OPA release same day gives rounded $2.5m plus $50k fine. Do not count rounded amount again or aggregate civil and criminal recovery as distinct proceeds; shared conduct and any credits or prior payments need judgments and collection receipts. No recovery verified. Goldman withdrew from transaction due to corruption concerns per DOJ; no institutional wrongdoing inferred. No connection to monitored political organizations established.
+
+Fincher: official release gives $69,527.36 restitution; city received >$10k annually in federal program funds, but specific mix of federal versus municipal loss and payee unverified. Unauthorized charges >$60k and additional compensation >$6k describe underlying conduct, not additional debts.
+
+Separate tribal recovery (not federal taxpayer expenditure): DOJ NM 2026-12-15 reports Dominic Gachupin guilty plea; private NoVo Foundation grant to Pueblo of Jemez $100,000, installments $50k on 2024-05-01 and $50k on 2025-05-02 diverted. DOJ expressly reports $50,000 returned through civil forfeiture; $53,626.88 restitution anticipated at sentencing, not yet an ordered amount. DOJ also says $3,626.88 spent from second installment before freeze. Reported returned plus prospective restitution = $103,626.88, $3,626.88 above original grant. Possible additional funds or credits not established. Do not infer actual net loss, outstanding obligation or overrecovery; obtain forfeiture order, plea and eventual judgment. Keep private-grant restitution separate from taxpayer totals. Actual recovery reported by DOJ, not independently bank-verified.
+
+Backlog: Cashmir Chinedu Luke / Four Corners Health LLC pleaded guilty 2026-12-14; DOJ reports approximately $7m in fraudulent VA reimbursements and approximately $2.5m unpaid federal income taxes for 2020–24. Sentencing scheduled 2027-03-15; no restitution order, precise assessment, payment or outstanding balance verified. Do not treat gross fraud as debt or sum it with tax loss. OIG-27-03 dated 2026-12-15 shows zero questioned costs and zero funds for better use; no debt inferred. All previous checkpoints retained (Campbell 2026-12-17; Shaffer 2026-12-18; SOH 2026-12-22; other outstanding obligations and OIG follow-ups). SUSPECTED: no additional wrongdoing inferred. UNVERIFIED: entered criminal judgments, forfeiture receipts, prior SEC payments/credits, interest, tribal reconciliation, precise outstanding balances. No inquiries or complaints submitted.
+
+Sources:
+- https://www.sec.gov/files/litigation/litreleases/2021/judgment25121.pdf#page=4
+- https://www.sec.gov/enforcement-litigation/litigation-releases/lr-25121
+- https://www.justice.gov/usao-edny/pr/former-goldman-sachs-investment-banker-sentenced-10-years-prison-scheme-bribe-ghanaian
+- https://www.justice.gov/opa/pr/former-goldman-sachs-banker-sentenced-scheme-bribe-ghanaian-officials
+- https://www.justice.gov/usao-edny/pr/former-goldman-sachs-investment-banker-convicted-foreign-bribery-and-money-laundering
+- https://www.justice.gov/usao-mdga/pr/former-edison-city-clerk-sentenced-federal-program-fraud
+- https://www.justice.gov/usao-nm/pr/former-jemez-pueblo-governor-pleads-guilty-embezzling-100000-tribal-grant-funds
+- https://www.justice.gov/usao-edca/pr/former-home-health-care-ceo-pleads-guilty-defrauding-va-7-million-and-evading-25
+- https://www.oversight.gov/reports/audit/engagement-schedules-opportunities-exist-improve-gaos-project-management-practices
