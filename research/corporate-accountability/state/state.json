@@ -3,47 +3,47 @@
   "health": {
     "cfpb-complaints": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-15T01:50:22+00:00"
+      "last_success": "2026-12-16T02:21:50+00:00"
     },
     "company-sitemaps": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-15T01:50:22+00:00"
+      "last_success": "2026-12-16T02:21:50+00:00"
     },
     "courtlistener-recap": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-15T01:50:22+00:00"
+      "last_success": "2026-12-16T02:21:50+00:00"
     },
     "doj-press": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-15T01:50:22+00:00"
+      "last_success": "2026-12-16T02:21:50+00:00"
     },
     "federal-register": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-15T01:50:22+00:00"
+      "last_success": "2026-12-16T02:21:50+00:00"
     },
     "lda-lobbying": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-15T01:50:22+00:00"
+      "last_success": "2026-12-16T02:21:50+00:00"
     },
     "rss-feeds": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-15T01:50:22+00:00"
+      "last_success": "2026-12-16T02:21:50+00:00"
     },
     "sec-edgar-filings": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-15T01:50:22+00:00"
+      "last_success": "2026-12-16T02:21:50+00:00"
     },
     "sec-edgar-fulltext": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-15T01:50:22+00:00"
+      "last_success": "2026-12-16T02:21:50+00:00"
     },
     "uk-cma": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-15T01:50:22+00:00"
+      "last_success": "2026-12-16T02:21:50+00:00"
     },
     "usaspending-awards": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-15T01:50:22+00:00"
+      "last_success": "2026-12-16T02:21:50+00:00"
     }
   },
   "sitemap_known_urls": {
@@ -183,6 +183,7 @@
       "https://www.anthropic.com/news/developing-computer-use",
       "https://www.anthropic.com/news/developing-nuclear-safeguards-for-ai-through-public-private-partnership",
       "https://www.anthropic.com/news/disrupting-AI-espionage",
+      "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "https://www.anthropic.com/news/distillation-defenses",
       "https://www.anthropic.com/news/donate-public-first-action",
       "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
@@ -271,6 +272,7 @@
       "https://www.anthropic.com/news/paul-smith-to-join-anthropic",
       "https://www.anthropic.com/news/physical-ai",
       "https://www.anthropic.com/news/policy",
+      "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "https://www.anthropic.com/news/policy-recap-q4-2023",
       "https://www.anthropic.com/news/position-open-weights-models",
       "https://www.anthropic.com/news/preparing-for-global-elections-in-2024",

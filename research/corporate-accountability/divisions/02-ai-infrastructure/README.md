@@ -14,15 +14,51 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (1238)
+## Records first seen in the last 30 days (1274)
 
-By kind: court-record 660, regulatory-filing 328, company-statement 142, government-award 65, regulator-notice 22, regulator-statement 10, oversight-report 7, lobbying-disclosure 4
+By kind: court-record 683, regulatory-filing 333, company-statement 147, government-award 65, regulator-notice 23, regulator-statement 11, oversight-report 8, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+|  | Anthropic | [Anthropic published a new page: disrupting deceptive recruitment russia (title derived from URL)](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) | Anthropic, PBC |  |
+|  | Anthropic | [Anthropic published a new page: policy principles embedded evaluators (title derived from URL)](https://www.anthropic.com/news/policy-principles-embedded-evaluators) | Anthropic, PBC |  |
+| 2026-12-15 | U.S. Securities and Exchange Commission (EDGAR) | [ORACLE CORP filed 10-Q](https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm) | Oracle |  |
+| 2026-12-15 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Earlens Corp (EARS) S-1/A filed 2026-12-15 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1490171/000119312526496491/0001193125-26-496491-index.htm) | Anthropic, PBC |  |
+| 2026-12-15 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [RHYTHM PHARMACEUTICALS, INC. (RYTM) 8-K filed 2026-12-15 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/0001104659-26-137100-index.htm) |  |  |
+| 2026-12-15 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [TRIMBLE INC. (TRMB) 8-K filed 2026-12-15 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/864749/000086474926000125/0000864749-26-000125-index.htm) |  |  |
+| 2026-12-15 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [ACP Holdings Acquisition Corp. (ACGC, ACGCU, ACGCW) S-4/A filed 2026-12-15 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2111542/000121390026129801/0001213900-26-129801-index.htm) |  |  |
+| 2026-12-15 | Federal Register (Commerce Department, Industry and Security Bureau) | [Rule: Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies](https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies) |  |  |
+| 2026-12-15 | U.S. Government Accountability Office | [GAOverview: Online Fraud-Promoting Activities](https://www.gao.gov/products/gao-27-109489) |  |  |
+| 2026-12-15 | European Commission | [Remarks by Executive Vice-President Mînzatu on the Quality Jobs Act](https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2839) |  |  |
+| 2026-12-15 | OpenAI | [The judgement bubble](https://openai.com/index/the-judgement-bubble) | OpenAI |  |
+| 2026-12-15 | OpenAI | [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) | OpenAI |  |
+| 2026-12-15 | OpenAI | [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) | OpenAI |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Alter v. OpenAI Inc.](https://www.courtlistener.com/docket/68024915/alter-v-openai-inc/) | OpenAI |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe 8 v. X. AI Corp.](https://www.courtlistener.com/docket/75517841/doe-8-v-x-ai-corp/) | xAI |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: X.AI Corp. v. Li](https://www.courtlistener.com/docket/71226330/xai-corp-v-li/) | xAI |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rivera v. Nvidia Corporation](https://www.courtlistener.com/docket/75000087/rivera-v-nvidia-corporation/) | NVIDIA |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: ARRAY CACHE TECHNOLOGIES LLC v. NVIDIA CORPORATION](https://www.courtlistener.com/docket/71963788/array-cache-technologies-llc-v-nvidia-corporation/) | NVIDIA |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Redstone Logics LLC v. NVIDIA Corporation](https://www.courtlistener.com/docket/69914916/redstone-logics-llc-v-nvidia-corporation/) | NVIDIA |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Espinoza v. Microsoft Corporation](https://www.courtlistener.com/docket/73537021/espinoza-v-microsoft-corporation/) | Microsoft |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Joel Michael Fricker v. Microsoft Corporation](https://www.courtlistener.com/docket/75074049/joel-michael-fricker-v-microsoft-corporation/) | Microsoft |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: VirtaMove, Corp. v. Microsoft Corporation](https://www.courtlistener.com/docket/69489791/virtamove-corp-v-microsoft-corporation/) | Microsoft |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Dean v. Google LLC](https://www.courtlistener.com/docket/75520029/dean-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Avalos v. Amazon.com Services LLC.](https://www.courtlistener.com/docket/74969862/avalos-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Williams v. Amazon.com, Inc.](https://www.courtlistener.com/docket/75518450/williams-v-amazoncom-inc/) | Amazon / AWS |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Gambale v. Amazon.com, Inc.](https://www.courtlistener.com/docket/69137482/gambale-v-amazoncom-inc/) | Amazon / AWS |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Marks v. Amazon.com, Inc.](https://www.courtlistener.com/docket/75150028/marks-v-amazoncom-inc/) | Amazon / AWS |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Elwood v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75516814/elwood-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Barkley v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75509164/barkley-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Northwest Allen County Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75116992/northwest-allen-county-schools-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wahluke School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75519917/wahluke-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: T. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75500088/t-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Richton Separate School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75516740/richton-separate-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Stewart v. Oracle America Inc.](https://www.courtlistener.com/docket/73591215/stewart-v-oracle-america-inc/) | Oracle |  |
+| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Barrows v. Oracle Corporation](https://www.courtlistener.com/docket/72230302/barrows-v-oracle-corporation/) | Oracle |  |
 |  | Anthropic | [Anthropic published a new page: physical ai (title derived from URL)](https://www.anthropic.com/news/physical-ai) | Anthropic, PBC |  |
+| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Microsoft Corporation v. Nady](https://www.courtlistener.com/docket/69534984/microsoft-corporation-v-nady/) | Microsoft |  |
 | 2026-12-14 | U.S. Securities and Exchange Commission (EDGAR) | [ORACLE CORP filed 8-K (Item 2.02; Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm) | Oracle |  |
 | 2026-12-14 | U.S. Securities and Exchange Commission (EDGAR) | [CoreWeave, Inc. filed 8-K (Item 1.01: Entry into a material definitive agreement; Item 2.03: Creation of a direct financial obligation; Item 7.01: Regulation FD disclosure; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm) | CoreWeave |  |
 | 2026-12-14 | U.S. Securities and Exchange Commission (EDGAR) | [EQUINIX INC filed 8-K (Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1101239/000110465926136948/tm2631772d1_8k.htm) | Equinix |  |
@@ -186,43 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rye-Dobernecker v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/73121380/rye-dobernecker-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Lakeside School District (Chicot County) v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75159569/lakeside-school-district-chicot-county-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Tyson v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/72211483/tyson-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: K.P. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75289429/kp-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Hadley Public Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75470324/hadley-public-schools-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Epidemic Sound, AB v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/63835584/epidemic-sound-ab-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wang v. Oracle America, Inc.](https://www.courtlistener.com/docket/74963944/wang-v-oracle-america-inc/) | Oracle |  |
-| 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR) | [ADVANCED MICRO DEVICES INC filed 8-K (Item 5.02: Departure or appointment of directors or officers)](https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm) | Advanced Micro Devices |  |
-| 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR) | [Dell Technologies Inc. filed 10-Q](https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm) | Dell Technologies |  |
-| 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR) | [Meta Platforms, Inc. filed 8-K (Item 5.02: Departure or appointment of directors or officers)](https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm) | Meta Platforms |  |
-| 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Quantum Cyber N.V. (QUCY) 8-K filed 2026-12-08 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1874252/000121390026127671/0001213900-26-127671-index.htm) | OpenAI |  |
-| 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [ServiceTitan, Inc. (TTAN) 10-Q filed 2026-12-08 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1638826/000163882626000128/0001638826-26-000128-index.htm) | OpenAI |  |
-| 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Quantum Cyber N.V. (QUCY) 8-K filed 2026-12-08 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1874252/000121390026127671/0001213900-26-127671-index.htm) | Anthropic, PBC |  |
-| 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [BROADRIDGE FINANCIAL SOLUTIONS, INC. (BR) 8-K filed 2026-12-08 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/0001140361-26-047409-index.htm) | Anthropic, PBC |  |
-| 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [BROADRIDGE FINANCIAL SOLUTIONS, INC. (BR) 8-K filed 2026-12-08 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/0001140361-26-047409-index.htm) |  |  |
-| 2026-12-08 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Newbury Street II Acquisition Corp (NTWO, NTWOU, NTWOW) S-4/A filed 2026-12-08 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2028027/000118518526005875/0001185185-26-005875-index.htm) |  |  |
-| 2026-12-08 | OpenAI | [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) | OpenAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Haugland v. OpenAI, Inc.](https://www.courtlistener.com/docket/73643239/haugland-v-openai-inc/) | OpenAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Komor v. OpenAI OpCo, LLC](https://www.courtlistener.com/docket/75460300/komor-v-openai-opco-llc/) | OpenAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Saylor v. X.AI Corp.](https://www.courtlistener.com/docket/75468585/saylor-v-xai-corp/) | xAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe v. X. AI Corp.](https://www.courtlistener.com/docket/75468584/doe-v-x-ai-corp/) | xAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe 7 v. X. AI Corp.](https://www.courtlistener.com/docket/75468598/doe-7-v-x-ai-corp/) | xAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe 5 v. X. AI Corp.](https://www.courtlistener.com/docket/75468580/doe-5-v-x-ai-corp/) | xAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe 1 v. X. AI Corp.](https://www.courtlistener.com/docket/75468589/doe-1-v-x-ai-corp/) | xAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe 1 v. X.AI Corp.](https://www.courtlistener.com/docket/75468592/doe-1-v-xai-corp/) | xAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe 1 v. X.AI Corp.](https://www.courtlistener.com/docket/74936442/doe-1-v-xai-corp/) | xAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe 6 v. X. AI Corp.](https://www.courtlistener.com/docket/75468595/doe-6-v-x-ai-corp/) | xAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe v. X. AI Corp.](https://www.courtlistener.com/docket/75468591/doe-v-x-ai-corp/) | xAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: IN RE: x.AI/Grok Artificial Intelligence Minor Sexual Exploitation Litigation](https://www.courtlistener.com/docket/74927317/in-re-xaigrok-artificial-intelligence-minor-sexual-exploitation/) | xAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: DOE v. X.AI Corp.](https://www.courtlistener.com/docket/75459686/doe-v-xai-corp/) | xAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe 4 v. X. AI Corp.](https://www.courtlistener.com/docket/75468596/doe-4-v-x-ai-corp/) | xAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe 1 v. X. AI Corp.](https://www.courtlistener.com/docket/75468590/doe-1-v-x-ai-corp/) | xAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Xay Soumphonh Phasavath](https://www.courtlistener.com/docket/74655332/xay-soumphonh-phasavath/) | xAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe v. X. AI Corp.](https://www.courtlistener.com/docket/75468588/doe-v-x-ai-corp/) | xAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe v. X.AI Corp](https://www.courtlistener.com/docket/75468594/doe-v-xai-corp/) | xAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Al-Khatahtbeh v. X.AI Corp.](https://www.courtlistener.com/docket/75468578/al-khatahtbeh-v-xai-corp/) | xAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe 2 v. X. AI Corp.](https://www.courtlistener.com/docket/75468593/doe-2-v-x-ai-corp/) | xAI |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sindermann v. Microsoft Inc.](https://www.courtlistener.com/docket/74650505/sindermann-v-microsoft-inc/) | Microsoft |  |
-| 2026-12-08 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Beaulier v. Microsoft Corporation](https://www.courtlistener.com/docket/73061569/beaulier-v-microsoft-corporation/) | Microsoft |  |
 
-_1038 older rows omitted here; all are in `ledger/`._
+_1074 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

@@ -14,14 +14,17 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (165)
+## Records first seen in the last 30 days (168)
 
-By kind: regulatory-filing 72, lobbying-disclosure 51, regulator-notice 22, regulator-statement 7, oversight-report 7, company-statement 4, court-record 1, government-award 1
+By kind: regulatory-filing 73, lobbying-disclosure 52, regulator-notice 22, regulator-statement 8, oversight-report 7, company-statement 4, court-record 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-15 | U.S. Securities and Exchange Commission (EDGAR) | [UNITEDHEALTH GROUP INC filed 8-K (Item 7.01: Regulation FD disclosure)](https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm) | UnitedHealth Group |  |
+| 2026-12-15 | UK Competition and Markets Authority (GOV.UK) | [CMA: senior officials’ business expenses, hospitality and meetings data](https://www.gov.uk/government/collections/cma-senior-officials-business-expenses-hospitality-and-meetings-data) |  |  |
+| 2026-12-15 | U.S. Lobbying Disclosure Act filings (LDA.gov) | [Lobbying: BLACKROCK FUNDS SERVICES GROUP, LLC — Registration 2026, registrant PUBLIC STRATEGIES WASHINGTON, INC.](https://lda.gov/filings/public/filing/9b682baa-2b48-4e2a-92dc-61d629533bcb/print/) | BlackRock |  |
 | 2026-12-14 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Applied Digital Corp. (APLD) 8-K filed 2026-12-14 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/0001493152-26-056589-index.htm) |  |  |
 | 2026-12-14 | UK Competition and Markets Authority (GOV.UK) | [nexfibre / Substantial merger blocked over broadband price rise concerns](https://www.gov.uk/government/news/nexfibre-substantial-merger-blocked-over-broadband-price-rise-concerns) |  |  |
 | 2026-12-11 | U.S. Securities and Exchange Commission (EDGAR) | [Constellation Energy Corp filed 8-K/A (Item 5.02: Departure or appointment of directors or officers; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1868275/000186827526000130/ceg-20261207.htm) | Constellation Energy |  |
