@@ -73,3 +73,21 @@ Sources:
 - https://www.fec.gov/data/committee/C00853861/
 - https://legilist.com/fec/committee/C00799031/united-democracy-project-udp (secondary)
 - https://election.org/committee/united-democracy-project-udp-c00799031 (secondary)
+
+
+## 2026-12-15 — NSGP appropriations and subaward eligibility; UDP checkpoint
+
+PROVEN: CUFI Action Fund LD-2 dated 2026-10-20 specifically lists FY2026 Homeland Security appropriations / Nonprofit Security Grant Program (NSGP); $200,000 is total Q3 lobbying across issues, not allocated to this program. Newly retrieved enacted Public Law 119-86, 2026-04-30, 140 Stat. 789 (PDF p.17 visually checked), appropriates $300m for NSGP, $150m each for eligible urban and non-urban recipients. The law predates this Q3 disclosure period; no causal inference. FEMA NOFO DHS-26-GPD-008-00-99, posted 2026-06-24, closed 2026-07-24, assistance listing 97.008, matches $300m, anticipated 56 awards and award date no later than 2026-09-30 (anticipated, not receipt). NOFO printed pp.5–6 / PDF pp.6–7 visually checked: only State Administrative Agencies apply directly; eligible nonprofits receive subawards and must be 501(c)(3), demonstrate risk and meet geographic criteria. CUFI Action Fund's documented 501(c)(4) status is counterevidence to direct eligibility under this notice, not proof no affiliated eligible charity received funds. No CUFI or Action Fund award, subaward, contractor, payment or subsidy verified. USAspending recipient search returned a state agency example, not CUFI-linked transactions; no named CUFI award export obtained. State-level subaward registers and legal-entity/EIN matching are the appropriate next check, not inferring from missing prime awards. H.Rept.119-697 dated 2026-06-12, p.158 visually checked, recommends FY2027 $355m, +$55m (+18.33%) over FY2026 enacted; not established enacted funding, do not sum with FY2026 as actual payments. FY2027 recommendation is separate from FY2026 lobbying subject. No H.R.3307 action identified in retrieved Dec 15 floor summary; no claim of final status. IRS 2024 PDF candidate endpoints failed; $40k mismatch unchanged.
+
+UDP/AIPAC PAC/GLCF official summaries rechecked through 2026-11-23: unchanged closing cash $43,463,289.86 / $1,949,159.44 / $254,528.88. UDP aggregate $28,802,895.10 + $113,921,036.63 - $99,260,641.87 = $43,463,289.86. Detailed coverage still ends 2026-09-30; API demo-key and filtered efiling endpoint failed. 24/48-hour notices, amendment lineage, period totals, $12m recipient attribution and historical RFAI response remain open; no new donor direction or downstream spending established. No change to other tasks. SUSPECTED: no new wrongdoing inferred. No inquiries/complaints submitted.
+
+Sources:
+- https://lda.gov/filings/public/filing/94e64ae1-c531-461d-846b-983edead7264/print/
+- https://www.govinfo.gov/content/pkg/PLAW-119publ86/pdf/PLAW-119publ86.pdf#page=17
+- https://simpler.grants.gov/opportunity/f093f16b-616d-4509-8da8-84887d36771a
+- https://files.simpler.grants.gov/opportunities/f093f16b-616d-4509-8da8-84887d36771a/attachments/eb4dbfa5-8d31-4a60-b6d3-50f664537f73/FY26_NSGP_NOFO_Final.pdf#page=6
+- https://www.govinfo.gov/content/pkg/CRPT-119hrpt697/pdf/CRPT-119hrpt697.pdf#page=158
+- https://clerk.house.gov/FloorSummary/ViewFloorActions
+- https://www.fec.gov/data/committee/C00799031/
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
