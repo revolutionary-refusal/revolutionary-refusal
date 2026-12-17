@@ -4,6 +4,10 @@
 
 Seven selected releases, 369 files, and SHA-256 fingerprints for all 290 weight files. GitHub holds the [catalogue](catalog.json) and [downloader](preserve.py). The weights remain on Hugging Face until someone saves a local copy. A listing here makes no claim about regulatory coverage.
 
+## Metadata-only additions
+
+17 December 2026 — [Mistral 5 NemoChonk Nano and Flash previews](nemochonk-2026-12-17/README.md): pinned model cards, model-specific license, 17 weight-shard SHA-256 fingerprints, and two reported magnet links. No weights downloaded. This supplement is not yet part of the seven-release downloader catalogue.
+
 ## Choose a snapshot
 
 Each link opens the exact revision. Sizes include supporting files. The two small selections include one Q4_K_M GGUF each and omit other quantizations. The remaining entries include every file listed at that revision.
