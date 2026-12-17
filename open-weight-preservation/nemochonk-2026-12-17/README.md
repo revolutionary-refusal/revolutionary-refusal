@@ -13,7 +13,7 @@ Both model repositories were verified live in Mistral's official Hugging Face na
 
 ## Magnet links
 
-Both magnet URIs are stored as plain text in the manifest; their advertised BitTorrent v1 infohashes are not model-file SHA-256 digests. They were transcribed from the user-supplied screenshot in the preceding conversation. The original social-media posts, torrent contents, seeder availability, and equivalence of the torrent files to the Hugging Face snapshots remain unverified. Do not interpret the magnet recording as independent confirmation or a recommendation to seed.
+Both magnet URIs are stored in [magnets.txt](magnets.txt) and the manifest; their advertised BitTorrent v1 infohashes are not model-file SHA-256 digests. They were transcribed from the user-supplied screenshot in the preceding conversation and both complete strings were visually rechecked against the original image. Its SHA-256 is recorded in the manifest. The original social-media posts, torrent contents, seeder availability, and equivalence of the torrent files to the Hugging Face snapshots remain unverified. Do not interpret the magnet recording as independent confirmation or a recommendation to seed.
 
 Secondary contemporaneous sources:
 - https://aicoder.com/news (reported Nano magnet from official account; stated Flash magnet was not posted by that account at the time of reporting)
