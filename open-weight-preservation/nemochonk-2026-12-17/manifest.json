@@ -10,7 +10,7 @@
       "metadata_url": "https://huggingface.co/api/models/mistralai/NemoChonk-Nano-95B-A7B-Preview?blobs=true",
       "pinned_tree": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/tree/9cd610c3f4de49ebdaed5ca745acee74757713d6",
       "magnet": "magnet:?xt=urn:btih:2300356313d680587c85537f8f58f04e8ef73f67&dn=NemoChonk.2026.Nano.95BA7B.MXFP4-MiSTRAL&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce",
-      "magnet_provenance": "User-supplied screenshot, not authenticated against official post or torrent metainfo.",
+      "magnet_provenance": "Visually checked against user-supplied screenshot showing @MistralAI. Original post and torrent metainfo not independently authenticated.",
       "files": [
         {
           "path": ".gitattributes",
@@ -71,7 +71,7 @@
       "metadata_url": "https://huggingface.co/api/models/mistralai/NemoChonk-Flash-422B-A24B-Preview?blobs=true",
       "pinned_tree": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/tree/bc99044e7a0f40f04f349437a65aa4d4677124fc",
       "magnet": "magnet:?xt=urn:btih:6153747d7ba8e83649c1081cbfb348b89845b6cf&dn=NemoChonk.2026.Flash.422BA24B.MXFP4-MiSTRAL&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce",
-      "magnet_provenance": "User-supplied screenshot, not authenticated against official post or torrent metainfo.",
+      "magnet_provenance": "Visually checked against user-supplied screenshot showing @MistralAI. Original post and torrent metainfo not independently authenticated.",
       "files": [
         {
           "path": ".gitattributes",
@@ -170,5 +170,10 @@
         }
       ]
     }
-  ]
+  ],
+  "screenshot_evidence": {
+    "filename": "1000390117.png",
+    "sha256": "300ba5389dfe33ff0f4305c25492c6fff12f2216d16affa9efef43e7f3d5ab87",
+    "note": "Both complete magnet strings were visually rechecked against this supplied screenshot, including case and encoded tracker. The image itself is not proof of an authentic post."
+  }
 }
