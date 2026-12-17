@@ -12,16 +12,18 @@
 
 ## Watched entities
 
-SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
+SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Ares Management, Oaktree Capital Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (154)
+## Records first seen in the last 30 days (156)
 
-By kind: regulatory-filing 74, regulator-notice 46, regulator-statement 16, lobbying-disclosure 15, complaint-database 2, company-statement 1
+By kind: regulatory-filing 74, regulator-notice 46, regulator-statement 18, lobbying-disclosure 15, complaint-database 2, company-statement 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-17 | U.S. Federal Reserve Board | [Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm) |  |  |
+| 2026-12-17 | U.S. Federal Reserve Board | [Federal Reserve Board issues enforcement action with former employee of Heritage State Bank](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm) |  |  |
 | 2026-12-17 | Federal Register (Securities and Exchange Commission) | [Proposed Rule: Short Position and Short Activity Reporting](https://www.federalregister.gov/documents/2026/12/17/2026-25756/short-position-and-short-activity-reporting) |  | rulemaking |
 | 2026-12-17 | Federal Register (Federal Reserve System) | [Rule: Regulation D: Reserve Requirements of Depository Institutions](https://www.federalregister.gov/documents/2026/12/17/2026-25722/regulation-d-reserve-requirements-of-depository-institutions) |  |  |
 | 2026-12-17 | Federal Register (Federal Reserve System) | [Rule: Regulation A: Extensions of Credit by Federal Reserve Banks](https://www.federalregister.gov/documents/2026/12/17/2026-25721/regulation-a-extensions-of-credit-by-federal-reserve-banks) |  |  |
