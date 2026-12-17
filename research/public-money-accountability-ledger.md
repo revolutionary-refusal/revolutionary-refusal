@@ -91,3 +91,24 @@ Sources:
 - https://www.fec.gov/data/committee/C00799031/
 - https://www.fec.gov/data/committee/C00797670/
 - https://www.fec.gov/data/committee/C00853861/
+
+
+## 2026-12-16 — House passage of Gateway Act; BIRD financial baseline; UDP historical notice cross-check
+
+PROVEN: House Clerk records H.R.3307 passed as amended by voice vote on 2026-12-16 at 15:43:39 Eastern; no individual vote tally or Senate passage/enactment established. House floor text updated 11:40 same date, replacement amendment timestamp 10:21, pp.2,7–8 visually checked. Section 6(d) would require State, consulting Energy, to report within one year of enactment on cost and feasibility of creating or expanding bilateral research programs modeled on BARD, BIRD (including homeland security/cybersecurity), BSF and the US-Israel Science and Technology Foundation. Named infrastructure examples in findings include Great Sea, Gregy and Greece-Bulgaria interconnectors. This is a study/report proposal, not an appropriation, grant or payment. CUFI Action Fund Q3 LD-2 explicitly names H.R.3307/S.4443; $200k is total quarterly lobbying, not attributable to this bill. Prior $1m CBO estimate applied to earlier reported version; do not assume current amended version has same cost or add it to NDAA. No causal lobbying influence or CUFI receipt established.
+
+New primary financial baseline: BIRD Foundation 2025 annual report pp.7,11–12 visually checked. General program reports cumulative $412m grant payments and $119m commercial repayments from 505 companies, $351m endowment interest; 2025 alone $6.3m grants and $1.9m repayments. Other BIRD programs excluded from general figures. Homeland Security program 2016–2025 reports $11.91m funding from governments and $9.50m development-phase grant payments; Cyber program 2022–2025 reports $5.01m government funding and $1.99m development-phase grant payments. Amounts are foundation-reported, not independently audited here; funding and payments are different stages, not additive or an outstanding debt calculation. No country-level split or individual receipts established. Cyber program identifies BGPProtect/Team Cymru and Sasa Software/Bavelle Technology Solutions projects approved 2025-05-15; individual award values unknown. No evidence that CUFI funds BIRD or these companies; the link is the disclosed lobbying subject and the bill's explicit reference to BIRD. Historical figures predate House passage. Follow-up: specific government award IDs, outlays, grant contracts, royalties and repayment triggers; no assumed delinquency. Suggested cross-reference to regional monitoring, not automatic changes.
+
+UDP: official cycle aggregate summaries for UDP/AIPAC PAC/GLCF rechecked and unchanged through 2026-11-23; transaction interface coverage still 2026-09-30. Docquery committee endpoint inaccessible; October/November notices not obtained. Newly retrieved historical FEC images 202602129834317486 and 202602129834317488, both visually checked. First is a 2026-02-12 amendment of 2026-01-23 24-hour notice, two $43,493.05 United Media Partners LLC direct-mail expenditures opposing Tom Malinowski, dissemination Jan 22/23, IDs E043AA3EFD84E4035A27 and EF936EED90B2A4951BF6, subtotal $86,986.10; equal amounts not duplicates given different dates/IDs. Second is a new Feb 12 48-hour notice for Feb 10 dissemination in support of Melissa Conyears-Ervin: Targeted Platform Media LLC $600,000 and MVAR Media LLC $106,800; subtotal $706,800. Each row repeats $706,800 cumulative amount; do not sum cumulative fields. Search excerpt omitted second payee, but image resolves it. Original Jan notice, subsequent amendments, payment dates and regular report matches not retrieved. These are historical examples, not new November spending or additional amounts to add to cycle totals. Retain $12m GLCF lead, post-general December 3 checkpoint, RFAI response, grant mismatch, original 990s and state subawards. No donor direction inferred; no new wrongdoing suspected. No fresh CUFI IRS/SEC/USAspending records retrieved. No inquiries or complaints submitted.
+
+Sources:
+- https://clerk.house.gov/FloorSummary/ViewFloorActions
+- https://docs.house.gov/floor/Default.aspx?date=2026-12-14
+- https://docs.house.gov/billsthisweek/20261214/H3307_SUS_xml%5B96%5D.pdf
+- https://lda.gov/filings/public/filing/94e64ae1-c531-461d-846b-983edead7264/print/
+- https://www.birdf.com/wp-content/uploads/2026/03/BIRD-Annual-Report-2025.pdf
+- https://docquery.fec.gov/pdf/486/202602129834317486/202602129834317486.pdf
+- https://docquery.fec.gov/pdf/488/202602129834317488/202602129834317488.pdf
+- https://www.fec.gov/data/committee/C00799031/
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
