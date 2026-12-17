@@ -14,14 +14,16 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (1358)
+## Records first seen in the last 30 days (1360)
 
-By kind: court-record 751, regulatory-filing 344, company-statement 149, government-award 66, regulator-notice 25, regulator-statement 11, oversight-report 8, lobbying-disclosure 4
+By kind: court-record 753, regulatory-filing 344, company-statement 149, government-award 66, regulator-notice 25, regulator-statement 11, oversight-report 8, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sweigert v. Google, LLC](https://www.courtlistener.com/docket/74967708/sweigert-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Minooka Community Consolidated School District 201 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75519758/minooka-community-consolidated-school-district-201-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [SUNation Energy, Inc. (SUNE) S-4 filed 2026-12-17 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/22701/000114036126048492/0001140361-26-048492-index.htm) |  |  |
 | 2026-12-17 | OpenAI | [Global post-election report](https://openai.com/index/global-post-election-report) | OpenAI |  |
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Newsweek LLC v. OpenAI Foundation](https://www.courtlistener.com/docket/75533672/1/) | OpenAI |  |
@@ -220,9 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-10 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [RXO, Inc. (RXO) DEFM14A filed 2026-12-10 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm) |  |  |
 | 2026-12-10 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Burtech Acquisition Corp II (BRKH, BRKHU, BRKHW) 8-K filed 2026-12-10 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2098707/000121390026128442/0001213900-26-128442-index.htm) |  |  |
 | 2026-12-10 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [SILGAN HOLDINGS INC (SLGN) 8-K filed 2026-12-10 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/849869/000119312526493284/0001193125-26-493284-index.htm) |  |  |
-| 2026-12-10 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Bold Eagle Acquisition Corp. (BEAG, BEAGR, BEAGU) S-4 filed 2026-12-10 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1852207/000119312526493392/0001193125-26-493392-index.htm) |  |  |
-| 2026-12-10 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Blueport Acquisition Ltd (BPAC, BPACR, BPACU) DEFM14A filed 2026-12-10 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2064177/000118518526005943/0001185185-26-005943-index.htm) |  |  |
 
-_1158 older rows omitted here; all are in `ledger/`._
+_1160 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

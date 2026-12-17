@@ -14,14 +14,16 @@
 
 Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, Apple, IBM, Salesforce, Snowflake, Palantir Technologies, Equinix, Digital Realty, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (841)
+## Records first seen in the last 30 days (843)
 
-By kind: court-record 746, regulatory-filing 44, government-award 21, regulator-statement 13, company-statement 6, oversight-report 4, regulator-notice 3, complaint-database 2, lobbying-disclosure 2
+By kind: court-record 748, regulatory-filing 44, government-award 21, regulator-statement 13, company-statement 6, oversight-report 4, regulator-notice 3, complaint-database 2, lobbying-disclosure 2
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sweigert v. Google, LLC](https://www.courtlistener.com/docket/74967708/sweigert-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Minooka Community Consolidated School District 201 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75519758/minooka-community-consolidated-school-district-201-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Paddleford v. Google, LLC](https://www.courtlistener.com/docket/70614970/paddleford-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ashford v. Google LLC](https://www.courtlistener.com/docket/69646613/ashford-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Myers v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/75534125/myers-v-amazoncom-services-llc/) | Amazon / AWS |  |
@@ -220,9 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Performance Pricing Holdings, LLC v. Google LLC](https://www.courtlistener.com/docket/74924636/performance-pricing-holdings-llc-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: P2B Trading Co. Inc. v. Google, LLC](https://www.courtlistener.com/docket/72206731/p2b-trading-co-inc-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Martin v. Google LLC](https://www.courtlistener.com/docket/75161995/martin-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Branch Metrics, Inc. v. Google LLC](https://www.courtlistener.com/docket/73654284/branch-metrics-inc-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: ERIE INSURANCE COMPANY v. AMAZON.COM SERVICES, LLC](https://www.courtlistener.com/docket/74762258/erie-insurance-company-v-amazoncom-services-llc/) | Amazon / AWS |  |
 
-_641 older rows omitted here; all are in `ledger/`._
+_643 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

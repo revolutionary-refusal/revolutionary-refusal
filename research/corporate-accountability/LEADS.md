@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-17T18:47:26+00:00 UTC / 2026-12-17 20:47 Asia/Jerusalem.
+Generated 2026-12-17T19:45:21+00:00 UTC / 2026-12-17 21:45 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 15, R2 890, R3 24, R4 139, R5 44, R6 24, R7 13
+Leads by rule: R1 15, R2 892, R3 24, R4 139, R5 44, R6 25, R7 13
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -100,6 +100,8 @@ Leads by rule: R1 15, R2 890, R3 24, R4 139, R5 44, R6 24, R7 13
 | 2 | R2 | 2026-12-17 | Apple | [Federal case: WECREVENTION, INC. v. APPLE INC.](https://www.courtlistener.com/docket/71574546/wecrevention-inc-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-17 | Apple | [Federal case: MAGNOVA LLC v. Apple Inc.](https://www.courtlistener.com/docket/72301315/magnova-llc-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-17 | Apple | [Federal case: Mobility IP Holdings, Inc. v. Apple Inc.](https://www.courtlistener.com/docket/72364189/mobility-ip-holdings-inc-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-17 | Alphabet / Google | [Federal case: Sweigert v. Google, LLC](https://www.courtlistener.com/docket/74967708/sweigert-v-google-llc/) |  |
+| 2 | R2 | 2026-12-17 | Meta Platforms | [Federal case: Minooka Community Consolidated School District 201 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75519758/minooka-community-consolidated-school-district-201-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-16 | OpenAI | [Federal case: State of Rhode Island v. OpenAI Foundation](https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/) |  |
 | 2 | R2 | 2026-12-16 | Microsoft | [Federal case: Massachusetts Institute of Technology v. Microsoft Corporation](https://www.courtlistener.com/docket/73350655/massachusetts-institute-of-technology-v-microsoft-corporation/) |  |
 | 2 | R2 | 2026-12-16 | Alphabet / Google | [Federal case: SoundClear Technologies LLC v. Google LLC](https://www.courtlistener.com/docket/73518644/soundclear-technologies-llc-v-google-llc/) |  |
@@ -154,6 +156,7 @@ Leads by rule: R1 15, R2 890, R3 24, R4 139, R5 44, R6 24, R7 13
 | 2 | R2 | 2026-12-16 | Apple | [Federal case: Bing v. Apple, Inc.](https://www.courtlistener.com/docket/72126331/bing-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-16 | Apple | [Federal case: Goetz v. Apple Inc.](https://www.courtlistener.com/docket/74643060/goetz-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-16 | OpenAI, xAI | [Federal case: X.AI Corp., et al. v. OpenAI, Inc., et al.](https://www.courtlistener.com/docket/73638138/xai-corp-et-al-v-openai-inc-et-al/) |  |
+| 2 | R6 | 2026-12-16 | SoftBank Group | [Lobbying: SB GROUP US, INC. DBA SOFTBANK GROUP US, INC. — Registration 2026, registrant INVARIANT LLC](https://lda.gov/filings/public/filing/a640071d-437a-477a-838b-26dfd0328340/print/) |  |
 | 2 | R4 | 2026-12-15 | Anthropic, PBC | [Earlens Corp (EARS) S-1/A filed 2026-12-15 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1490171/000119312526496491/0001193125-26-496491-index.htm) |  |
 | 2 | R2 | 2026-12-15 | OpenAI | [Federal case: Alter v. OpenAI Inc.](https://www.courtlistener.com/docket/68024915/alter-v-openai-inc/) |  |
 | 2 | R2 | 2026-12-15 | xAI | [Federal case: Doe 8 v. X. AI Corp.](https://www.courtlistener.com/docket/75517841/doe-8-v-x-ai-corp/) |  |
@@ -315,6 +318,3 @@ Leads by rule: R1 15, R2 890, R3 24, R4 139, R5 44, R6 24, R7 13
 | 2 | R2 | 2026-12-09 | Alphabet / Google | [Federal case: Davisson v. Google LLC](https://www.courtlistener.com/docket/75038506/davisson-v-google-llc/) |  |
 | 2 | R2 | 2026-12-09 | Amazon / AWS | [Federal case: Navia Marie Hernandez v. Amazon.com Services LLC](https://www.courtlistener.com/docket/72165699/navia-marie-hernandez-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-12-09 | Amazon / AWS | [Federal case: Damian De Los Santos v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75248926/damian-de-los-santos-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-09 | Amazon / AWS | [Federal case: Pedro Valencia v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73378315/pedro-valencia-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-09 | Meta Platforms | [Federal case: Andrews v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75484379/andrews-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-09 | Meta Platforms | [Federal case: The White Mountain Apache Tribe v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/69524769/the-white-mountain-apache-tribe-v-meta-platforms-inc/) |  |
