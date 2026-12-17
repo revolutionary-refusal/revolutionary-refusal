@@ -14,14 +14,17 @@
 
 Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, Apple, IBM, Salesforce, Snowflake, Palantir Technologies, Equinix, Digital Realty, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (818)
+## Records first seen in the last 30 days (821)
 
-By kind: court-record 723, regulatory-filing 44, government-award 21, regulator-statement 13, company-statement 6, oversight-report 4, regulator-notice 3, complaint-database 2, lobbying-disclosure 2
+By kind: court-record 726, regulatory-filing 44, government-award 21, regulator-statement 13, company-statement 6, oversight-report 4, regulator-notice 3, complaint-database 2, lobbying-disclosure 2
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Corning Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533670/corning-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Harlan Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533676/harlan-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Entrepreneur Media, LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/71883091/entrepreneur-media-llc-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-16 | U.S. Federal Trade Commission | [FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law) | Alphabet / Google | complaint-or-charge (allegation) |
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: The Post and Courier, Inc. v. MICROSOFT CORPORATION](https://www.courtlistener.com/docket/75526272/4/) | Microsoft |  |
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Hastings v. Microsoft Corporation](https://www.courtlistener.com/docket/73637071/hastings-v-microsoft-corporation/) | Microsoft |  |
@@ -219,10 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wang v. Oracle America, Inc.](https://www.courtlistener.com/docket/74963944/wang-v-oracle-america-inc/) | Oracle |  |
 | 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rally AG LLC v. Apple, Inc.](https://www.courtlistener.com/docket/67859273/rally-ag-llc-v-apple-inc/) | Apple |  |
 | 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Champagnie v. Apple Inc](https://www.courtlistener.com/docket/75279972/champagnie-v-apple-inc/) | Apple |  |
-| 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: HEWITT v. APPLE INC.](https://www.courtlistener.com/docket/72248090/hewitt-v-apple-inc/) | Apple |  |
-| 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: BG Doe 1 v. Apple, Inc.](https://www.courtlistener.com/docket/74817051/bg-doe-1-v-apple-inc/) | Apple |  |
-| 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Tabandeh v. Apple Inc](https://www.courtlistener.com/docket/75392581/tabandeh-v-apple-inc/) | Apple |  |
 
-_618 older rows omitted here; all are in `ledger/`._
+_621 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

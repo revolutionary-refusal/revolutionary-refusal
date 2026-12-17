@@ -14,14 +14,22 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (1125)
+## Records first seen in the last 30 days (1133)
 
-By kind: court-record 769, regulatory-filing 159, regulator-statement 143, lobbying-disclosure 25, regulator-notice 23, oversight-report 6
+By kind: court-record 772, regulatory-filing 159, regulator-statement 144, regulator-notice 26, lobbying-disclosure 25, oversight-report 7
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-17 | Federal Register (Justice Department, Antitrust Division) | [Notice: United States et al v. Cal-Maine Foods, Inc. et al.; Response of the United States to Public Comments on the Proposed Final Judgments](https://www.federalregister.gov/documents/2026/12/17/2026-25663/united-states-et-al-v-cal-maine-foods-inc-et-al-response-of-the-united-states-to-public-comments-on) |  |  |
+| 2026-12-17 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/17/2026-25712/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |
+| 2026-12-17 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company](https://www.federalregister.gov/documents/2026/12/17/2026-25709/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company) |  |  |
+| 2026-12-17 | UK Competition and Markets Authority (GOV.UK) | [Healthcare Ireland to sell all Hutchinson Homes sites to resolve competition concerns](https://www.gov.uk/government/news/healthcare-ireland-to-sell-all-hutchinson-homes-sites-to-resolve-competition-concerns) |  |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Corning Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533670/corning-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Harlan Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533676/harlan-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Entrepreneur Media, LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/71883091/entrepreneur-media-llc-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-16 | U.S. Government Accountability Office | [Oil and Gas: BLM Uses Various Procedures to Ensure Compliance with Acreage Limits, Which Are Rarely Exceeded](https://www.gao.gov/products/gao-27-108893) |  |  |
 | 2026-12-16 | U.S. Securities and Exchange Commission (EDGAR) | [Broadcom Inc. filed 10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm) | Broadcom |  |
 | 2026-12-16 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [StoneBridge Acquisition II Corp (APAC, APACR, APACU) 8-K filed 2026-12-16 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2043630/000143774926040058/0001437749-26-040058-index.htm) |  |  |
 | 2026-12-16 | U.S. Federal Trade Commission | [Statements on the Closing of the FTC’s Investigation of Sysco’s Proposed Acquisition of Restaurant Depot](https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot) |  |  |
@@ -214,15 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Google LLC schwansgirl@gmail.com](https://www.courtlistener.com/docket/75490569/united-states-v-google-llc-schwansgirlgmailcom/) | Alphabet / Google |  |
 | 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Google LLC schwansgirl@gmail.com](https://www.courtlistener.com/docket/75490564/united-states-v-google-llc-schwansgirlgmailcom/) | Alphabet / Google |  |
 | 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Brown v. Amazon.com Services LLC](https://www.courtlistener.com/docket/72344742/brown-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Newanforbi v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74725653/newanforbi-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rosales v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74828156/rosales-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mares v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/73378584/mares-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rawlings v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/75005042/rawlings-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Aguilar v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75490664/aguilar-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mullen Industries LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/73451811/mullen-industries-llc-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: A. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75495376/a-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Meta Platforms, Inc. v. Rawtani](https://www.courtlistener.com/docket/74905253/meta-platforms-inc-v-rawtani/) | Meta Platforms |  |
 
-_925 older rows omitted here; all are in `ledger/`._
+_933 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

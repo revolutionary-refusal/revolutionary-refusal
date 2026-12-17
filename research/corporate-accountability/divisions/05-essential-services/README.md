@@ -14,14 +14,15 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (171)
+## Records first seen in the last 30 days (172)
 
-By kind: regulatory-filing 73, lobbying-disclosure 54, regulator-notice 22, oversight-report 8, regulator-statement 8, company-statement 4, court-record 1, government-award 1
+By kind: regulatory-filing 74, lobbying-disclosure 54, regulator-notice 22, oversight-report 8, regulator-statement 8, company-statement 4, court-record 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [FUELCELL ENERGY INC (FCEL, FCELB) 8-K filed 2026-12-17 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/0001104659-26-138076-index.htm) |  |  |
 | 2026-12-16 | U.S. Lobbying Disclosure Act filings (LDA.gov) | [Lobbying: ORACLE CORPORATION — 4th Quarter - Amendment 2022, registrant ORACLE CORPORATION, reported $2,620,000](https://lda.gov/filings/public/filing/1967876d-f989-419d-8d52-8cf214e6c616/print/) | Oracle |  |
 | 2026-12-16 | U.S. Lobbying Disclosure Act filings (LDA.gov) | [Lobbying: ORACLE CORPORATION — 2nd Quarter - Amendment 2026, registrant ORACLE CORPORATION, reported $2,000,000](https://lda.gov/filings/public/filing/4681ca24-21ad-483c-9501-161518330b60/print/) | Oracle |  |
 | 2026-12-16 | U.S. Government Accountability Office | [Hepatitis B: Trends, Vaccines, and Testing During Pregnancy](https://www.gao.gov/products/gao-27-109044) |  |  |

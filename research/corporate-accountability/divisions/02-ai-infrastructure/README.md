@@ -14,14 +14,20 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (1330)
+## Records first seen in the last 30 days (1336)
 
-By kind: court-record 728, regulatory-filing 341, company-statement 148, government-award 66, regulator-notice 24, regulator-statement 11, oversight-report 8, lobbying-disclosure 4
+By kind: court-record 731, regulatory-filing 343, company-statement 148, government-award 66, regulator-notice 25, regulator-statement 11, oversight-report 8, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR) | [TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD filed 6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm) | Taiwan Semiconductor Manufacturing |  |
+| 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [FUELCELL ENERGY INC (FCEL, FCELB) 8-K filed 2026-12-17 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/0001104659-26-138076-index.htm) |  |  |
+| 2026-12-17 | Federal Register (Commerce Department, National Institute of Standards and Technology) | [Notice: Forensic Practices in Deepfake Detection](https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection) |  |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Corning Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533670/corning-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Harlan Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533676/harlan-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Entrepreneur Media, LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/71883091/entrepreneur-media-llc-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-16 | U.S. Securities and Exchange Commission (EDGAR) | [Broadcom Inc. filed 10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm) | Broadcom |  |
 | 2026-12-16 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [TERAWULF INC. (WULF) 8-K filed 2026-12-16 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/0001628280-26-079803-index.htm) | Anthropic, PBC |  |
 | 2026-12-16 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [StoneBridge Acquisition II Corp (APAC, APACR, APACU) 8-K filed 2026-12-16 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2043630/000143774926040058/0001437749-26-040058-index.htm) |  |  |
@@ -216,13 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Aguilar v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75490664/aguilar-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mullen Industries LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/73451811/mullen-industries-llc-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: A. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75495376/a-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Meta Platforms, Inc. v. Rawtani](https://www.courtlistener.com/docket/74905253/meta-platforms-inc-v-rawtani/) | Meta Platforms |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Lorenc v. Oracle Corporation](https://www.courtlistener.com/docket/73631665/lorenc-v-oracle-corporation/) | Oracle |  |
-| 2026-12-10 | Federal Register (Commerce Department, Industry and Security Bureau) | [Rule: Revisions to Syria's Country Group Status Under the Export Administration Regulations](https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations) |  |  |
-| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [NVIDIA CORP filed 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm) | NVIDIA |  |
-| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [NVIDIA CORP filed 8-K (Item 5.02: Departure or appointment of directors or officers)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm) | NVIDIA |  |
-| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [Broadcom Inc. filed 8-K (Item 2.02; Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm) | Broadcom |  |
 
-_1130 older rows omitted here; all are in `ledger/`._
+_1136 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

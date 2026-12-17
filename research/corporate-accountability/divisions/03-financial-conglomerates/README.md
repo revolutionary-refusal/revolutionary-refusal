@@ -14,14 +14,22 @@
 
 SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (146)
+## Records first seen in the last 30 days (154)
 
-By kind: regulatory-filing 74, regulator-notice 40, lobbying-disclosure 15, regulator-statement 14, complaint-database 2, company-statement 1
+By kind: regulatory-filing 74, regulator-notice 46, regulator-statement 16, lobbying-disclosure 15, complaint-database 2, company-statement 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-17 | Federal Register (Securities and Exchange Commission) | [Proposed Rule: Short Position and Short Activity Reporting](https://www.federalregister.gov/documents/2026/12/17/2026-25756/short-position-and-short-activity-reporting) |  | rulemaking |
+| 2026-12-17 | Federal Register (Federal Reserve System) | [Rule: Regulation D: Reserve Requirements of Depository Institutions](https://www.federalregister.gov/documents/2026/12/17/2026-25722/regulation-d-reserve-requirements-of-depository-institutions) |  |  |
+| 2026-12-17 | Federal Register (Federal Reserve System) | [Rule: Regulation A: Extensions of Credit by Federal Reserve Banks](https://www.federalregister.gov/documents/2026/12/17/2026-25721/regulation-a-extensions-of-credit-by-federal-reserve-banks) |  |  |
+| 2026-12-17 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/17/2026-25712/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |
+| 2026-12-17 | Federal Register (Securities and Exchange Commission) | [Proposed Rule: Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets](https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security) |  | rulemaking |
+| 2026-12-17 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company](https://www.federalregister.gov/documents/2026/12/17/2026-25709/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company) |  |  |
+| 2026-12-16 | European Commission | [Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments](https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862) |  |  |
+| 2026-12-16 | European Commission | [Commission disburses nearly €3 billion under Ukraine Facility and signs EU-Ukraine Defence Industrial Partnership](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2860) |  |  |
 | 2026-12-16 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company](https://www.federalregister.gov/documents/2026/12/16/2026-25612/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company) |  |  |
 | 2026-12-16 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/16/2026-25610/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |
 | 2026-12-16 | Federal Register (Securities and Exchange Commission) | [Proposed Rule: Reporting of Securities Loans](https://www.federalregister.gov/documents/2026/12/16/2026-25606/reporting-of-securities-loans) |  | rulemaking |

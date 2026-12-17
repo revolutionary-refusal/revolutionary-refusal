@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-17T00:07:06+00:00 UTC / 2026-12-17 02:07 Asia/Jerusalem.
+Generated 2026-12-17T13:09:30+00:00 UTC / 2026-12-17 15:09 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 15, R2 863, R3 24, R4 139, R5 44, R6 24, R7 13
+Leads by rule: R1 15, R2 866, R3 24, R4 139, R5 44, R6 24, R7 13
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -74,6 +74,9 @@ Leads by rule: R1 15, R2 863, R3 24, R4 139, R5 44, R6 24, R7 13
 | 3 | R5 | 2025-01-31 | Oracle | [Federal contract: Department of Agriculture to ORACLE AMERICA, INC., $27,450,515 (award 12314425F0071)](https://www.usaspending.gov/award/CONT_AWD_12314425F0071_1205_12314424G0070_1205) |  |
 | 3 | R5 | 2024-07-17 | Microsoft | [Federal contract: Department of Agriculture to MICROSOFT CORPORATION, $114,888,285 (award 12314424F0350)](https://www.usaspending.gov/award/CONT_AWD_12314424F0350_1205_12314424G0011_1205) |  |
 | 3 | R5 | 2021-06-14 | Amazon / AWS | [Federal contract: General Services Administration to AMAZON WEB SERVICES, INC., $104,554,319 (award 47QDCB21F0015)](https://www.usaspending.gov/award/CONT_AWD_47QDCB21F0015_4732_47QTCA19D000C_4732) |  |
+| 2 | R2 | 2026-12-17 | Meta Platforms | [Federal case: Corning Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533670/corning-community-school-district-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-17 | Meta Platforms | [Federal case: Harlan Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533676/harlan-community-school-district-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-17 | Meta Platforms | [Federal case: Entrepreneur Media, LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/71883091/entrepreneur-media-llc-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-16 | OpenAI | [Federal case: State of Rhode Island v. OpenAI Foundation](https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/) |  |
 | 2 | R2 | 2026-12-16 | Microsoft | [Federal case: Massachusetts Institute of Technology v. Microsoft Corporation](https://www.courtlistener.com/docket/73350655/massachusetts-institute-of-technology-v-microsoft-corporation/) |  |
 | 2 | R2 | 2026-12-16 | Alphabet / Google | [Federal case: SoundClear Technologies LLC v. Google LLC](https://www.courtlistener.com/docket/73518644/soundclear-technologies-llc-v-google-llc/) |  |
@@ -315,6 +318,3 @@ Leads by rule: R1 15, R2 863, R3 24, R4 139, R5 44, R6 24, R7 13
 | 2 | R2 | 2026-12-08 | xAI | [Federal case: Doe v. X. AI Corp.](https://www.courtlistener.com/docket/75468591/doe-v-x-ai-corp/) |  |
 | 2 | R2 | 2026-12-08 | xAI | [Federal case: IN RE: x.AI/Grok Artificial Intelligence Minor Sexual Exploitation Litigation](https://www.courtlistener.com/docket/74927317/in-re-xaigrok-artificial-intelligence-minor-sexual-exploitation/) |  |
 | 2 | R2 | 2026-12-08 | xAI | [Federal case: DOE v. X.AI Corp.](https://www.courtlistener.com/docket/75459686/doe-v-xai-corp/) |  |
-| 2 | R2 | 2026-12-08 | xAI | [Federal case: Doe 4 v. X. AI Corp.](https://www.courtlistener.com/docket/75468596/doe-4-v-x-ai-corp/) |  |
-| 2 | R2 | 2026-12-08 | xAI | [Federal case: Doe 1 v. X. AI Corp.](https://www.courtlistener.com/docket/75468590/doe-1-v-x-ai-corp/) |  |
-| 2 | R2 | 2026-12-08 | xAI | [Federal case: Xay Soumphonh Phasavath](https://www.courtlistener.com/docket/74655332/xay-soumphonh-phasavath/) |  |
