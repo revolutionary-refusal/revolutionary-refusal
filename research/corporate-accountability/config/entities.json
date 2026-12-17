@@ -1080,6 +1080,48 @@
    "lda_exclude": []
   },
   {
+   "id": "ares",
+   "name": "Ares Management",
+   "kind": "public",
+   "ticker": "ARES",
+   "cik": "1176948",
+   "aliases": [
+    "Ares Management"
+   ],
+   "aliases_case_sensitive": [],
+   "divisions": [
+    "D3"
+   ],
+   "roles": [
+    "private-credit"
+   ],
+   "lda_clients": [],
+   "usaspending_recipients": [],
+   "edgar_fulltext": false,
+   "lda_exclude": []
+  },
+  {
+   "id": "oaktree",
+   "name": "Oaktree Capital Management",
+   "kind": "private",
+   "ticker": null,
+   "cik": null,
+   "aliases": [
+    "Oaktree Capital Management"
+   ],
+   "aliases_case_sensitive": [],
+   "divisions": [
+    "D3"
+   ],
+   "roles": [
+    "private-credit"
+   ],
+   "lda_clients": [],
+   "usaspending_recipients": [],
+   "edgar_fulltext": true,
+   "lda_exclude": []
+  },
+  {
    "id": "visa",
    "name": "Visa",
    "kind": "public",
