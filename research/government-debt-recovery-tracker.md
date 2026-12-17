@@ -567,3 +567,17 @@ Sources:
 - https://www.justice.gov/usao-nm/pr/former-jemez-pueblo-governor-pleads-guilty-embezzling-100000-tribal-grant-funds
 - https://www.justice.gov/usao-edca/pr/former-home-health-care-ceo-pleads-guilty-defrauding-va-7-million-and-evading-25
 - https://www.oversight.gov/reports/audit/engagement-schedules-opportunities-exist-improve-gaos-project-management-practices
+
+
+## 2026-12-16 — Federal tax restitution checkpoint
+
+D-054 — Eric Brian Rosenberg; creditor United States; DOJ OPA release 26-1500 dated 2026-12-16 reports $2,400,387.33 restitution ordered at sentencing that day (24 months imprisonment). Actual collections UNKNOWN; outstanding balance UNKNOWN as of 2026-12-16. IRS collection efforts reportedly began by 2016, followed by evasion; IRS/DOJ August plea announcements corroborate earlier case and sentencing checkpoint. District DOJ release says plea 2026-08-19; IRS Aug 20 release describes plea as that day, while OPA Aug 20 says previous day. Prefer district date provisionally pending docket. Do not treat existing tax assessment, reported tax loss and restitution as separate additive debts; reconcile credits, interest and exact tax periods against judgment and IRS assessment. No judgment or actual payment evidence retrieved. No wrongdoing by unnamed banks inferred. No political-organization link established.
+
+Backlog only: Victoria Hall Shumard pleaded guilty 2026-12-16 per DOJ release 26-1497; approximately $895,479 fraudulent Medicaid claims in Vermont and Connecticut, not an established restitution amount or proof of payments. Sentencing scheduled 2027-04-15; track judgment, federal/state allocations, actual recoveries. No D-number for claims. Preserve all earlier checkpoints including Campbell 2026-12-17, Shaffer 2026-12-18 and SOH 2026-12-22. No new payment receipt, SEC or USAspending transaction verified this run. SUSPECTED: no additional wrongdoing inferred. No inquiries or complaints submitted.
+
+Sources:
+- https://www.justice.gov/opa/pr/mississippi-man-sentenced-prison-tax-evasion
+- https://www.irs.gov/compliance/criminal-investigation/mississippi-man-pleads-guilty-to-evading-2-million-in-taxes
+- https://www.justice.gov/usao-sdms/pr/mississippi-man-pleads-guilty-evading-2-million-taxes
+- https://www.justice.gov/opa/pr/mississippi-man-pleads-guilty-evading-2m-taxes
+- https://www.justice.gov/opa/pr/licensed-psychotherapist-pleads-guilty-making-false-statements-connection-medicaid-fraud
