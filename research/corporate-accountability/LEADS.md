@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-16T17:16:02+00:00 UTC / 2026-12-16 19:16 Asia/Jerusalem.
+Generated 2026-12-17T00:07:06+00:00 UTC / 2026-12-17 02:07 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,10 +14,11 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 14, R2 844, R3 24, R4 138, R5 44, R6 22, R7 13
+Leads by rule: R1 15, R2 863, R3 24, R4 139, R5 44, R6 24, R7 13
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
+| 5 | R1 | 2026-12-16 | Alphabet / Google | [FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law) | complaint-or-charge (allegation) |
 | 5 | R1 | 2026-12-08 | NVIDIA | [Three Defendants Charged In Superseding Indictment With Conspiring To Divert U.S. Technology To China](https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) | complaint-or-charge (allegation) |
 | 5 | R1 | 2026-12-08 | NVIDIA | [Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) | complaint-or-charge (allegation) |
 | 3 | R1 | 2026-12-15 | Alphabet / Google | [Commitments made in respect of aspects of Google’s mobile platform](https://www.gov.uk/find-digital-markets-measures/commitments-made-in-respect-of-aspects-of-googles-mobile-platform) |  |
@@ -106,6 +107,26 @@ Leads by rule: R1 14, R2 844, R3 24, R4 138, R5 44, R6 22, R7 13
 | 2 | R2 | 2026-12-16 | Meta Platforms | [Federal case: Calumet City School District No. 155 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75519756/calumet-city-school-district-no-155-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-16 | Apple | [Federal case: Epic Games, Inc. v. Apple Inc.](https://www.courtlistener.com/docket/17442392/epic-games-inc-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-16 | Apple | [Federal case: Edwards v. Apple, Inc.](https://www.courtlistener.com/docket/69075499/edwards-v-apple-inc/) |  |
+| 2 | R4 | 2026-12-16 | Anthropic, PBC | [TERAWULF INC. (WULF) 8-K filed 2026-12-16 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/0001628280-26-079803-index.htm) |  |
+| 2 | R2 | 2026-12-16 | xAI | [Federal case: Doe I v. X.AI Corp.](https://www.courtlistener.com/docket/75524147/doe-i-v-xai-corp/) |  |
+| 2 | R2 | 2026-12-16 | xAI | [Federal case: Doe 1 v. X.AI Corp.](https://www.courtlistener.com/docket/75522839/doe-1-v-xai-corp/) |  |
+| 2 | R2 | 2026-12-16 | xAI | [Federal case: Jane Doe 1 v. X.AI Corp.](https://www.courtlistener.com/docket/75523546/jane-doe-1-v-xai-corp/) |  |
+| 2 | R2 | 2026-12-16 | xAI | [Federal case: Doe 1 v. X.AI Corp.](https://www.courtlistener.com/docket/75524652/doe-1-v-xai-corp/) |  |
+| 2 | R2 | 2026-12-16 | Microsoft | [Federal case: The Post and Courier, Inc. v. MICROSOFT CORPORATION](https://www.courtlistener.com/docket/75526272/4/) |  |
+| 2 | R2 | 2026-12-16 | Microsoft | [Federal case: Hastings v. Microsoft Corporation](https://www.courtlistener.com/docket/73637071/hastings-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-16 | Microsoft | [Federal case: Vixly AS v. Microsoft Corporation](https://www.courtlistener.com/docket/74842193/vixly-as-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-16 | Alphabet / Google | [Federal case: In re: Google Digital Advertising Antitrust Litigation](https://www.courtlistener.com/docket/60149069/in-re-google-digital-advertising-antitrust-litigation/) |  |
+| 2 | R2 | 2026-12-16 | Amazon / AWS | [Federal case: PERKOWSKI v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/73307166/perkowski-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-16 | Amazon / AWS | [Federal case: Wade v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73105704/wade-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-16 | Amazon / AWS | [Federal case: United States v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73431049/united-states-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-16 | Amazon / AWS | [Federal case: TUNCASLAN v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/75522141/tuncaslan-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-16 | Meta Platforms | [Federal case: C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75525134/c-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-16 | Meta Platforms | [Federal case: South Point Local School District Board of Education v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75523081/south-point-local-school-district-board-of-education-v-meta-platforms/) |  |
+| 2 | R2 | 2026-12-16 | Meta Platforms | [Federal case: Aptakisic-Tripp School District 102 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75525129/aptakisic-tripp-school-district-102-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-16 | Apple | [Federal case: Apple Inc. v. Boomcloud 360, Inc.](https://www.courtlistener.com/docket/73728651/apple-inc-v-boomcloud-360-inc/) |  |
+| 2 | R2 | 2026-12-16 | Apple | [Federal case: Hutchins v. Apple, Inc.](https://www.courtlistener.com/docket/75524956/hutchins-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-16 | Apple | [Federal case: Bing v. Apple, Inc.](https://www.courtlistener.com/docket/72126331/bing-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-16 | Apple | [Federal case: Goetz v. Apple Inc.](https://www.courtlistener.com/docket/74643060/goetz-v-apple-inc/) |  |
 | 2 | R4 | 2026-12-15 | Anthropic, PBC | [Earlens Corp (EARS) S-1/A filed 2026-12-15 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1490171/000119312526496491/0001193125-26-496491-index.htm) |  |
 | 2 | R2 | 2026-12-15 | OpenAI | [Federal case: Alter v. OpenAI Inc.](https://www.courtlistener.com/docket/68024915/alter-v-openai-inc/) |  |
 | 2 | R2 | 2026-12-15 | xAI | [Federal case: Doe 8 v. X. AI Corp.](https://www.courtlistener.com/docket/75517841/doe-8-v-x-ai-corp/) |  |
@@ -297,24 +318,3 @@ Leads by rule: R1 14, R2 844, R3 24, R4 138, R5 44, R6 22, R7 13
 | 2 | R2 | 2026-12-08 | xAI | [Federal case: Doe 4 v. X. AI Corp.](https://www.courtlistener.com/docket/75468596/doe-4-v-x-ai-corp/) |  |
 | 2 | R2 | 2026-12-08 | xAI | [Federal case: Doe 1 v. X. AI Corp.](https://www.courtlistener.com/docket/75468590/doe-1-v-x-ai-corp/) |  |
 | 2 | R2 | 2026-12-08 | xAI | [Federal case: Xay Soumphonh Phasavath](https://www.courtlistener.com/docket/74655332/xay-soumphonh-phasavath/) |  |
-| 2 | R2 | 2026-12-08 | xAI | [Federal case: Doe v. X. AI Corp.](https://www.courtlistener.com/docket/75468588/doe-v-x-ai-corp/) |  |
-| 2 | R2 | 2026-12-08 | xAI | [Federal case: Doe v. X.AI Corp](https://www.courtlistener.com/docket/75468594/doe-v-xai-corp/) |  |
-| 2 | R2 | 2026-12-08 | xAI | [Federal case: Al-Khatahtbeh v. X.AI Corp.](https://www.courtlistener.com/docket/75468578/al-khatahtbeh-v-xai-corp/) |  |
-| 2 | R2 | 2026-12-08 | xAI | [Federal case: Doe 2 v. X. AI Corp.](https://www.courtlistener.com/docket/75468593/doe-2-v-x-ai-corp/) |  |
-| 2 | R2 | 2026-12-08 | Microsoft | [Federal case: Sindermann v. Microsoft Inc.](https://www.courtlistener.com/docket/74650505/sindermann-v-microsoft-inc/) |  |
-| 2 | R2 | 2026-12-08 | Microsoft | [Federal case: Beaulier v. Microsoft Corporation](https://www.courtlistener.com/docket/73061569/beaulier-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-12-08 | Microsoft | [Federal case: Emmerich Newspapers, Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/74915508/emmerich-newspapers-inc-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-12-08 | Alphabet / Google | [Federal case: Google LLC v. Does 1-25](https://www.courtlistener.com/docket/73476270/google-llc-v-does-1-25/) |  |
-| 2 | R2 | 2026-12-08 | Alphabet / Google | [Federal case: Touchstream Technologies, Inc. v. Google LLC](https://www.courtlistener.com/docket/59962217/touchstream-technologies-inc-v-google-llc/) |  |
-| 2 | R2 | 2026-12-08 | Alphabet / Google | [Federal case: Google LLC v. Sonos, Inc.](https://www.courtlistener.com/docket/17242661/google-llc-v-sonos-inc/) |  |
-| 2 | R2 | 2026-12-08 | Alphabet / Google | [Federal case: In re Google Assistant Privacy Litigation](https://www.courtlistener.com/docket/15971537/in-re-google-assistant-privacy-litigation/) |  |
-| 2 | R2 | 2026-12-08 | Alphabet / Google | [Federal case: Courtney v. Google LLC](https://www.courtlistener.com/docket/73155715/courtney-v-google-llc/) |  |
-| 2 | R2 | 2026-12-08 | Amazon / AWS | [Federal case: Jack v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/74754919/jack-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-08 | Amazon / AWS | [Federal case: Mohamed Shaaban v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74690488/mohamed-shaaban-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-08 | Amazon / AWS | [Federal case: Victory v. Amazon.com Inc.](https://www.courtlistener.com/docket/71348072/victory-v-amazoncom-inc/) |  |
-| 2 | R2 | 2026-12-08 | Amazon / AWS | [Federal case: Dalavai v. Amazon.com, Inc.](https://www.courtlistener.com/docket/70869749/dalavai-v-amazoncom-inc/) |  |
-| 2 | R2 | 2026-12-08 | Amazon / AWS | [Federal case: SOW v. AMAZON.COM, INC.](https://www.courtlistener.com/docket/73720624/sow-v-amazoncom-inc/) |  |
-| 2 | R2 | 2026-12-08 | Amazon / AWS | [Federal case: Slone v. Amazon.com Services LLC](https://www.courtlistener.com/docket/72164302/slone-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-08 | Amazon / AWS | [Federal case: Ford v. Amazon.Com Services LLC](https://www.courtlistener.com/docket/74809933/ford-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-08 | Meta Platforms | [Federal case: Concord Public Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75470405/concord-public-schools-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-08 | Meta Platforms | [Federal case: Rudd v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75458844/rudd-v-meta-platforms-inc-formerly-known-as-facebook-inc/) |  |

@@ -14,14 +14,34 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (1105)
+## Records first seen in the last 30 days (1125)
 
-By kind: court-record 754, regulatory-filing 157, regulator-statement 141, lobbying-disclosure 24, regulator-notice 23, oversight-report 6
+By kind: court-record 769, regulatory-filing 159, regulator-statement 143, lobbying-disclosure 25, regulator-notice 23, oversight-report 6
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-16 | U.S. Securities and Exchange Commission (EDGAR) | [Broadcom Inc. filed 10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm) | Broadcom |  |
+| 2026-12-16 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [StoneBridge Acquisition II Corp (APAC, APACR, APACU) 8-K filed 2026-12-16 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2043630/000143774926040058/0001437749-26-040058-index.htm) |  |  |
+| 2026-12-16 | U.S. Federal Trade Commission | [Statements on the Closing of the FTC’s Investigation of Sysco’s Proposed Acquisition of Restaurant Depot](https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot) |  |  |
+| 2026-12-16 | U.S. Federal Trade Commission | [Statements on the Closing of the FTC’s Investigation of Sysco’s Proposed Acquisition of Restaurant Depot](https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot) |  |  |
+| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: The Post and Courier, Inc. v. MICROSOFT CORPORATION](https://www.courtlistener.com/docket/75526272/4/) | Microsoft |  |
+| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Hastings v. Microsoft Corporation](https://www.courtlistener.com/docket/73637071/hastings-v-microsoft-corporation/) | Microsoft |  |
+| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Vixly AS v. Microsoft Corporation](https://www.courtlistener.com/docket/74842193/vixly-as-v-microsoft-corporation/) | Microsoft |  |
+| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: In re: Google Digital Advertising Antitrust Litigation](https://www.courtlistener.com/docket/60149069/in-re-google-digital-advertising-antitrust-litigation/) | Alphabet / Google |  |
+| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: PERKOWSKI v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/73307166/perkowski-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wade v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73105704/wade-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73431049/united-states-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: TUNCASLAN v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/75522141/tuncaslan-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75525134/c-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: South Point Local School District Board of Education v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75523081/south-point-local-school-district-board-of-education-v-meta-platforms/) | Meta Platforms |  |
+| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Aptakisic-Tripp School District 102 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75525129/aptakisic-tripp-school-district-102-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Apple Inc. v. Boomcloud 360, Inc.](https://www.courtlistener.com/docket/73728651/apple-inc-v-boomcloud-360-inc/) | Apple |  |
+| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Hutchins v. Apple, Inc.](https://www.courtlistener.com/docket/75524956/hutchins-v-apple-inc/) | Apple |  |
+| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Bing v. Apple, Inc.](https://www.courtlistener.com/docket/72126331/bing-v-apple-inc/) | Apple |  |
+| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Goetz v. Apple Inc.](https://www.courtlistener.com/docket/74643060/goetz-v-apple-inc/) | Apple |  |
+| 2026-12-16 | U.S. Lobbying Disclosure Act filings (LDA.gov) | [Lobbying: ORACLE CORPORATION — 4th Quarter - Amendment 2022, registrant ORACLE CORPORATION, reported $2,620,000](https://lda.gov/filings/public/filing/1967876d-f989-419d-8d52-8cf214e6c616/print/) | Oracle |  |
 | 2026-12-16 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [AppLovin Corp (APP) 8-K filed 2026-12-16 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm) |  |  |
 | 2026-12-16 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Criteo S.A. (CRTO) 8-K filed 2026-12-16 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm) |  |  |
 | 2026-12-16 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Reservoir Media, Inc. (RSVR) 8-K filed 2026-12-16 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/0001104659-26-137629-index.htm) |  |  |
@@ -202,27 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mullen Industries LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/73451811/mullen-industries-llc-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: A. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75495376/a-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Meta Platforms, Inc. v. Rawtani](https://www.courtlistener.com/docket/74905253/meta-platforms-inc-v-rawtani/) | Meta Platforms |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe D.S. v. Apple Inc.](https://www.courtlistener.com/docket/75495539/doe-ds-v-apple-inc/) | Apple |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Liu v. Apple Inc](https://www.courtlistener.com/docket/72116901/liu-v-apple-inc/) | Apple |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Cavalier v. Apple Inc.](https://www.courtlistener.com/docket/69564586/cavalier-v-apple-inc/) | Apple |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Lee v. Apple, Inc.](https://www.courtlistener.com/docket/75171071/lee-v-apple-inc/) | Apple |  |
-| 2026-12-10 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/10/2026-25066/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |
-| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [NVIDIA CORP filed 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm) | NVIDIA |  |
-| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [NVIDIA CORP filed 8-K (Item 5.02: Departure or appointment of directors or officers)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm) | NVIDIA |  |
-| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [Broadcom Inc. filed 8-K (Item 2.02; Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm) | Broadcom |  |
-| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [MICROSOFT CORP filed 8-K (Item 5.07)](https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm) | Microsoft |  |
-| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [VISA INC. filed DEF 14A](https://www.sec.gov/Archives/edgar/data/1403161/000130817926000453/v-20261209.htm) | Visa |  |
-| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR) | [AT&T INC. filed 8-K (Item 5.02: Departure or appointment of directors or officers; Item 9.01)](https://www.sec.gov/Archives/edgar/data/732717/000119312526492125/d94739d8k.htm) | AT&T |  |
-| 2026-12-09 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [NU SKIN ENTERPRISES, INC. (NUS) 8-K filed 2026-12-09 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1021561/000114036126047532/0001140361-26-047532-index.htm) |  |  |
-| 2026-12-09 | U.S. Federal Trade Commission | [FTC Order Will Help Preserve Competition in Markets for Retina Specialists](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-will-help-preserve-competition-markets-retina-specialists) |  |  |
-| 2026-12-09 | U.S. Federal Trade Commission | [FTC Order Will Help Preserve Competition in Markets for Retina Specialists](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-will-help-preserve-competition-markets-retina-specialists) |  |  |
-| 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Hernandez v. OpenAI](https://www.courtlistener.com/docket/75482973/hernandez-v-openai/) | OpenAI |  |
-| 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Williams v. Anthropic PBC](https://www.courtlistener.com/docket/72332688/williams-v-anthropic-pbc/) | Anthropic, PBC |  |
-| 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Komor v. NVIDIA Corporation](https://www.courtlistener.com/docket/75484181/komor-v-nvidia-corporation/) | NVIDIA |  |
-| 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Schwab v. Microsoft Corporation](https://www.courtlistener.com/docket/73710101/schwab-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Johnson v. Microsoft Corporation](https://www.courtlistener.com/docket/73506908/johnson-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-09 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: HEADWATER RESEARCH LLC v. Google LLC](https://www.courtlistener.com/docket/73614532/headwater-research-llc-v-google-llc/) | Alphabet / Google |  |
 
-_905 older rows omitted here; all are in `ledger/`._
+_925 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
