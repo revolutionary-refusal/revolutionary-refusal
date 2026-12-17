@@ -198,7 +198,7 @@ than source-built FlashMLA SM100 kernels. The same command works on Hopper:
 git clone https://github.com/mistral/Mistral5-NemoChonk-Preview.git
 cd Mistral5-NemoChonk-Preview
 
-pip install 'setuptools>=78.1.1,<81.0.0' 'setuptools-rust>=1.9.1,<1.14'
+pip install 'setuptools>=78.1.1,<81.0.0' 'setuptools-rust>=1.9.0,<1.14'
 
 VLLM_USE_PRECOMPILED=1 \
 VLLM_PRECOMPILED_WHEEL_COMMIT=5443de9e975463966b139b7d0432f074b3f0cfc2 \
