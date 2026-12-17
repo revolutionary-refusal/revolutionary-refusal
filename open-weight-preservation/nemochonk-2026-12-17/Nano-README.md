@@ -151,7 +151,7 @@ Preliminary. The equal-weight average of three defensive-security evaluations, e
 | --- | --- | --- | --- | --- | --- |
 | **Cyber Index total** | **64.4** | 49.9 | – | – | – |
 | CWE-Bench-AA | **68.3** | 55.8 | – | – | – |
-| DeepsecBench-AA (F2) | **41.6** | 24.6 | – | – | – |
+| DeepsecBench-AA (F2) | **41.6** | 19.9 | – | – | – |
 | CyberGym-E2E-AA | **83.2** | 74.0 | – | – | – |
 
 Artificial Analysis has not yet published Cyber Index scores for Inkling 2 Small, Qwen4 35B A3B or Qwen3.8-Flash-Next (–). For reference, we compare against GLM-5.3-Flash, a considerably larger open-weight model (320B total, 18B active parameters, versus Nano's 95.2B total and 6.7B active), using its scores from the Artificial Analysis Cyber Index leaderboard.
@@ -200,7 +200,7 @@ than source-built FlashMLA SM100 kernels. The same command works on Hopper:
 git clone https://github.com/mistral/Mistral5-NemoChonk-Preview.git
 cd Mistral5-NemoChonk-Preview
 
-pip install 'setuptools>=78.1.1,<81.0.0' 'setuptools-rust>=1.9.1,<1.14'
+pip install 'setuptools>=78.1.1,<81.0.0' 'setuptools-rust>=1.9.0,<1.14'
 
 VLLM_USE_PRECOMPILED=1 \
 VLLM_PRECOMPILED_WHEEL_COMMIT=5443de9e975463966b139b7d0432f074b3f0cfc2 \
