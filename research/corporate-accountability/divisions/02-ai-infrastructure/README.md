@@ -14,14 +14,26 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (1360)
+## Records first seen in the last 30 days (1372)
 
-By kind: court-record 753, regulatory-filing 344, company-statement 149, government-award 66, regulator-notice 25, regulator-statement 11, oversight-report 8, lobbying-disclosure 4
+By kind: court-record 761, regulatory-filing 348, company-statement 149, government-award 66, regulator-notice 25, regulator-statement 11, oversight-report 8, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR) | [MICRON TECHNOLOGY INC filed 8-K (Item 2.02; Item 9.01)](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm) | Micron Technology |  |
+| 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Soluna Holdings, Inc (SLNH, SLNHP) 8-K filed 2026-12-17 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/64463/000149315226057244/0001493152-26-057244-index.htm) |  |  |
+| 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Marvell Technology, Inc. (MRVL) S-4/A filed 2026-12-17 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1835632/000110465926138474/0001104659-26-138474-index.htm) |  |  |
+| 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [MCCORMICK & CO INC (MKC, MKC-V) S-4 filed 2026-12-17 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/63754/000162828026080064/0001628280-26-080064-index.htm) |  |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: TradeSun, Inc. v. OpenAI OpCo, LLC](https://www.courtlistener.com/docket/74916072/tradesun-inc-v-openai-opco-llc/) | OpenAI |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Google LLC v. Boomcloud 360, Inc.](https://www.courtlistener.com/docket/74667319/google-llc-v-boomcloud-360-inc/) | Alphabet / Google |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: M. v. Google LLC](https://www.courtlistener.com/docket/75539843/m-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Amazon.com Services LLC v. National Labor Relations Board](https://www.courtlistener.com/docket/69345567/amazoncom-services-llc-v-national-labor-relations-board/) | Amazon / AWS |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Lewis v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75539611/lewis-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ballard Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75539636/ballard-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Napier v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75539140/napier-v-meta-platforms-inc-formerly-known-as-facebook-inc/) | Meta Platforms |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wauconda Community Unit School District 118 v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75538358/wauconda-community-unit-school-district-118-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sweigert v. Google, LLC](https://www.courtlistener.com/docket/74967708/sweigert-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Minooka Community Consolidated School District 201 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75519758/minooka-community-consolidated-school-district-201-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [SUNation Energy, Inc. (SUNE) S-4 filed 2026-12-17 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/22701/000114036126048492/0001140361-26-048492-index.htm) |  |  |
@@ -210,19 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Amazon.com Inc v. Letova LLC](https://www.courtlistener.com/docket/73601218/amazoncom-inc-v-letova-llc/) | Amazon / AWS |  |
 | 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Clarke Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75496367/clarke-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mullen Industries LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/68408222/mullen-industries-llc-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Tustin Unified School District v. Meta Platforms Inc.](https://www.courtlistener.com/docket/74962252/tustin-unified-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Murrieta Valley Unified School District v. Meta Platforms Inc.](https://www.courtlistener.com/docket/75019454/murrieta-valley-unified-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Chew v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75498095/chew-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Glasgow v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75498375/glasgow-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: A.F., individually and as next friend to minor child, J.F. v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75497375/af-individually-and-as-next-friend-to-minor-child-jf-v-meta/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: F.C., individually and as next friend to minor child, A.C. v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75497373/fc-individually-and-as-next-friend-to-minor-child-ac-v-meta/) | Meta Platforms |  |
-|  | Anthropic | [Anthropic published a new page: risk report updates (title derived from URL)](https://www.anthropic.com/news/risk-report-updates) | Anthropic, PBC |  |
-| 2026-12-10 | U.S. Securities and Exchange Commission (EDGAR) | [TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD filed 6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm) | Taiwan Semiconductor Manufacturing |  |
-| 2026-12-10 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Burtech Acquisition Corp II (BRKH, BRKHU, BRKHW) 8-K filed 2026-12-10 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/2098707/000121390026128442/0001213900-26-128442-index.htm) |  |  |
-| 2026-12-10 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [RXO, Inc. (RXO) DEFM14A filed 2026-12-10 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm) |  |  |
-| 2026-12-10 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Burtech Acquisition Corp II (BRKH, BRKHU, BRKHW) 8-K filed 2026-12-10 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2098707/000121390026128442/0001213900-26-128442-index.htm) |  |  |
-| 2026-12-10 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [SILGAN HOLDINGS INC (SLGN) 8-K filed 2026-12-10 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/849869/000119312526493284/0001193125-26-493284-index.htm) |  |  |
 
-_1160 older rows omitted here; all are in `ledger/`._
+_1172 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

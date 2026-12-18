@@ -14,14 +14,30 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (1157)
+## Records first seen in the last 30 days (1173)
 
-By kind: court-record 795, regulatory-filing 160, regulator-statement 144, regulator-notice 26, lobbying-disclosure 25, oversight-report 7
+By kind: court-record 804, regulatory-filing 164, regulator-statement 147, regulator-notice 26, lobbying-disclosure 25, oversight-report 7
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR) | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926138573/tm2627455d16_425.htm) | NextEra Energy |  |
+| 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR) | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926138570/tm2627455d17_425.htm) | NextEra Energy |  |
+| 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Marvell Technology, Inc. (MRVL) S-4/A filed 2026-12-17 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1835632/000110465926138474/0001104659-26-138474-index.htm) |  |  |
+| 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [MCCORMICK & CO INC (MKC, MKC-V) S-4 filed 2026-12-17 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/63754/000162828026080064/0001628280-26-080064-index.htm) |  |  |
+| 2026-12-17 | U.S. Department of Justice | [Justice Department and Federal Trade Commission Issue Joint Statement on the HSR Reportability of Reverse Acquihires](https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability) |  |  |
+| 2026-12-17 | U.S. Federal Trade Commission | [FTC, DOJ Issue Antitrust Policy Statement on ‘Reverse Acquihires’](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires) |  |  |
+| 2026-12-17 | U.S. Federal Trade Commission | [FTC, DOJ Issue Antitrust Policy Statement on ‘Reverse Acquihires’](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires) |  |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: TradeSun, Inc. v. OpenAI OpCo, LLC](https://www.courtlistener.com/docket/74916072/tradesun-inc-v-openai-opco-llc/) | OpenAI |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Google LLC v. Boomcloud 360, Inc.](https://www.courtlistener.com/docket/74667319/google-llc-v-boomcloud-360-inc/) | Alphabet / Google |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: M. v. Google LLC](https://www.courtlistener.com/docket/75539843/m-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Amazon.com Services LLC v. National Labor Relations Board](https://www.courtlistener.com/docket/69345567/amazoncom-services-llc-v-national-labor-relations-board/) | Amazon / AWS |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Lewis v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75539611/lewis-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ballard Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75539636/ballard-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Napier v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75539140/napier-v-meta-platforms-inc-formerly-known-as-facebook-inc/) | Meta Platforms |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wauconda Community Unit School District 118 v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75538358/wauconda-community-unit-school-district-118-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Arnold v. Apple Inc](https://www.courtlistener.com/docket/75101081/arnold-v-apple-inc/) | Apple |  |
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sweigert v. Google, LLC](https://www.courtlistener.com/docket/74967708/sweigert-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Minooka Community Consolidated School District 201 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75519758/minooka-community-consolidated-school-district-201-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [SUNation Energy, Inc. (SUNE) S-4 filed 2026-12-17 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/22701/000114036126048492/0001140361-26-048492-index.htm) |  |  |
@@ -206,23 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-11 | UK Competition and Markets Authority (GOV.UK) | [Road fuel monitoring and enforcement](https://www.gov.uk/government/collections/road-fuel-monitoring-and-enforcement) |  |  |
 | 2026-12-11 | UK Competition and Markets Authority (GOV.UK) | [Road fuel annual monitoring report: December 2026](https://www.gov.uk/government/publications/road-fuel-annual-monitoring-report-december-2026) |  |  |
 | 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Anthropic, PBC v. United States Department of War, et al.](https://www.courtlistener.com/docket/75052464/anthropic-pbc-v-united-states-department-of-war-et-al/) | Anthropic, PBC |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Arslani v. Microsoft Corporation](https://www.courtlistener.com/docket/72509053/arslani-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Emmerich Newspapers, Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/75500386/emmerich-newspapers-inc-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Moussa v. Microsoft Corporation](https://www.courtlistener.com/docket/73306520/moussa-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: H. v. Google LLC](https://www.courtlistener.com/docket/73548486/h-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Duffy v. Amazon.com.ca, Inc.](https://www.courtlistener.com/docket/68458844/duffy-v-amazoncomca-inc/) | Amazon / AWS |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Genia v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75499147/genia-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Amazon.com Inc v. Letova LLC](https://www.courtlistener.com/docket/73601218/amazoncom-inc-v-letova-llc/) | Amazon / AWS |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Clarke Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75496367/clarke-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mullen Industries LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/68408222/mullen-industries-llc-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Tustin Unified School District v. Meta Platforms Inc.](https://www.courtlistener.com/docket/74962252/tustin-unified-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Murrieta Valley Unified School District v. Meta Platforms Inc.](https://www.courtlistener.com/docket/75019454/murrieta-valley-unified-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Chew v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75498095/chew-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Glasgow v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75498375/glasgow-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: A.F., individually and as next friend to minor child, J.F. v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75497375/af-individually-and-as-next-friend-to-minor-child-jf-v-meta/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: F.C., individually and as next friend to minor child, A.C. v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75497373/fc-individually-and-as-next-friend-to-minor-child-ac-v-meta/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Apple Inc. v. Ramacciotti](https://www.courtlistener.com/docket/70833801/apple-inc-v-ramacciotti/) | Apple |  |
 
-_957 older rows omitted here; all are in `ledger/`._
+_973 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

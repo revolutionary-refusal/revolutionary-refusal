@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-17T19:45:21+00:00 UTC / 2026-12-17 21:45 Asia/Jerusalem.
+Generated 2026-12-18T00:37:48+00:00 UTC / 2026-12-18 02:37 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,13 +14,15 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 15, R2 892, R3 24, R4 139, R5 44, R6 25, R7 13
+Leads by rule: R1 15, R2 901, R3 26, R4 139, R5 44, R6 25, R7 13
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
 | 5 | R1 | 2026-12-16 | Alphabet / Google | [FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law) | complaint-or-charge (allegation) |
 | 5 | R1 | 2026-12-08 | NVIDIA | [Three Defendants Charged In Superseding Indictment With Conspiring To Divert U.S. Technology To China](https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) | complaint-or-charge (allegation) |
 | 5 | R1 | 2026-12-08 | NVIDIA | [Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) | complaint-or-charge (allegation) |
+| 3 | R3 | 2026-12-17 | NextEra Energy | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926138573/tm2627455d16_425.htm) |  |
+| 3 | R3 | 2026-12-17 | NextEra Energy | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926138570/tm2627455d17_425.htm) |  |
 | 3 | R1 | 2026-12-15 | Alphabet / Google | [Commitments made in respect of aspects of Google’s mobile platform](https://www.gov.uk/find-digital-markets-measures/commitments-made-in-respect-of-aspects-of-googles-mobile-platform) |  |
 | 3 | R1 | 2026-12-15 | Alphabet / Google | [Google’s app certainty commitments update](https://www.gov.uk/government/publications/googles-app-certainty-commitments-update) |  |
 | 3 | R1 | 2026-12-15 | Goldman Sachs | [Former Goldman Sachs Banker Sentenced in Scheme to Bribe Ghanaian Officials](https://www.justice.gov/opa/pr/former-goldman-sachs-banker-sentenced-scheme-bribe-ghanaian-officials) |  |
@@ -102,6 +104,15 @@ Leads by rule: R1 15, R2 892, R3 24, R4 139, R5 44, R6 25, R7 13
 | 2 | R2 | 2026-12-17 | Apple | [Federal case: Mobility IP Holdings, Inc. v. Apple Inc.](https://www.courtlistener.com/docket/72364189/mobility-ip-holdings-inc-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-17 | Alphabet / Google | [Federal case: Sweigert v. Google, LLC](https://www.courtlistener.com/docket/74967708/sweigert-v-google-llc/) |  |
 | 2 | R2 | 2026-12-17 | Meta Platforms | [Federal case: Minooka Community Consolidated School District 201 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75519758/minooka-community-consolidated-school-district-201-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-17 | OpenAI | [Federal case: TradeSun, Inc. v. OpenAI OpCo, LLC](https://www.courtlistener.com/docket/74916072/tradesun-inc-v-openai-opco-llc/) |  |
+| 2 | R2 | 2026-12-17 | Alphabet / Google | [Federal case: Google LLC v. Boomcloud 360, Inc.](https://www.courtlistener.com/docket/74667319/google-llc-v-boomcloud-360-inc/) |  |
+| 2 | R2 | 2026-12-17 | Alphabet / Google | [Federal case: M. v. Google LLC](https://www.courtlistener.com/docket/75539843/m-v-google-llc/) |  |
+| 2 | R2 | 2026-12-17 | Amazon / AWS | [Federal case: Amazon.com Services LLC v. National Labor Relations Board](https://www.courtlistener.com/docket/69345567/amazoncom-services-llc-v-national-labor-relations-board/) |  |
+| 2 | R2 | 2026-12-17 | Meta Platforms | [Federal case: Lewis v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75539611/lewis-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-17 | Meta Platforms | [Federal case: Ballard Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75539636/ballard-community-school-district-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-17 | Meta Platforms | [Federal case: Napier v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75539140/napier-v-meta-platforms-inc-formerly-known-as-facebook-inc/) |  |
+| 2 | R2 | 2026-12-17 | Meta Platforms | [Federal case: Wauconda Community Unit School District 118 v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75538358/wauconda-community-unit-school-district-118-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-17 | Apple | [Federal case: Arnold v. Apple Inc](https://www.courtlistener.com/docket/75101081/arnold-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-16 | OpenAI | [Federal case: State of Rhode Island v. OpenAI Foundation](https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/) |  |
 | 2 | R2 | 2026-12-16 | Microsoft | [Federal case: Massachusetts Institute of Technology v. Microsoft Corporation](https://www.courtlistener.com/docket/73350655/massachusetts-institute-of-technology-v-microsoft-corporation/) |  |
 | 2 | R2 | 2026-12-16 | Alphabet / Google | [Federal case: SoundClear Technologies LLC v. Google LLC](https://www.courtlistener.com/docket/73518644/soundclear-technologies-llc-v-google-llc/) |  |
@@ -307,14 +318,3 @@ Leads by rule: R1 15, R2 892, R3 24, R4 139, R5 44, R6 25, R7 13
 | 2 | R2 | 2026-12-09 | Apple | [Federal case: BG Doe 1 v. Apple, Inc.](https://www.courtlistener.com/docket/74817051/bg-doe-1-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-09 | Apple | [Federal case: Tabandeh v. Apple Inc](https://www.courtlistener.com/docket/75392581/tabandeh-v-apple-inc/) |  |
 | 2 | R4 | 2026-12-09 | NVIDIA, OpenAI | [NVIDIA CORP (NVDA) 10-Q filed 2026-12-09 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm) |  |
-| 2 | R4 | 2026-12-09 | CoreWeave, OpenAI | [CoreWeave, Inc. (CRWV) 8-K filed 2026-12-09 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/0001769628-26-000490-index.htm) |  |
-| 2 | R2 | 2026-12-09 | OpenAI | [Federal case: Hernandez v. OpenAI](https://www.courtlistener.com/docket/75482973/hernandez-v-openai/) |  |
-| 2 | R2 | 2026-12-09 | Anthropic, PBC | [Federal case: Williams v. Anthropic PBC](https://www.courtlistener.com/docket/72332688/williams-v-anthropic-pbc/) |  |
-| 2 | R2 | 2026-12-09 | NVIDIA | [Federal case: Komor v. NVIDIA Corporation](https://www.courtlistener.com/docket/75484181/komor-v-nvidia-corporation/) |  |
-| 2 | R2 | 2026-12-09 | Microsoft | [Federal case: Schwab v. Microsoft Corporation](https://www.courtlistener.com/docket/73710101/schwab-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-12-09 | Microsoft | [Federal case: Johnson v. Microsoft Corporation](https://www.courtlistener.com/docket/73506908/johnson-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-12-09 | Alphabet / Google | [Federal case: HEADWATER RESEARCH LLC v. Google LLC](https://www.courtlistener.com/docket/73614532/headwater-research-llc-v-google-llc/) |  |
-| 2 | R2 | 2026-12-09 | Alphabet / Google | [Federal case: Parus Holdings Inc. v. Google, LLC](https://www.courtlistener.com/docket/66629004/parus-holdings-inc-v-google-llc/) |  |
-| 2 | R2 | 2026-12-09 | Alphabet / Google | [Federal case: Davisson v. Google LLC](https://www.courtlistener.com/docket/75038506/davisson-v-google-llc/) |  |
-| 2 | R2 | 2026-12-09 | Amazon / AWS | [Federal case: Navia Marie Hernandez v. Amazon.com Services LLC](https://www.courtlistener.com/docket/72165699/navia-marie-hernandez-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-09 | Amazon / AWS | [Federal case: Damian De Los Santos v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75248926/damian-de-los-santos-v-amazoncom-services-llc/) |  |
