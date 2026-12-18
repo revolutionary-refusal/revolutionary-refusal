@@ -14,14 +14,18 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (1372)
+## Records first seen in the last 30 days (1377)
 
-By kind: court-record 761, regulatory-filing 348, company-statement 149, government-award 66, regulator-notice 25, regulator-statement 11, oversight-report 8, lobbying-disclosure 4
+By kind: court-record 764, regulatory-filing 349, company-statement 149, government-award 67, regulator-notice 25, regulator-statement 11, oversight-report 8, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-18 | U.S. Securities and Exchange Commission (EDGAR) | [MICRON TECHNOLOGY INC filed 10-Q](https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm) | Micron Technology |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Gharavi v. Google LLC](https://www.courtlistener.com/docket/73373509/gharavi-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: ARMSTRONG v. AMAZON.COM SERVICES, LLC](https://www.courtlistener.com/docket/73597608/armstrong-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Tri-Center Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75541773/tri-center-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR) | [MICRON TECHNOLOGY INC filed 8-K (Item 2.02; Item 9.01)](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm) | Micron Technology |  |
 | 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Soluna Holdings, Inc (SLNH, SLNHP) 8-K filed 2026-12-17 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/64463/000149315226057244/0001493152-26-057244-index.htm) |  |  |
 | 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Marvell Technology, Inc. (MRVL) S-4/A filed 2026-12-17 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1835632/000110465926138474/0001104659-26-138474-index.htm) |  |  |
@@ -218,11 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Moussa v. Microsoft Corporation](https://www.courtlistener.com/docket/73306520/moussa-v-microsoft-corporation/) | Microsoft |  |
 | 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: H. v. Google LLC](https://www.courtlistener.com/docket/73548486/h-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Duffy v. Amazon.com.ca, Inc.](https://www.courtlistener.com/docket/68458844/duffy-v-amazoncomca-inc/) | Amazon / AWS |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Genia v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75499147/genia-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Amazon.com Inc v. Letova LLC](https://www.courtlistener.com/docket/73601218/amazoncom-inc-v-letova-llc/) | Amazon / AWS |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Clarke Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75496367/clarke-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mullen Industries LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/68408222/mullen-industries-llc-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_1172 older rows omitted here; all are in `ledger/`._
+_1177 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-18T00:37:48+00:00 UTC / 2026-12-18 02:37 Asia/Jerusalem.
+Generated 2026-12-18T12:50:14+00:00 UTC / 2026-12-18 14:50 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 15, R2 901, R3 26, R4 139, R5 44, R6 25, R7 13
+Leads by rule: R1 15, R2 904, R3 26, R4 139, R5 45, R6 25, R7 14
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -113,6 +113,9 @@ Leads by rule: R1 15, R2 901, R3 26, R4 139, R5 44, R6 25, R7 13
 | 2 | R2 | 2026-12-17 | Meta Platforms | [Federal case: Napier v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75539140/napier-v-meta-platforms-inc-formerly-known-as-facebook-inc/) |  |
 | 2 | R2 | 2026-12-17 | Meta Platforms | [Federal case: Wauconda Community Unit School District 118 v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75538358/wauconda-community-unit-school-district-118-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-17 | Apple | [Federal case: Arnold v. Apple Inc](https://www.courtlistener.com/docket/75101081/arnold-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-17 | Alphabet / Google | [Federal case: Gharavi v. Google LLC](https://www.courtlistener.com/docket/73373509/gharavi-v-google-llc/) |  |
+| 2 | R2 | 2026-12-17 | Amazon / AWS | [Federal case: ARMSTRONG v. AMAZON.COM SERVICES, LLC](https://www.courtlistener.com/docket/73597608/armstrong-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-17 | Meta Platforms | [Federal case: Tri-Center Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75541773/tri-center-community-school-district-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-16 | OpenAI | [Federal case: State of Rhode Island v. OpenAI Foundation](https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/) |  |
 | 2 | R2 | 2026-12-16 | Microsoft | [Federal case: Massachusetts Institute of Technology v. Microsoft Corporation](https://www.courtlistener.com/docket/73350655/massachusetts-institute-of-technology-v-microsoft-corporation/) |  |
 | 2 | R2 | 2026-12-16 | Alphabet / Google | [Federal case: SoundClear Technologies LLC v. Google LLC](https://www.courtlistener.com/docket/73518644/soundclear-technologies-llc-v-google-llc/) |  |
@@ -315,6 +318,3 @@ Leads by rule: R1 15, R2 901, R3 26, R4 139, R5 44, R6 25, R7 13
 | 2 | R2 | 2026-12-09 | Apple | [Federal case: Rally AG LLC v. Apple, Inc.](https://www.courtlistener.com/docket/67859273/rally-ag-llc-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-09 | Apple | [Federal case: Champagnie v. Apple Inc](https://www.courtlistener.com/docket/75279972/champagnie-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-09 | Apple | [Federal case: HEWITT v. APPLE INC.](https://www.courtlistener.com/docket/72248090/hewitt-v-apple-inc/) |  |
-| 2 | R2 | 2026-12-09 | Apple | [Federal case: BG Doe 1 v. Apple, Inc.](https://www.courtlistener.com/docket/74817051/bg-doe-1-v-apple-inc/) |  |
-| 2 | R2 | 2026-12-09 | Apple | [Federal case: Tabandeh v. Apple Inc](https://www.courtlistener.com/docket/75392581/tabandeh-v-apple-inc/) |  |
-| 2 | R4 | 2026-12-09 | NVIDIA, OpenAI | [NVIDIA CORP (NVDA) 10-Q filed 2026-12-09 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm) |  |

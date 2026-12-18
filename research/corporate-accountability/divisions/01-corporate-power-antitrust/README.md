@@ -14,14 +14,21 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (1173)
+## Records first seen in the last 30 days (1180)
 
-By kind: court-record 804, regulatory-filing 164, regulator-statement 147, regulator-notice 26, lobbying-disclosure 25, oversight-report 7
+By kind: court-record 807, regulatory-filing 164, regulator-statement 151, regulator-notice 26, lobbying-disclosure 25, oversight-report 7
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-18 | UK Competition and Markets Authority (GOV.UK) | [CMA Growth and Investment Council](https://www.gov.uk/government/collections/cma-growth-and-investment-council-meeting-minutes) |  |  |
+| 2026-12-18 | UK Competition and Markets Authority (GOV.UK) | [CMA Growth and Investment Council meeting notes: 10 November 2026](https://www.gov.uk/government/publications/cma-growth-and-investment-council-meeting-notes-10-november-2026) |  |  |
+| 2026-12-18 | UK Competition and Markets Authority (GOV.UK) | [CMA provisionally finds 13 businesses involved in illegal construction cartel](https://www.gov.uk/government/news/cma-provisionally-finds-13-businesses-involved-in-illegal-construction-cartel) |  |  |
+| 2026-12-18 | UK Competition and Markets Authority (GOV.UK) | [Suspected anti-competitive conduct in relation to the supply of roofing and other construction services](https://www.gov.uk/cma-cases/suspected-anti-competitive-conduct-in-relation-to-the-supply-of-roofing-and-other-construction-services) |  |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Gharavi v. Google LLC](https://www.courtlistener.com/docket/73373509/gharavi-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: ARMSTRONG v. AMAZON.COM SERVICES, LLC](https://www.courtlistener.com/docket/73597608/armstrong-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Tri-Center Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75541773/tri-center-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR) | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926138573/tm2627455d16_425.htm) | NextEra Energy |  |
 | 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR) | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926138570/tm2627455d17_425.htm) | NextEra Energy |  |
 | 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Marvell Technology, Inc. (MRVL) S-4/A filed 2026-12-17 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1835632/000110465926138474/0001104659-26-138474-index.htm) |  |  |
@@ -215,14 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ramirez v. Apple, Inc.](https://www.courtlistener.com/docket/73671732/ramirez-v-apple-inc/) | Apple |  |
 | 2026-12-11 | U.S. Securities and Exchange Commission (EDGAR) | [Cigna Group filed 8-K (Item 7.01: Regulation FD disclosure)](https://www.sec.gov/Archives/edgar/data/1739940/000114036126047735/ci-20261211.htm) | Cigna Group |  |
 | 2026-12-11 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Artiva Biotherapeutics, Inc. (ARTV) 8-K filed 2026-12-11 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1817241/000119312526493831/0001193125-26-493831-index.htm) |  |  |
-| 2026-12-11 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Newbury Street II Acquisition Corp (NTWO, NTWOU, NTWOW) S-4/A filed 2026-12-11 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2028027/000118518526005986/0001185185-26-005986-index.htm) |  |  |
-| 2026-12-11 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Wintergreen Acquisition Corp. (WTG, WTGUR, WTGUU) S-4/A filed 2026-12-11 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2053927/000182912626013379/0001829126-26-013379-index.htm) |  |  |
-| 2026-12-11 | UK Competition and Markets Authority (GOV.UK) | [Postcode lottery at the pump costing some drivers hundreds a year](https://www.gov.uk/government/news/postcode-lottery-at-the-pump-costing-some-drivers-hundreds-a-year) |  |  |
-| 2026-12-11 | UK Competition and Markets Authority (GOV.UK) | [CMA response to economic impacts of the conflict in the Middle East](https://www.gov.uk/government/collections/cma-response-to-economic-impacts-of-the-conflict-in-the-middle-east) |  |  |
-| 2026-12-11 | UK Competition and Markets Authority (GOV.UK) | [Road fuel monitoring and enforcement](https://www.gov.uk/government/collections/road-fuel-monitoring-and-enforcement) |  |  |
-| 2026-12-11 | UK Competition and Markets Authority (GOV.UK) | [Road fuel annual monitoring report: December 2026](https://www.gov.uk/government/publications/road-fuel-annual-monitoring-report-december-2026) |  |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Anthropic, PBC v. United States Department of War, et al.](https://www.courtlistener.com/docket/75052464/anthropic-pbc-v-united-states-department-of-war-et-al/) | Anthropic, PBC |  |
 
-_973 older rows omitted here; all are in `ledger/`._
+_980 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
