@@ -112,3 +112,22 @@ Sources:
 - https://www.fec.gov/data/committee/C00799031/
 - https://www.fec.gov/data/committee/C00797670/
 - https://www.fec.gov/data/committee/C00853861/
+
+
+## 2026-12-17 — CUFI donor lead and UDP reporting checkpoint
+
+No new verified CUFI-specific transfer. UNVERIFIED lead: Shillman Foundation EIN 04-3511089 FY2025 990-PF filed 2026-06-26, IRS object 202601779349101100 per ProPublica index. SpecStream and philanthropy.org extracts name Christians United for Israel as $265,000 recipient, while Cause IQ attributes same amount to Christians United for Israel Action Fund EIN 46-1868892. Do not count as two grants, assume exact recipient, infer political use or assert a tax violation. Source filing full-text wrapper loads but actual schedules/XML inaccessible. Obtain grant schedule and recipient identity, purpose and any grant restrictions/expenditure responsibility; compare recipient return when available. Preserve existing separate Christian Healthcare Ministries $40k lead. CUFI 2024 return object 202542479349301604 unchanged; direct IRS PDF and ProPublica PDF unsuccessful. No new lobbying report verified; House engrossed H.R.3307 text retrieved, no new appropriation or named award established. USAspending BIRD targeted search returned no verified transaction; not evidence of zero awards.
+
+UDP/AIPAC PAC/GLCF FEC summaries rechecked through 2026-11-23; UDP closing $43,463,289.86, GLCF $254,528.88, AIPAC PAC aggregates unchanged. UDP cycle cash $28,802,895.10 + $113,921,036.63 - $99,260,641.87 = $43,463,289.86. New secondary index WhereTheyStand lists post-general filing date Dec 3, pre-general Oct 22; not independent primary proof of report receipt or completeness. FEC filtered filing page inaccessible; no October/November notices, reversals, original post-general transaction report or $12m GLCF attribution resolved. No verified donor-direction evidence, no additional wrongdoing suspected. Preserve all deadlines and backlog; no other monitoring tasks modified. Separate Block DPA recorded in debt ledger, no political-finance connection. No inquiries or complaints submitted.
+
+Sources:
+- https://projects.propublica.org/nonprofits/organizations/43511089/202601779349101100/full (filing wrapper)
+- https://specstream.ai/data/funders/foundation/the-shillman-foundation-043511089 (secondary)
+- https://philanthropy.org/990/report/043511089/the-shillman-foundation (secondary)
+- https://www.causeiq.com/organizations/the-shillman-foundation%2C043511089/ (secondary)
+- https://projects.propublica.org/nonprofits/organizations/461868892/202542479349301604/full
+- https://www.govinfo.gov/content/pkg/BILLS-119hr3307eh/html/BILLS-119hr3307eh.htm
+- https://www.fec.gov/data/committee/C00799031/
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
+- https://wheretheystand.vote/pacs/C00799031-united-democracy-project (secondary)
