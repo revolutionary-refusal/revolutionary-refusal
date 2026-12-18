@@ -581,3 +581,23 @@ Sources:
 - https://www.justice.gov/usao-sdms/pr/mississippi-man-pleads-guilty-evading-2-million-taxes
 - https://www.justice.gov/opa/pr/mississippi-man-pleads-guilty-evading-2m-taxes
 - https://www.justice.gov/opa/pr/licensed-psychotherapist-pleads-guilty-making-false-statements-connection-medicaid-fraud
+
+
+## 2026-12-17 — Block Inc. deferred prosecution agreement and cross-regulator credits
+
+D-055 — Block, Inc. (CIK 1512673; EIN 80-0429876), creditor United States; DPA signed 2026-12-14, DOJ announced charges 2026-12-17. PROVEN: executed agreement paragraphs 4(k), 9–11 and signature page (PDF pp. 9–11,21 visually checked) establishes $964,432,110 gross = $200,000,000 criminal monetary penalty + $764,432,110 forfeiture. $200,000,000 prior regulatory payments credited, with proof required under paragraph 9; no additional $200m cash payment counted. Net new scheduled forfeiture $764,432,110 payable to Treasury seized asset deposit account in two $382,216,055 installments within 20 and 120 days of execution, nominal dates 2027-01-03 (Sunday; business-day treatment not verified) and 2027-04-13. SEC 8-K dated 2026-12-14 confirms execution and $764m accrued at 2026-09-30, not cash paid. Actual new collections UNKNOWN; verified outstanding balance UNKNOWN as of 2026-12-17. Prior $200m reported paid by DOJ; not independently verified in full, not new federal collections. If credit is refunded it is payable to Treasury within 60 days. Agreement contingent on court granting exclusion of time under Speedy Trial Act; court order not retrieved. Company admits underlying BSA conduct; DPA is not a conviction or restitution judgment.
+
+Credit cross-check: DPA paragraph 9 identifies 2025 NY DFS, 48 state regulators and CFPB orders. Published state settlement $80m (including $79.075m penalty and $925k costs), CFPB $55m civil penalty, NY DFS $40m penalty = $175m using whole state settlement. Difference from $200m credit $25m; exact allocation and payment proof not public in reviewed records. Do not assume $25m is unpaid or improper; CFPB separate consumer redress $75m–$120m may have distinct treatment. NY DFS annual report updated 2026-04-15, printed p.5/PDF p.6 visually checked, expressly confirms $40m paid; included in prior credit analysis, not added again. Washington AG release 2026-07-08 reports separate $20m settlement concerning fraudulent unemployment deposits and $45m multistate consumer settlement (Washington's $1.8m share included); California AG confirms $45m also preserves existing CFPB redress obligations. DPA references both 2026 resolutions, but credit clause specifically names 2025 orders. No payment receipts for 2026 settlements or redress verified; retain separately for reconciliation, not additive unique loss or new collection. No CUFI/UDP/AIPAC/GLCF connection established. SUSPECTED: no additional wrongdoing inferred. UNVERIFIED: installment receipts, court order, actual distribution to victims/states, credit breakdown, remaining balances. Paragraph 7 describes $220m reduced 10% to $200m, whereas exact arithmetic is $198m; possible rounding, no alteration to agreed amount.
+
+Campbell 2026-12-17 status-of-sentencing checkpoint searched; latest retrieved DOJ release updated Dec 14 still lists status conference, not a final sentence; no new order or payment found. Retain Shaffer 2026-12-18, SOH 2026-12-22, McCluskie 2027-04-22 and all earlier checkpoints. No new USAspending award/outlay or GAO audit verified. No inquiries or complaints submitted.
+
+Sources:
+- https://www.justice.gov/opa/media/1478096/dl?inline=
+- https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted
+- https://www.sec.gov/Archives/edgar/data/1512673/000162828026080049/xyz-20261214.htm
+- https://www.csbs.org/newsroom/state-regulators-issue-80-million-penalty-block-inc-cash-app-bsaaml-violations
+- https://www.consumerfinance.gov/enforcement/actions/block-inc/
+- https://www.dfs.ny.gov/system/files/documents/2026/04/Consumer-Protection-and-Financial-Fraud-Enforcement-Annual-Report-for-2025.pdf#page=6
+- https://www.atg.wa.gov/news/news-releases/block-inc-owner-cash-app-settles-two-disputes-wa
+- https://oag.ca.gov/node/626141
+- https://www.justice.gov/usao-edca/pr/california-political-consultant-and-former-public-official-sentenced-2-years-prison
