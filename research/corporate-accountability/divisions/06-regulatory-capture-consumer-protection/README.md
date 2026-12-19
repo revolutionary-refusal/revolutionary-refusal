@@ -14,14 +14,19 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Palantir Technologies, Andreessen Horowitz
 
-## Records first seen in the last 30 days (1000)
+## Records first seen in the last 30 days (1005)
 
-By kind: court-record 687, lobbying-disclosure 207, regulator-notice 38, regulator-statement 35, regulatory-filing 22, oversight-report 8, complaint-database 2, company-statement 1
+By kind: court-record 692, lobbying-disclosure 207, regulator-notice 38, regulator-statement 35, regulatory-filing 22, oversight-report 8, complaint-database 2, company-statement 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Anthropic PBC v. U.S. Department of War](https://www.courtlistener.com/docket/72379655/anthropic-pbc-v-us-department-of-war/) | Anthropic, PBC |  |
+| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: MUSIC SALES CORPORATION, d/b/a WISE MUSIC v. Anthropic PBC](https://www.courtlistener.com/docket/75547642/music-sales-corporation-dba-wise-music-v-anthropic-pbc/) | Anthropic, PBC |  |
+| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Smith v. Google LLC](https://www.courtlistener.com/docket/75547426/smith-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Randolph v. AMAZON.COM SERVICES, LLC](https://www.courtlistener.com/docket/75546768/randolph-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Herscher Community Unit School District No. 2 v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75529382/herscher-community-unit-school-district-no-2-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-18 | U.S. Government Accountability Office | [SBA Disaster Loans: Rule Change Was Associated with Higher Approval Rates and Fewer Applications](https://www.gao.gov/products/gao-27-107916) |  |  |
 | 2026-12-18 | U.S. Government Accountability Office | [Retirement Plans: Few Participants Have Used Funds for Disaster Recovery](https://www.gao.gov/products/gao-27-107715) |  |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Beaulier v. NVIDIA Corporation](https://www.courtlistener.com/docket/73043521/beaulier-v-nvidia-corporation/) | NVIDIA |  |
@@ -217,12 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rawlings v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/75005042/rawlings-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Aguilar v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75490664/aguilar-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mullen Industries LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/73451811/mullen-industries-llc-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: A. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75495376/a-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Meta Platforms, Inc. v. Rawtani](https://www.courtlistener.com/docket/74905253/meta-platforms-inc-v-rawtani/) | Meta Platforms |  |
-| 2026-12-10 | Federal Register (Commerce Department, Industry and Security Bureau) | [Rule: Revisions to Syria's Country Group Status Under the Export Administration Regulations](https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations) |  |  |
-| 2026-12-10 | Federal Register (Consumer Financial Protection Bureau) | [Rule: Fair Credit Reporting Act Disclosures](https://www.federalregister.gov/documents/2026/12/10/2026-25161/fair-credit-reporting-act-disclosures) |  |  |
-| 2026-12-10 | Federal Register (Consumer Financial Protection Bureau) | [Rule: Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)](https://www.federalregister.gov/documents/2026/12/10/2026-25165/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified) |  |  |
 
-_800 older rows omitted here; all are in `ledger/`._
+_805 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

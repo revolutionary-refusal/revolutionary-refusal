@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-18T19:46:50+00:00 UTC / 2026-12-18 21:46 Asia/Jerusalem.
+Generated 2026-12-19T00:31:48+00:00 UTC / 2026-12-19 02:31 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 15, R2 924, R3 26, R4 139, R5 45, R6 25, R7 14
+Leads by rule: R1 15, R2 932, R3 26, R4 142, R5 45, R6 25, R7 14
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -96,6 +96,17 @@ Leads by rule: R1 15, R2 924, R3 26, R4 139, R5 45, R6 25, R7 14
 | 2 | R2 | 2026-12-18 | Meta Platforms | [Federal case: Olivet Community Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75544422/olivet-community-schools-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-18 | Meta Platforms | [Federal case: S. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75523284/s-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-18 | Apple | [Federal case: Simpson v. Apple, Inc.](https://www.courtlistener.com/docket/73526930/simpson-v-apple-inc/) |  |
+| 2 | R4 | 2026-12-18 | OpenAI | [Neksai Inc. S-1 filed 2026-12-18 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/0001829126-26-013617-index.htm) |  |
+| 2 | R4 | 2026-12-18 | Anthropic, PBC | [Neksai Inc. S-1 filed 2026-12-18 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/0001829126-26-013617-index.htm) |  |
+| 2 | R4 | 2026-12-18 | xAI | [Neksai Inc. S-1 filed 2026-12-18 contains "xAI"](https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/0001829126-26-013617-index.htm) |  |
+| 2 | R2 | 2026-12-18 | Anthropic, PBC | [Federal case: Anthropic PBC v. U.S. Department of War](https://www.courtlistener.com/docket/72379655/anthropic-pbc-v-us-department-of-war/) |  |
+| 2 | R2 | 2026-12-18 | Anthropic, PBC | [Federal case: MUSIC SALES CORPORATION, d/b/a WISE MUSIC v. Anthropic PBC](https://www.courtlistener.com/docket/75547642/music-sales-corporation-dba-wise-music-v-anthropic-pbc/) |  |
+| 2 | R2 | 2026-12-18 | Alphabet / Google | [Federal case: Smith v. Google LLC](https://www.courtlistener.com/docket/75547426/smith-v-google-llc/) |  |
+| 2 | R2 | 2026-12-18 | Amazon / AWS | [Federal case: Randolph v. AMAZON.COM SERVICES, LLC](https://www.courtlistener.com/docket/75546768/randolph-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-18 | Meta Platforms | [Federal case: Herscher Community Unit School District No. 2 v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75529382/herscher-community-unit-school-district-no-2-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-18 | Apple | [Federal case: Hazlitt v. Apple Inc.](https://www.courtlistener.com/docket/18360440/hazlitt-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-18 | Apple | [Federal case: Alvarez v. Apple Inc.](https://www.courtlistener.com/docket/73624685/alvarez-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-18 | Apple | [Federal case: Core Optical Technologies, LLC v. Apple, Inc.](https://www.courtlistener.com/docket/59859575/core-optical-technologies-llc-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-17 | Meta Platforms | [Federal case: Corning Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533670/corning-community-school-district-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-17 | Meta Platforms | [Federal case: Harlan Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533676/harlan-community-school-district-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-17 | Meta Platforms | [Federal case: Entrepreneur Media, LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/71883091/entrepreneur-media-llc-v-meta-platforms-inc/) |  |
@@ -307,14 +318,3 @@ Leads by rule: R1 15, R2 924, R3 26, R4 139, R5 45, R6 25, R7 14
 | 2 | R2 | 2026-12-10 | Apple | [Federal case: Liu v. Apple Inc](https://www.courtlistener.com/docket/72116901/liu-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-10 | Apple | [Federal case: Cavalier v. Apple Inc.](https://www.courtlistener.com/docket/69564586/cavalier-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-10 | Apple | [Federal case: Lee v. Apple, Inc.](https://www.courtlistener.com/docket/75171071/lee-v-apple-inc/) |  |
-| 2 | R4 | 2026-12-09 | Anthropic, PBC | [JOHN WILEY & SONS, INC. (WLY, WLYB) 10-Q filed 2026-12-09 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/107140/000162828026078071/0001628280-26-078071-index.htm) |  |
-| 2 | R2 | 2026-12-09 | xAI | [Federal case: XAY MARA RAMOS QUINONES](https://www.courtlistener.com/docket/67522589/xay-mara-ramos-quinones/) |  |
-| 2 | R2 | 2026-12-09 | Microsoft | [Federal case: Boone Newsmedia, Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/75480719/boone-newsmedia-inc-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-12-09 | Microsoft | [Federal case: United States v. In the Matter of the Search of Microsoft Accounts svalle@bancwire.org, javier@bancwire.org, javiergoicochea@hotmail.com, gault@bancwire.org, and sbritt@bancwire.org](https://www.courtlistener.com/docket/67410478/united-states-v-in-the-matter-of-the-search-of-microsoft-accounts/) |  |
-| 2 | R2 | 2026-12-09 | Alphabet / Google | [Federal case: United States v. Sealed Application for 2703(d) Order for Two Accounts Serviced by Google LLC, For Investigation of Violations of 18:1343, 1349, 1956](https://www.courtlistener.com/docket/72022922/united-states-v-sealed-application-for-2703d-order-for-two-accounts/) |  |
-| 2 | R2 | 2026-12-09 | Alphabet / Google | [Federal case: Performance Pricing Holdings, LLC v. Google LLC](https://www.courtlistener.com/docket/74924636/performance-pricing-holdings-llc-v-google-llc/) |  |
-| 2 | R2 | 2026-12-09 | Alphabet / Google | [Federal case: P2B Trading Co. Inc. v. Google, LLC](https://www.courtlistener.com/docket/72206731/p2b-trading-co-inc-v-google-llc/) |  |
-| 2 | R2 | 2026-12-09 | Alphabet / Google | [Federal case: Martin v. Google LLC](https://www.courtlistener.com/docket/75161995/martin-v-google-llc/) |  |
-| 2 | R2 | 2026-12-09 | Alphabet / Google | [Federal case: Branch Metrics, Inc. v. Google LLC](https://www.courtlistener.com/docket/73654284/branch-metrics-inc-v-google-llc/) |  |
-| 2 | R2 | 2026-12-09 | Amazon / AWS | [Federal case: ERIE INSURANCE COMPANY v. AMAZON.COM SERVICES, LLC](https://www.courtlistener.com/docket/74762258/erie-insurance-company-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-09 | Amazon / AWS | [Federal case: Miller v. Amazon Web Services](https://www.courtlistener.com/docket/73515172/miller-v-amazon-web-services/) |  |
