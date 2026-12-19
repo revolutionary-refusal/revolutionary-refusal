@@ -131,3 +131,23 @@ Sources:
 - https://www.fec.gov/data/committee/C00797670/
 - https://www.fec.gov/data/committee/C00853861/
 - https://wheretheystand.vote/pacs/C00799031-united-democracy-project (secondary)
+
+
+## 2026-12-18 — CUFI quarterly comparison and AIPAC strategy source
+
+PROVEN newly retrieved historical CUFI Action Fund LD-2 signed 2026-07-15 (Q2), Senate ID 401104012-12, House ID 432540001, self registrant/client: $70,000 estimated lobbying expenses. Q3 signed 2026-10-20 same legal entity and IDs: $200,000. Increase $130,000 (185.71%); two-quarter sum $270,000, not annual total, subject to reporting rounding/amendments. Q2 and Q3 both list Gateway Act, FUTURES Act, NDAA and NSGP; Q3 adds H.R.9680 and two education bills plus H.R.8595 FY2027 State appropriations. Expenses cover all listed issues, not apportioned by bill or contractor; no causal influence or subsidy receipt established. Engrossed H.R.3307 remains House-passed 2026-12-16 in reviewed primary text; no verified Senate passage or enactment. Shillman 2025 990-PF indexed rendered first page confirms filing object and entity, but signed URL expired when opening or searching grant schedule; $265k recipient remains unresolved, not counted twice. No new CUFI USAspending transaction identified; no proof of absence.
+
+AIPAC-hosted dated commentary 2026-10-21 explicitly describes planned removal of PAC endorsements, direct candidate contributions and public earmark attribution; corroborated by JTA same-date reporting quoting member letter on organized direct individual giving and continuing UDP. Historical strategy corroboration, not new post-election implementation, not a filed organizational amendment. No inference that overlap or candidate support establishes AIPAC-directed individual contributions. Suggest maintaining distinct candidate receipt, PAC expenditure, and documented organizer evidence; no change to other tasks executed.
+
+UDP, AIPAC PAC and GLCF FEC summaries unchanged through 2026-11-23. UDP $28,802,895.10 + $113,921,036.63 - $99,260,641.87 = $43,463,289.86; AIPAC PAC $1,027,606.78 + $59,824,062.63 - $58,902,509.97 = $1,949,159.44; GLCF $131,531.88 + $47,929,193.58 - $47,806,196.58 = $254,528.88. FEC detail coverage still through 2026-09-30. Direct Schedule E API DEMO_KEY and docquery committee lookup failed; no primary Oct/Nov notices or post-general report export obtained. Secondary index unchanged; no verified transfer or new downstream attribution. Retain December 3 reconciliation checkpoint, $12m GLCF lead, RFAI response, CUFI grant identity and state subawards. SUSPECTED: no additional wrongdoing inferred. UNVERIFIED: exact transfers, amendments and implementation of individual-giving strategy. No inquiries or complaints submitted.
+
+Sources:
+- https://lda.gov/filings/public/filing/3e386805-5f82-4f20-b869-e8dbf5759379/print/
+- https://lda.gov/filings/public/filing/94e64ae1-c531-461d-846b-983edead7264/print/
+- https://www.govinfo.gov/app/details/BILLS-119hr3307eh
+- https://projects.propublica.org/nonprofits/organizations/43511089/202601779349101100/full
+- https://www.aipac.org/editorials/courage-to-evolve
+- https://www.jta.org/2026/10/21/politics/aipac-to-halt-direct-campaign-contributions-and-candidate-endorsements (secondary)
+- https://www.fec.gov/data/committee/C00799031/
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
