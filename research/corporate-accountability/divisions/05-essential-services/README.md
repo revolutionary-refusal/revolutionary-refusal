@@ -14,9 +14,9 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (179)
+## Records first seen in the last 30 days (182)
 
-By kind: regulatory-filing 77, lobbying-disclosure 54, regulator-notice 24, regulator-statement 9, oversight-report 8, company-statement 4, government-award 2, court-record 1
+By kind: regulatory-filing 77, lobbying-disclosure 54, regulator-notice 27, regulator-statement 9, oversight-report 8, company-statement 4, government-award 2, court-record 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
@@ -196,6 +196,9 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-10-14 | U.S. Lobbying Disclosure Act filings (LDA.gov) | [Lobbying: META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES — 3rd Quarter - Report 2026, registrant VENABLE LLP, reported $40,000](https://lda.gov/filings/public/filing/ee37be48-d106-4f12-b7cb-ee2204c82e2b/print/) | Meta Platforms |  |
 | 2026-10-01 | USAspending.gov (U.S. Treasury) | [Federal contract: Department of Justice to AMAZON WEB SERVICES, INC., $3,000,000 (award 15DDHQ26F00000866)](https://www.usaspending.gov/award/CONT_AWD_15DDHQ26F00000866_1524_15JPSS21A00000237_1501) | Amazon / AWS |  |
 | 2026-06-18 | USAspending.gov (U.S. Treasury) | [Federal contract: Department of State to PALANTIR TECHNOLOGIES INC., $2,290,608 (award 19AQMM26F0792)](https://www.usaspending.gov/award/CONT_AWD_19AQMM26F0792_1900_47QTCA24D004L_4732) | Palantir Technologies |  |
+| 2026-12-21 | Federal Register (Energy Department) | [Proposed Rule: Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing](https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor) |  | rulemaking |
+| 2026-12-21 | Federal Register (Federal Communications Commission) | [Proposed Rule: 1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)](https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz) |  | rulemaking |
+| 2026-12-21 | Federal Register (Federal Communications Commission) | [Proposed Rule: Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space](https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from) |  | rulemaking |
 | 2026-12-14 | Federal Register (Nuclear Regulatory Commission) | [Notice: NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact](https://www.federalregister.gov/documents/2026/12/14/2026-25385/nextera-energy-duane-arnold-llc-duane-arnold-energy-center-environmental-assessment-and-finding-of) | NextEra Energy |  |
 | 2026-12-14 | Federal Register (Energy Department, Federal Energy Regulatory Commission) | [Notice: Columbia Gas Transmission, LLC; Notice of Application and Establishing Intervention Deadline](https://www.federalregister.gov/documents/2026/12/14/2026-25356/columbia-gas-transmission-llc-notice-of-application-and-establishing-intervention-deadline) |  |  |
 | 2026-12-14 | Federal Register (Federal Communications Commission) | [Notice: Information Collections Being Reviewed by the Federal Communications Commission](https://www.federalregister.gov/documents/2026/12/14/2026-25293/information-collections-being-reviewed-by-the-federal-communications-commission) |  |  |

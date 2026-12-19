@@ -14,14 +14,17 @@
 
 Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, Apple, IBM, Salesforce, Snowflake, Palantir Technologies, Equinix, Digital Realty, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (879)
+## Records first seen in the last 30 days (882)
 
-By kind: court-record 782, regulatory-filing 45, government-award 21, regulator-statement 13, company-statement 6, oversight-report 5, regulator-notice 3, complaint-database 2, lobbying-disclosure 2
+By kind: court-record 785, regulatory-filing 45, government-award 21, regulator-statement 13, company-statement 6, oversight-report 5, regulator-notice 3, complaint-database 2, lobbying-disclosure 2
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Nazarenko v. Meta Platforms Inc.](https://www.courtlistener.com/docket/73641325/nazarenko-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Google LLC Account elizabethsamora26@gmail.com (the Subject Account)](https://www.courtlistener.com/docket/75546713/united-states-v-google-llc-account-elizabethsamora26gmailcom-the/) | Alphabet / Google |  |
+| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: David Panian v. Amazon.com Services LLC](https://www.courtlistener.com/docket/68280013/david-panian-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-18 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Hyperscale Data, Inc. (GPUS, GPUS-PD) 8-K filed 2026-12-18 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/896493/000121465926015641/0001214659-26-015641-index.htm) |  |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Smith v. Google LLC](https://www.courtlistener.com/docket/75547426/smith-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Randolph v. AMAZON.COM SERVICES, LLC](https://www.courtlistener.com/docket/75546768/randolph-v-amazoncom-services-llc/) | Amazon / AWS |  |
@@ -219,10 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Google LLC schwansgirl@gmail.com](https://www.courtlistener.com/docket/75490563/united-states-v-google-llc-schwansgirlgmailcom/) | Alphabet / Google |  |
 | 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Google LLC schwansgirl@gmail.com](https://www.courtlistener.com/docket/75490559/united-states-v-google-llc-schwansgirlgmailcom/) | Alphabet / Google |  |
 | 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Google LLC schwansgirl@gmail.com](https://www.courtlistener.com/docket/75490569/united-states-v-google-llc-schwansgirlgmailcom/) | Alphabet / Google |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Google LLC schwansgirl@gmail.com](https://www.courtlistener.com/docket/75490564/united-states-v-google-llc-schwansgirlgmailcom/) | Alphabet / Google |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Brown v. Amazon.com Services LLC](https://www.courtlistener.com/docket/72344742/brown-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Newanforbi v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74725653/newanforbi-v-amazoncom-services-llc/) | Amazon / AWS |  |
 
-_679 older rows omitted here; all are in `ledger/`._
+_682 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

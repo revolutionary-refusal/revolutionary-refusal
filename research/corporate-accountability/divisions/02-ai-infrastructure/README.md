@@ -14,14 +14,19 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (1412)
+## Records first seen in the last 30 days (1420)
 
-By kind: court-record 788, regulatory-filing 354, company-statement 154, government-award 67, regulator-notice 25, regulator-statement 11, oversight-report 9, lobbying-disclosure 4
+By kind: court-record 792, regulatory-filing 354, company-statement 155, government-award 68, regulator-notice 27, regulator-statement 11, oversight-report 9, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+|  | Anthropic | [Anthropic published a new page: expanding safeguards ai research (title derived from URL)](https://www.anthropic.com/news/expanding-safeguards-ai-research) | Anthropic, PBC |  |
+| 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Nazarenko v. Meta Platforms Inc.](https://www.courtlistener.com/docket/73641325/nazarenko-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: X. AI LLC v. Weiser](https://www.courtlistener.com/docket/73171074/x-ai-llc-v-weiser/) | xAI |  |
+| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Google LLC Account elizabethsamora26@gmail.com (the Subject Account)](https://www.courtlistener.com/docket/75546713/united-states-v-google-llc-account-elizabethsamora26gmailcom-the/) | Alphabet / Google |  |
+| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: David Panian v. Amazon.com Services LLC](https://www.courtlistener.com/docket/68280013/david-panian-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-18 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Neksai Inc. S-1 filed 2026-12-18 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/0001829126-26-013617-index.htm) | OpenAI |  |
 | 2026-12-18 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Neksai Inc. S-1 filed 2026-12-18 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/0001829126-26-013617-index.htm) | Anthropic, PBC |  |
 | 2026-12-18 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Neksai Inc. S-1 filed 2026-12-18 contains "xAI"](https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/0001829126-26-013617-index.htm) | xAI |  |
@@ -217,12 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Penning v. NVIDIA Corporation](https://www.courtlistener.com/docket/71747365/penning-v-nvidia-corporation/) | NVIDIA |  |
 | 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ostergaard v. Microsoft Corporation](https://www.courtlistener.com/docket/73566375/ostergaard-v-microsoft-corporation/) | Microsoft |  |
 | 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Virsec Systems, Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/74978238/virsec-systems-inc-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Corder obo M.C. v. Google LLC](https://www.courtlistener.com/docket/75504582/corder-obo-mc-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Frank v. Google LLC](https://www.courtlistener.com/docket/73533013/frank-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: HEADWATER RESEARCH LLC v. Google LLC](https://www.courtlistener.com/docket/73525610/headwater-research-llc-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Carmichael v. Google LLC](https://www.courtlistener.com/docket/73322803/carmichael-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rivas v. Google LLC](https://www.courtlistener.com/docket/73297682/rivas-v-google-llc/) | Alphabet / Google |  |
 
-_1212 older rows omitted here; all are in `ledger/`._
+_1220 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

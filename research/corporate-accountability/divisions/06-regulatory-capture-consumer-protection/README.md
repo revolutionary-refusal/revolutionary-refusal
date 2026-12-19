@@ -14,14 +14,17 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Palantir Technologies, Andreessen Horowitz
 
-## Records first seen in the last 30 days (1005)
+## Records first seen in the last 30 days (1012)
 
-By kind: court-record 692, lobbying-disclosure 207, regulator-notice 38, regulator-statement 35, regulatory-filing 22, oversight-report 8, complaint-database 2, company-statement 1
+By kind: court-record 695, lobbying-disclosure 207, regulator-notice 42, regulator-statement 35, regulatory-filing 22, oversight-report 8, complaint-database 2, company-statement 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Nazarenko v. Meta Platforms Inc.](https://www.courtlistener.com/docket/73641325/nazarenko-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Google LLC Account elizabethsamora26@gmail.com (the Subject Account)](https://www.courtlistener.com/docket/75546713/united-states-v-google-llc-account-elizabethsamora26gmailcom-the/) | Alphabet / Google |  |
+| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: David Panian v. Amazon.com Services LLC](https://www.courtlistener.com/docket/68280013/david-panian-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Anthropic PBC v. U.S. Department of War](https://www.courtlistener.com/docket/72379655/anthropic-pbc-v-us-department-of-war/) | Anthropic, PBC |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: MUSIC SALES CORPORATION, d/b/a WISE MUSIC v. Anthropic PBC](https://www.courtlistener.com/docket/75547642/music-sales-corporation-dba-wise-music-v-anthropic-pbc/) | Anthropic, PBC |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Smith v. Google LLC](https://www.courtlistener.com/docket/75547426/smith-v-google-llc/) | Alphabet / Google |  |
@@ -219,10 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Newanforbi v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74725653/newanforbi-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rosales v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74828156/rosales-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mares v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/73378584/mares-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rawlings v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/75005042/rawlings-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Aguilar v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75490664/aguilar-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-10 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mullen Industries LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/73451811/mullen-industries-llc-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_805 older rows omitted here; all are in `ledger/`._
+_812 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
