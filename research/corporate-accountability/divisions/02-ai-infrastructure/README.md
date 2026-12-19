@@ -14,14 +14,15 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (1420)
+## Records first seen in the last 30 days (1421)
 
-By kind: court-record 792, regulatory-filing 354, company-statement 155, government-award 68, regulator-notice 27, regulator-statement 11, oversight-report 9, lobbying-disclosure 4
+By kind: court-record 793, regulatory-filing 354, company-statement 155, government-award 68, regulator-notice 27, regulator-statement 11, oversight-report 9, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Epic Games, Inc. v. Google LLC](https://www.courtlistener.com/docket/17443962/epic-games-inc-v-google-llc/) | Alphabet / Google |  |
 |  | Anthropic | [Anthropic published a new page: expanding safeguards ai research (title derived from URL)](https://www.anthropic.com/news/expanding-safeguards-ai-research) | Anthropic, PBC |  |
 | 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Nazarenko v. Meta Platforms Inc.](https://www.courtlistener.com/docket/73641325/nazarenko-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: X. AI LLC v. Weiser](https://www.courtlistener.com/docket/73171074/x-ai-llc-v-weiser/) | xAI |  |
@@ -221,8 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe 3 v. X. AI Corp.](https://www.courtlistener.com/docket/75468581/doe-3-v-x-ai-corp/) | xAI |  |
 | 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Penning v. NVIDIA Corporation](https://www.courtlistener.com/docket/71747365/penning-v-nvidia-corporation/) | NVIDIA |  |
 | 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ostergaard v. Microsoft Corporation](https://www.courtlistener.com/docket/73566375/ostergaard-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Virsec Systems, Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/74978238/virsec-systems-inc-v-microsoft-corporation/) | Microsoft |  |
 
-_1220 older rows omitted here; all are in `ledger/`._
+_1221 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

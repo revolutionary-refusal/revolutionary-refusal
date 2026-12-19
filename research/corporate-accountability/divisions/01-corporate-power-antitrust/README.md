@@ -14,14 +14,15 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (1215)
+## Records first seen in the last 30 days (1216)
 
-By kind: court-record 836, regulatory-filing 165, regulator-statement 153, regulator-notice 29, lobbying-disclosure 25, oversight-report 7
+By kind: court-record 837, regulatory-filing 165, regulator-statement 153, regulator-notice 29, lobbying-disclosure 25, oversight-report 7
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Epic Games, Inc. v. Google LLC](https://www.courtlistener.com/docket/17443962/epic-games-inc-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Nazarenko v. Meta Platforms Inc.](https://www.courtlistener.com/docket/73641325/nazarenko-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Google LLC Account elizabethsamora26@gmail.com (the Subject Account)](https://www.courtlistener.com/docket/75546713/united-states-v-google-llc-account-elizabethsamora26gmailcom-the/) | Alphabet / Google |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: David Panian v. Amazon.com Services LLC](https://www.courtlistener.com/docket/68280013/david-panian-v-amazoncom-services-llc/) | Amazon / AWS |  |
@@ -221,8 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-14 | UK Competition and Markets Authority (GOV.UK) | [nexfibre / Substantial merger blocked over broadband price rise concerns](https://www.gov.uk/government/news/nexfibre-substantial-merger-blocked-over-broadband-price-rise-concerns) |  |  |
 | 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Emily Lyons v. OpenAi Foundation](https://www.courtlistener.com/docket/72086157/emily-lyons-v-openai-foundation/) | OpenAI |  |
 | 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Penning v. NVIDIA Corporation](https://www.courtlistener.com/docket/71747365/penning-v-nvidia-corporation/) | NVIDIA |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ostergaard v. Microsoft Corporation](https://www.courtlistener.com/docket/73566375/ostergaard-v-microsoft-corporation/) | Microsoft |  |
 
-_1015 older rows omitted here; all are in `ledger/`._
+_1016 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
