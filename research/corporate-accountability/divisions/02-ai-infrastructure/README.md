@@ -14,17 +14,21 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (1421)
+## Records first seen in the last 30 days (1425)
 
-By kind: court-record 793, regulatory-filing 354, company-statement 155, government-award 68, regulator-notice 27, regulator-statement 11, oversight-report 9, lobbying-disclosure 4
+By kind: court-record 796, regulatory-filing 354, company-statement 155, government-award 69, regulator-notice 27, regulator-statement 11, oversight-report 9, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Kelsey obo A.K. v. Google LLC](https://www.courtlistener.com/docket/75549431/kelsey-obo-ak-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Monarrez v. Amazon.com Services LLC](https://www.courtlistener.com/docket/71109253/monarrez-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rardon obo Z.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75549466/rardon-obo-zc-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Epic Games, Inc. v. Google LLC](https://www.courtlistener.com/docket/17443962/epic-games-inc-v-google-llc/) | Alphabet / Google |  |
 |  | Anthropic | [Anthropic published a new page: expanding safeguards ai research (title derived from URL)](https://www.anthropic.com/news/expanding-safeguards-ai-research) | Anthropic, PBC |  |
 | 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Nazarenko v. Meta Platforms Inc.](https://www.courtlistener.com/docket/73641325/nazarenko-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-18 | USAspending.gov (U.S. Treasury) | [Federal contract: Office of Personnel Management to ORACLE AMERICA, INC, $2,952,370 (award 24322627F0004)](https://www.usaspending.gov/award/CONT_AWD_24322627F0004_2400_24322626D0001_2400) | Oracle |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: X. AI LLC v. Weiser](https://www.courtlistener.com/docket/73171074/x-ai-llc-v-weiser/) | xAI |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Google LLC Account elizabethsamora26@gmail.com (the Subject Account)](https://www.courtlistener.com/docket/75546713/united-states-v-google-llc-account-elizabethsamora26gmailcom-the/) | Alphabet / Google |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: David Panian v. Amazon.com Services LLC](https://www.courtlistener.com/docket/68280013/david-panian-v-amazoncom-services-llc/) | Amazon / AWS |  |
@@ -218,11 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Emily Lyons v. OpenAi Foundation](https://www.courtlistener.com/docket/72086157/emily-lyons-v-openai-foundation/) | OpenAI |  |
 | 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Skaggs v. X.AI, LLC](https://www.courtlistener.com/docket/73345735/skaggs-v-xai-llc/) | xAI |  |
 | 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe I v. X.AI Corp.](https://www.courtlistener.com/docket/75468587/doe-i-v-xai-corp/) | xAI |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Jane Doe 1 v. X.AI Corp.](https://www.courtlistener.com/docket/75468597/jane-doe-1-v-xai-corp/) | xAI |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe 3 v. X. AI Corp.](https://www.courtlistener.com/docket/75468581/doe-3-v-x-ai-corp/) | xAI |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Penning v. NVIDIA Corporation](https://www.courtlistener.com/docket/71747365/penning-v-nvidia-corporation/) | NVIDIA |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ostergaard v. Microsoft Corporation](https://www.courtlistener.com/docket/73566375/ostergaard-v-microsoft-corporation/) | Microsoft |  |
 
-_1221 older rows omitted here; all are in `ledger/`._
+_1225 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

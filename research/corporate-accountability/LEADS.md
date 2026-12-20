@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-19T21:21:31+00:00 UTC / 2026-12-19 23:21 Asia/Jerusalem.
+Generated 2026-12-20T12:21:56+00:00 UTC / 2026-12-20 14:21 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 15, R2 937, R3 26, R4 142, R5 46, R6 25, R7 14
+Leads by rule: R1 15, R2 940, R3 26, R4 142, R5 47, R6 25, R7 14
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -78,6 +78,9 @@ Leads by rule: R1 15, R2 937, R3 26, R4 142, R5 46, R6 25, R7 14
 | 3 | R5 | 2021-06-14 | Amazon / AWS | [Federal contract: General Services Administration to AMAZON WEB SERVICES, INC., $104,554,319 (award 47QDCB21F0015)](https://www.usaspending.gov/award/CONT_AWD_47QDCB21F0015_4732_47QTCA19D000C_4732) |  |
 | 2 | R2 | 2026-12-19 | Meta Platforms | [Federal case: Nazarenko v. Meta Platforms Inc.](https://www.courtlistener.com/docket/73641325/nazarenko-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-19 | Alphabet / Google | [Federal case: Epic Games, Inc. v. Google LLC](https://www.courtlistener.com/docket/17443962/epic-games-inc-v-google-llc/) |  |
+| 2 | R2 | 2026-12-19 | Alphabet / Google | [Federal case: Kelsey obo A.K. v. Google LLC](https://www.courtlistener.com/docket/75549431/kelsey-obo-ak-v-google-llc/) |  |
+| 2 | R2 | 2026-12-19 | Amazon / AWS | [Federal case: Monarrez v. Amazon.com Services LLC](https://www.courtlistener.com/docket/71109253/monarrez-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-19 | Meta Platforms | [Federal case: Rardon obo Z.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75549466/rardon-obo-zc-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-18 | xAI | [Federal case: St. Clair v. X.AI Holdings Corp.](https://www.courtlistener.com/docket/72148688/st-clair-v-xai-holdings-corp/) |  |
 | 2 | R2 | 2026-12-18 | NVIDIA | [Federal case: Beaulier v. NVIDIA Corporation](https://www.courtlistener.com/docket/73043521/beaulier-v-nvidia-corporation/) |  |
 | 2 | R2 | 2026-12-18 | Microsoft | [Federal case: LearnMaster LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/74992871/learnmaster-llc-v-microsoft-corporation/) |  |
@@ -112,6 +115,7 @@ Leads by rule: R1 15, R2 937, R3 26, R4 142, R5 46, R6 25, R7 14
 | 2 | R2 | 2026-12-18 | xAI | [Federal case: X. AI LLC v. Weiser](https://www.courtlistener.com/docket/73171074/x-ai-llc-v-weiser/) |  |
 | 2 | R2 | 2026-12-18 | Alphabet / Google | [Federal case: United States v. Google LLC Account elizabethsamora26@gmail.com (the Subject Account)](https://www.courtlistener.com/docket/75546713/united-states-v-google-llc-account-elizabethsamora26gmailcom-the/) |  |
 | 2 | R2 | 2026-12-18 | Amazon / AWS | [Federal case: David Panian v. Amazon.com Services LLC](https://www.courtlistener.com/docket/68280013/david-panian-v-amazoncom-services-llc/) |  |
+| 2 | R5 | 2026-12-18 | Oracle | [Federal contract: Office of Personnel Management to ORACLE AMERICA, INC, $2,952,370 (award 24322627F0004)](https://www.usaspending.gov/award/CONT_AWD_24322627F0004_2400_24322626D0001_2400) |  |
 | 2 | R2 | 2026-12-17 | Meta Platforms | [Federal case: Corning Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533670/corning-community-school-district-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-17 | Meta Platforms | [Federal case: Harlan Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533676/harlan-community-school-district-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-17 | Meta Platforms | [Federal case: Entrepreneur Media, LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/71883091/entrepreneur-media-llc-v-meta-platforms-inc/) |  |
@@ -314,7 +318,3 @@ Leads by rule: R1 15, R2 937, R3 26, R4 142, R5 46, R6 25, R7 14
 | 2 | R2 | 2026-12-10 | Amazon / AWS | [Federal case: Rosales v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74828156/rosales-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-12-10 | Amazon / AWS | [Federal case: Mares v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/73378584/mares-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-12-10 | Amazon / AWS | [Federal case: Rawlings v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/75005042/rawlings-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-10 | Meta Platforms | [Federal case: Aguilar v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75490664/aguilar-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-10 | Meta Platforms | [Federal case: Mullen Industries LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/73451811/mullen-industries-llc-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-10 | Meta Platforms | [Federal case: A. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75495376/a-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-10 | Meta Platforms | [Federal case: Meta Platforms, Inc. v. Rawtani](https://www.courtlistener.com/docket/74905253/meta-platforms-inc-v-rawtani/) |  |
