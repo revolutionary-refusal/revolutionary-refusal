@@ -151,3 +151,22 @@ Sources:
 - https://www.fec.gov/data/committee/C00799031/
 - https://www.fec.gov/data/committee/C00797670/
 - https://www.fec.gov/data/committee/C00853861/
+
+
+## 2026-12-19 — Shillman grant disclosure narrowed; FEC checkpoint
+
+PROVEN as donor-reported, not independently bank-verified: targeted search recovered the actual indexed IRS e-file rendering grant row of Shillman Foundation EIN 04-3511089 FY2025 Form 990-PF, object 202601779349101100, submitted 2026-06-26. Under grants paid during year it lists CHRISTIANS UNITED FOR ISRAEL, PO Box 1307, San Antonio TX 78295, $265,000, purpose "TO SUPPORT THE COMMUNITY." CUFI's official contact page matches this mailing address exactly. Action Fund's official contact page and Q3 LD-2 instead list 2000 Duke St Suite 300, Alexandria VA 22314 and use the full Action Fund name. This strengthens attribution to CUFI rather than Action Fund, contrary to the earlier Cause IQ label, but the grant row does not supply recipient EIN; related entities may share addresses and definitive legal recipient, receipt and ultimate use remain UNVERIFIED. The search-indexed original-form row was accessible but the signed rendering URL and ProPublica full-text redirect failed on direct opening; no full original XML/PDF archived. Record one donor-reported grant, not two, and do not assert political use or tax violation. Stable filing wrapper below identifies exact return; searchable object ID and row retained here. No new CUFI Action Fund 2024/2025 return obtained; separate Christian Healthcare Ministries $40k discrepancy remains unresolved. LD-2 Q3 original rechecked, no new amendment identified in searches. House engrossed H.R.3307 last action 2026-12-16 in GPO record; no new funding or verified CUFI-specific USAspending award. 
+
+UDP/AIPAC PAC/GLCF official summaries rechecked: coverage through 2026-11-23, cash $43,463,289.86 / $1,949,159.44 / $254,528.88 unchanged. UDP $28,802,895.10 + $113,921,036.63 - $99,260,641.87 = $43,463,289.86; AIPAC PAC $1,027,606.78 + $59,824,062.63 - $58,902,509.97 = $1,949,159.44; GLCF $131,531.88 + $47,929,193.58 - $47,806,196.58 = $254,528.88. Detail coverage remains 2026-09-30. FEC filtered filing page, committee docquery and report API DEMO_KEY request failed; no October/November original notices or report export retrieved. Keep 2026-12-03 checkpoint, amendment/reversal lineage, $12m GLCF attribution, RFAI response and individual-giving strategy implementation open. Historical NPR/OPB 2026-10-21 corroborates previously recorded strategy, no new implementation evidence. SUSPECTED: no additional wrongdoing inferred. No other monitoring tasks modified; no complaints, inquiries or requests submitted.
+
+Sources:
+- https://projects.propublica.org/nonprofits/organizations/43511089/202601779349101100/full (stable wrapper; indexed IRS-derived grant row retrieved separately)
+- https://specstream.ai/data/funders/foundation/the-shillman-foundation-043511089 (secondary cross-check)
+- https://cufi.org/contact-us/
+- https://cufiactionfund.org/contact-us/
+- https://lda.gov/filings/public/filing/94e64ae1-c531-461d-846b-983edead7264/print/
+- https://www.govinfo.gov/app/details/BILLS-119hr3307eh
+- https://www.fec.gov/data/committee/C00799031/
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
+- https://www.opb.org/article/2026/10/21/aipac-won-t-give-candidates-direct-contributions-anymore/ (secondary, historical)
