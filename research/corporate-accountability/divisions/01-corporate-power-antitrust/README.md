@@ -14,14 +14,15 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (1219)
+## Records first seen in the last 30 days (1220)
 
-By kind: court-record 840, regulatory-filing 165, regulator-statement 153, regulator-notice 29, lobbying-disclosure 25, oversight-report 7
+By kind: court-record 841, regulatory-filing 165, regulator-statement 153, regulator-notice 29, lobbying-disclosure 25, oversight-report 7
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-20 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: COWLEY v. META PLATFORMS, INC.](https://www.courtlistener.com/docket/75093852/cowley-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Kelsey obo A.K. v. Google LLC](https://www.courtlistener.com/docket/75549431/kelsey-obo-ak-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Monarrez v. Amazon.com Services LLC](https://www.courtlistener.com/docket/71109253/monarrez-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rardon obo Z.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75549466/rardon-obo-zc-v-meta-platforms-inc/) | Meta Platforms |  |
@@ -221,8 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-14 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [FLEX LTD. (FLEX) 8-K filed 2026-12-14 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/866374/000119312526495915/0001193125-26-495915-index.htm) |  |  |
 | 2026-12-14 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Axiom Solutions International, Inc. (AXM) 8-K filed 2026-12-14 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2130999/000119312526495914/0001193125-26-495914-index.htm) |  |  |
 | 2026-12-14 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [DoorDash, Inc. (DASH) S-4 filed 2026-12-14 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1792789/000114036126048031/0001140361-26-048031-index.htm) |  |  |
-| 2026-12-14 | UK Competition and Markets Authority (GOV.UK) | [CMA orders Meta to allow rival AI agents access to WhatsApp](https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp) |  |  |
 
-_1019 older rows omitted here; all are in `ledger/`._
+_1020 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

@@ -14,14 +14,15 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (1425)
+## Records first seen in the last 30 days (1426)
 
-By kind: court-record 796, regulatory-filing 354, company-statement 155, government-award 69, regulator-notice 27, regulator-statement 11, oversight-report 9, lobbying-disclosure 4
+By kind: court-record 797, regulatory-filing 354, company-statement 155, government-award 69, regulator-notice 27, regulator-statement 11, oversight-report 9, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-20 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: COWLEY v. META PLATFORMS, INC.](https://www.courtlistener.com/docket/75093852/cowley-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Kelsey obo A.K. v. Google LLC](https://www.courtlistener.com/docket/75549431/kelsey-obo-ak-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Monarrez v. Amazon.com Services LLC](https://www.courtlistener.com/docket/71109253/monarrez-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rardon obo Z.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75549466/rardon-obo-zc-v-meta-platforms-inc/) | Meta Platforms |  |
@@ -221,8 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-14 | NVIDIA | [What Should Companies Invest in When AI Models Keep Getting Better?](https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/) | NVIDIA |  |
 | 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Emily Lyons v. OpenAi Foundation](https://www.courtlistener.com/docket/72086157/emily-lyons-v-openai-foundation/) | OpenAI |  |
 | 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Skaggs v. X.AI, LLC](https://www.courtlistener.com/docket/73345735/skaggs-v-xai-llc/) | xAI |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Doe I v. X.AI Corp.](https://www.courtlistener.com/docket/75468587/doe-i-v-xai-corp/) | xAI |  |
 
-_1225 older rows omitted here; all are in `ledger/`._
+_1226 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
