@@ -630,3 +630,25 @@ Sources:
 - https://www.lightnercommunications.com/2026/12/17/sentencing-delayed-to-2027-for-former-dubois-city-staffer/ (secondary)
 - https://www.gao.gov/products/oig-27-02
 - https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26719
+
+
+## 2026-12-19 — Postal contractor asset seizure, restitution discrepancy, proposed penalty allocation
+
+D-060 — Khayyam Arif Oglu Farajov; creditor USPS. DOJ MDFL 2026-12-16 reports $993,979 restitution ordered at sentencing that day following 2026-10-08 guilty plea. Contractor Talishco LLC; USPS freight contracts 2022-06 to 2023-01. Actual restitution received UNKNOWN, outstanding UNKNOWN as of 2026-12-19. DOJ reports seized two personal brokerage accounts now valued over $2.3m and court ordered forfeiture of contents. October 9 plea announcement and USPS OIG reproduction confirm prior seizure and agreement to forfeit and pay additional restitution. Record seizure/forfeiture separately as asset custody/order, not cash remitted to USPS or additional unique loss; asset valuation not a fixed money judgment. Liquidation, forfeiture finality/third-party claims, remissions/credits and actual government collections UNKNOWN. No entered judgment or brokerage statement retrieved. No wrongdoing by unnamed financial institutions inferred; no USAspending award IDs verified. No political-organization link.
+
+D-061 — James Shuford Price III; creditor/beneficiaries Medi-Cal, CMS, IRS and potentially others; DOJ EDNC release 2026-12-15 reports restitution $61,537,229, including $58,896,534 Medi-Cal, $2,093,211 CMS and $472,664 IRS. Listed recipients sum to $61,462,409; residual $74,820 unallocated in announcement. June 24 plea release explicitly refers to other beneficiaries, plausible explanation rather than a demonstrated error. Original judgment not retrieved. No assumptions about federal/state shares of Medi-Cal, tax assessment duplication or recipient allocation. DOJ reports more than $6m assets seized during investigation; not actual restitution paid or proven available net proceeds. Actual payments UNKNOWN; outstanding UNKNOWN as of 2026-12-19. Record gross reported order once, not additional recipient debts; no additional $6m recovery counted.
+
+Separate proposed-settlement watch (not established debt): Marathon Pipe Line LLC, U.S. and Illinois v. Marathon Pipe Line LLC, SDIL 3:26-cv-01703 doc 2-1 lodged 2026-12-17. Original proposed consent decree paragraphs 7–11 (PDF pp.6–8 visually inspected) allocates $7,098,875 plus interest: $4,771,375 federal Oil Spill Liability Trust Fund, $2,327,500 Illinois (Environmental Protection Trust Fund $613,400; Oil Spill Response Fund $857,050; AG 801 Fund $857,050). All components reconcile. Payment within 30 days of effective date (court entry or granted motion per para 59), interest from lodging; no date of entry or payment verified; public comment not yet scheduled on DOJ page. Paragraph 49 preserves separate Illinois cost recovery case 2022-CH-20, not included in penalty. Defendant does not admit liability; no tax deduction for penalties per para 10. Not added to established debt/collection totals. Track entry and eventual payment, no comments submitted.
+
+Other review: SEC LR-26726 dated 2026-12-18 describes proposed $88k monetary relief against Patricia Mentas subject to court approval, penalty undecided; not an entered debt. CryptoFX original individual judgments remain backlog; no aggregate added. HUD OIG Anaheim 2026-12-11 audit identified but underlying page inaccessible; no amount inferred. No new GAO recovery record or USAspending transaction verified in searches. Preserve existing deadlines and all prior entries including SOH 2026-12-22, Hernandez 2026-12-30, Block 2027-01-03 and 2027-04-13, Shaffer provisional 2027-01-21. SUSPECTED: no additional wrongdoing inferred. UNVERIFIED: actual net recoveries, creditor allocations and judgments. No inquiries, complaints or requests submitted.
+
+Sources:
+- https://www.justice.gov/usao-mdfl/pr/azerbaijani-national-sentenced-33-months-federal-prison-1-million-wire-fraud-and-money
+- https://www.justice.gov/usao-mdfl/pr/azerbaijani-national-pleads-guilty-1-million-wire-fraud-and-money-laundering-scheme
+- https://www.uspsoig.gov/investigative-work/investigative-news-releases/azerbaijani-national-pleads-guilty-1-million-wire
+- https://www.justice.gov/usao-ednc/pr/raleigh-man-sentenced-8-years-federal-prison-ordered-pay-615-million-healthcare-fraud
+- https://www.justice.gov/usao-ednc/pr/raleigh-man-pleads-guilty-receiving-more-60-million-fraudulent-claims-paying-kickbacks
+- https://www.justice.gov/enrd/media/1478256/dl?inline=
+- https://www.justice.gov/enrd/consent-decree/us-et-al-v-marathon-pipe-line-llc
+- https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26726
+- https://www.oversight.gov/reports/audit/city-anaheim-draws-made-near-hold-federal-funds-were-premature-and-improper-payments
