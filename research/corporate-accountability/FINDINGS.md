@@ -11,7 +11,7 @@ Curated, reviewed entries. The collector never writes to this file. Every entry 
 
 Corrections are appended with a date, never silently overwritten. Entries are ordered by record number, not importance.
 
-Investigator for entries F-001 to F-029: Claude (Anthropic model), working in this repository at the owner's direction. **Conflict of interest, disclosed:** Claude is made by Anthropic, which is a subject of this investigation (F-001 to F-003, F-009, F-010, F-012, F-013, F-015, F-023, F-028). F-028 records a court ruling in Anthropic's favour alongside an appellate ruling against it; readers should weigh it with that conflict in mind. Anthropic entries were written to the same evidentiary standard as the others, and readers should check them against the cited filing.
+Investigator for entries F-001 to F-037: Claude (Anthropic model), working in this repository at the owner's direction. **Conflict of interest, disclosed:** Claude is made by Anthropic, which is a subject of this investigation (F-001 to F-003, F-009, F-010, F-012, F-013, F-015, F-023, F-028, F-034, F-036, F-037). F-028 records a court ruling in Anthropic's favour alongside an appellate ruling against it; readers should weigh it with that conflict in mind. Anthropic entries were written to the same evidentiary standard as the others, and readers should check them against the cited filing.
 
 ---
 
@@ -21,11 +21,13 @@ Investigator for entries F-001 to F-029: Claude (Anthropic model), working in th
 - Verify: open the filing and search for "14.6%", "23.6%" and "set-off".
 - Does not show: the dollar value of Anthropic's commercial payments to Amazon or Google. That needs the related-person transactions section and the financial statement notes (next step).
 - *Update 2026-11-29 (08:55 UTC · 10:55 Asia/Jerusalem):* the planned next step does not work as written. The related-person section covers only holders of more than 5% of a class of *voting* securities and lists no Amazon or Google transaction. The financial statement notes give CSP-channel percentages but not amounts paid to named providers. See F-012 and F-013. The dollar value remains undisclosed in the filings reviewed.
+- *Correction 2026-12-20 (08:53 UTC · 10:53 Asia/Jerusalem):* the sentence above was incomplete. The same 424B4, in its "Contractual Obligations" section, states minimum spending commitments to both companies: Amazon "at least $110.0 billion between May 2026 and April 2036", and Google "at least approximately $121.3 billion between April 2026 and July 2033", each "regardless of actual usage" (F-034). Those are commitments, not amounts paid. What Anthropic has actually paid Amazon or Google to date is still not stated in the filings reviewed.
 
 ### F-002 · PROVEN · D1 D2 · Anthropic, Google, NVIDIA, AMD, Broadcom, Micron, Microsoft, TSMC
 **Recorded 2026-11-24.** In a private placement that closes immediately after the IPO, seven companies agreed to buy **$26.0 billion** of Anthropic's non-voting Class N stock at the $83.00 IPO price, with no underwriting fees: Google about $10.0B (funding part of a previously committed obligation under its 2026 note purchase agreement), **NVIDIA about $10.0B**, AMD about $2.5B, Broadcom about $1.0B, Micron about $1.0B, Microsoft about $1.0B and TSMC Partners about $500M. The same prospectus reports that after 31 December 2025 Anthropic entered into new or amended compute and infrastructure agreements with **aggregate future minimum payment obligations of about $417 billion**, "primarily" leases for compute equipment and data centres and purchase commitments with cloud providers, plus an estimated **$125–150 billion** more for capacity delivered 2028–2031.
 - Source: as F-001. Search "aggregate of $26.0 billion" and "$417 billion".
 - Does not show: which counterparties hold the $417B of obligations, or how much flows back to the placement investors.
+- *Correction 2026-12-20 (08:53 UTC · 10:53 Asia/Jerusalem):* the "Does not show" line is true only narrowly: the filing does not break the $417B down by counterparty. But the same prospectus, in "Contractual Obligations" and "Infrastructure Service Arrangements", names the counterparties and minimum commitments of its largest compute arrangements: Microsoft, Google, Amazon, SpaceX.AI LLC (formerly X.AI LLC), AMD, Nscale, Lambda and Broadcom. It also gives an all-in figure of about $900.9 billion. Earlier reviews missed that section, and the leads queue of 2026-12-13 wrongly said "The prospectus does not name them." See F-034. Four of the named counterparties (Google, AMD, Microsoft, Broadcom) are also placement investors in this entry.
 
 ### F-003 · PROVEN · D6 D1 · Anthropic
 **Recorded 2026-11-24.** Anthropic is a Nasdaq "controlled company". One Class F share, held by a Founder LLC whose initial members are the seven co-founders, carries **50.1% of total voting power** on matters put to stockholders generally. One Class T share, held by the Long-Term Benefit Trust, elects and removes the directors who make up a majority of the board. Class N shares (held mainly by strategic partners, including Amazon and Google) have no vote except where the law requires one, and convert to voting Class A shares when sold to an unaffiliated party.
@@ -100,6 +102,7 @@ Do not add the columns: LDA rules can count payments to outside firms inside a c
 - Source: as F-012 (424B4, notes to the consolidated financial statements, "Other Concentrations"; S-1/A exhibit index).
 - Verify: search the 424B4 for "CSP marketplaces" and "holders of more than 5% of any class of our outstanding voting securities"; read the exhibit index at the end of the S-1/A.
 - Does not show: which CSPs are meant, what Anthropic pays each, or that any disclosure rule was broken. Leaving non-voting holders out of the related-person section matches the definition the filing states.
+- *Correction 2026-12-20 (08:53 UTC · 10:53 Asia/Jerusalem):* the "Does not show" line overstated the gap. The financial-statement note quoted above does not name the CSPs. But the business section of the same 424B4 says Claude "is accessible on all three major cloud platforms—Amazon Web Services (“AWS”), Google Cloud Platform (“GCP”), and Microsoft Azure (“Azure”)", with "a joint go-to-market approach with these CSPs" and "a fee to each CSP". Reading the marketplace-revenue note as referring to these three is the investigator's reading; the note itself does not say so. The MD&A also states minimum compute commitments to Microsoft, Google and Amazon (F-034). These are commitments, not payments made, so "what Anthropic pays each" remains undisclosed.
 
 ### F-014 · PROVEN · D2 D3 · NVIDIA, OpenAI, SB Energy
 **Recorded 2026-11-29 08:55 UTC · 10:55 Asia/Jerusalem.** NVIDIA's CFO commentary for the quarter ended 25 October 2026 (furnished, not filed, as exhibit 99.2 to an 8-K) says that in August 2026 NVIDIA guaranteed credit support for the land, power and shell buildout of about **4.25 GW across nine buildings at SB Energy's PORTS-Pike Technology Campus in Ohio**. The campus "will exclusively host NVIDIA infrastructure under 20-year leases to OpenAI, subject to limited exceptions." Each guarantee takes effect only when its building is ready for service, the first expected in fiscal 2029. NVIDIA's exposure rises to **a maximum of $105 billion**, then falls "as OpenAI makes lease payments." NVIDIA also holds an option to support about 3.8 GW more. Total maximum gross guarantee exposure is **$118.0B**: SB Energy $105.0B, power and systems credit support $9.5B, neocloud land/power/shell $3.5B. NVIDIA says it has made no guarantee payments to date. The commentary also reports **$20B** of equity-investment commitments, "focused on frontier labs, infrastructure financiers, and other private companies," and **$32B** of contingent "neocloud agreements." Exhibit 99.3 shows non-marketable (private-company) equity securities rising from **$22,251M to $61,650M** over the nine months, including $46,436M of net additions, and a Q3 impairment of $1.8B on those holdings.
@@ -271,6 +274,7 @@ The CMA says the European Commission is also investigating "similar concerns" an
 - Sources: press release https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp · case page https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk
 - Verify: open the press release and search "minded to impose interim measures" and "23 November 2026".
 - Does not show: any finding that Meta is dominant or has abused a dominant position, or which competing agents lost access. OpenAI, Anthropic and others are not named. It also does not show Meta's response, or the European Commission's decision, which this register has not reviewed.
+- *Update 2026-12-20 (08:53 UTC · 10:53 Asia/Jerusalem):* the CMA imposed the interim measures on 14 December 2026 (F-032).
 
 ### F-028 · PROVEN (rulings) · D2 D6 · Anthropic, U.S. Department of War
 **Recorded 2026-12-13 08:55 UTC · 10:55 Asia/Jerusalem.** *Conflict of interest: the investigator is made by Anthropic.* Two federal courts have reached opposite results on the government's February–March 2026 actions against Anthropic. Both cases continue on appeal or rehearing.
@@ -300,20 +304,178 @@ Evidentiary hearings were scheduled to begin on 8 December. A final order is exp
 - Verify: in exhibit 99.1, search "$499 million", "2036" and "1 cent".
 - Does not show: the settlement text filed with the Commission, whether the Commission will approve it, or whether "customers will not pay 1 cent" holds over time. That statement is the companies' own claim. Nor does it show how data-centre costs will be allocated (compare F-020). Like the ISO-NE commitment in F-006 and F-016, these are commitments offered to win approval. Their enforceability depends on the Commission's final order.
 
+### F-030 · ALLEGATION · D4 D6 · Alphabet / Google
+**Recorded 2026-12-20 08:53 UTC · 10:53 Asia/Jerusalem.** On 16 December 2026 the FTC filed a complaint and a proposed stipulated order against Google LLC in the Northern District of California (*FTC v. Google LLC*, No. 5:26-cv-16100, San Jose Division). The Commission vote to file was 2-0. The complaint alleges that the way Google made its Gemini chatbot, and Gemini-powered features in Search, available to children under 13 violated the COPPA Rule and Section 5 of the FTC Act. Its allegations:
+- **The rollout.** In May 2025 Google pushed out to children "the same version of its Gemini chatbot that it deployed to teens without including any additional safeguards" (FTC release). It turned the chatbot on by default without the notice and verifiable parental consent COPPA requires. The complaint quotes the director of the team bringing Gemini to children: "They [children] get what [U]18 gets."
+- **Internal knowledge.** According to the complaint, Google's internal documents showed that children asking about sexual practices or vape starter kits would get substantive answers. Employees warned that deploying the teen version without dedicated protections "unwinds our prior narratives."
+- **Search.** "AI Mode" and "AI Overviews" in Search were added in May 2025 for "Child Supervised Account users and K12 GWFE users". The complaint says they "cannot be disabled", even where the Gemini chatbot has been disabled for the child's account (¶86).
+
+**Proposed relief (not yet entered by the court):**
+- A civil penalty of **$1,000,000,000**, which the FTC calls "the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule". Google stipulates that the amount "has been deposited into the Civil Penalty Fund", an escrow set up under an agreement dated 16 December 2026, pending entry of the order.
+- A version of Search without "SI-powered chatbot modes" for users under 13 ("Google Search Web mode"), with no higher prices or retaliation against parents or schools who choose it.
+- Parental controls to turn Gemini on and off.
+- Deletion of children's personal information collected through Gemini without consent.
+- A COPPA compliance program.
+
+In the order, Google "neither admits nor denies any of the allegations in the Complaint", except the facts needed for jurisdiction.
+- Sources: FTC press release https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law · complaint https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-AlphabetInc-Complaint.pdf · proposed stipulated order https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-Alphabet-StipulatedOrder.pdf · case page https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini
+- Verify: in the order, search "neither admits nor denies" and "One Billion Dollars"; in the complaint, search "cannot be disabled" and "get what".
+- Does not show: any court finding. The FTC's own note says stipulated orders "have the force of law when approved and signed by the District Court judge"; at this review the order is still proposed. The release calls the product "super intelligence-powered" ("SI"), while the complaint names the Search features "AI Mode" and "AI Overviews". These documents name no other AI developer, and this entry says nothing about whether children's products from OpenAI, Anthropic, Meta or xAI comply with COPPA.
+
+### F-031 · PROVEN (agency policy statement; not binding) · D1 D6 · FTC, DOJ Antitrust Division (no transaction named)
+**Recorded 2026-12-20 08:53 UTC · 10:53 Asia/Jerusalem.** On 17 December 2026 the FTC and DOJ issued a joint policy statement on when "reverse acquihires" must be reported under the Hart-Scott-Rodino (HSR) Act. The statement says:
+- **The practice.** The agencies "have observed a number of so-called 'reverse acquihire' transactions in the technology sector. Parties engaging in these transactions did not file premerger notifications under the HSR Act."
+- **The test.** The agencies "will ordinarily consider" a reverse acquihire to be an acquisition of "assets" if it has two features:
+  - a technology transfer, "regardless of whether the parties characterize any license as exclusive or non-exclusive", including one made through a release, waiver or covenant not to sue;
+  - a transfer of key employees: "founders of the target firm, officers of the target firm, employees who own five percent or more of the target firm, or a majority of the technical employees working on the transferred technology".
+- **Valuation.** Parties must count "all consideration". For owners who move to the acquirer, that includes payments "in excess of the usual and customary payments to employees of like skill and experience". The acquirer's valuation of the assets and the target's value before and after also count.
+- **Consequences.** If a reportable deal is not notified, the agencies "may seek relief in court, including an order enjoining the transaction’s consummation, requiring the parties to report it under the HSR Act, or awarding monetary penalties."
+- **Earlier guidance and legal force.** The statement supersedes any inconsistent past guidance from FTC staff. Its last footnote says it "does not confer any rights on any person and does not operate to bind the FTC, the DOJ or the public."
+
+**One unnamed transaction.** The FTC's release says that "Recently, the FTC identified a transaction in which a large technology firm executed a reverse acquihire to obtain a license to the technology of a company working on super intelligence, as well as many of the company’s key employees." The parties had not filed; FTC staff recommended an enforcement action to enjoin the deal; "The parties ultimately elected to submit HSR Act filings". Neither the release nor the statement names the firms.
+- Sources: joint policy statement (PDF) https://www.justice.gov/atr/media/1478286/dl · DOJ press release 26-1510 https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability · FTC press release https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires
+- Verify: in the PDF, search "did not file premerger notifications" and "five percent or more"; in the FTC release, search "company working on super intelligence".
+- Does not show: which past transactions the agencies mean, which transaction drew the staff recommendation, or whether any completed deal will be challenged. Naming any would be inference. A policy statement is neither a rule nor a ruling, and no court has tested its reading of "assets".
+
+### F-032 · PROVEN (interim order; no infringement found) · D4 D1 · Meta Platforms
+**Recorded 2026-12-20 08:53 UTC · 10:53 Asia/Jerusalem.** On 14 December 2026, five days after opening its Chapter II investigation (F-027), the CMA gave Meta interim measures directions under section 35 of the Competition Act 1998. They are cited as the "WhatsApp AI Restriction CA98 Directions 2026" (Case No. 51816, made 17.30 GMT). They are addressed to Meta Platforms, Inc and its group entities, including Meta Platforms Ireland Limited and Facebook UK Ltd. The directions require:
+- **Access on old terms.** Meta "must permit third-party general-purpose AI assistants and AI agents to deliver messages to users with UK (+44) telephone numbers on terms and conditions, including as to fees and charges, no less favourable than those applicable to other businesses using the WhatsApp Business Platform on 8 December 2026". That is the day before the CMA notified Meta of the investigation. Meta needs the CMA's written permission to change those terms.
+- **Changing the terms.** Within five working days Meta must vary its WhatsApp Business Platform terms. It "may comply with this direction by adding the UK to the 'certain countries' excluded from paragraph 4.7 (AI Providers)". Until then, it must not enforce paragraph 4.7 against messages to UK numbers.
+- **Restoration notice.** Agents that had to tell users their WhatsApp service was ending may send one further message saying it has been restored.
+- **Anti-circumvention.** Meta must not circumvent the directions, including through "punitive or retaliatory measures" against third-party agents.
+- **Reporting and duration.** Meta must report its compliance measures within 15 working days. The directions last until they are replaced, varied or withdrawn, or otherwise for three years.
+
+The CMA's chief executive is quoted as saying the CMA acted "given Meta’s imminent threat to remove rival AI agents from WhatsApp." The release says non-compliance can draw penalties of up to 5% of worldwide turnover, or daily penalties of up to 5% of daily worldwide turnover, and that the measures "do not prejudge" the outcome of the investigation.
+- Sources: press release https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp · directions (PDF) https://assets.publishing.service.gov.uk/media/6b202bde78006c37f8f0c960/directions_made_under_section_35_of_the_CA98.pdf · case page https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk
+- Verify: in the directions, search "8 December 2026", "paragraph 4.7" and "three years".
+- Does not show: any finding of dominance or abuse. It does not name the agents that were cut off, or show Meta's response, compliance or any appeal. The directions say a non-confidential Notice giving the CMA's reasons "is to be published"; it was not among the case-page attachments at this review.
+
+### F-033 · PROVEN · D5 D1 · Liberty Global, Telefónica, InfraVia (nexfibre), Substantial
+**Recorded 2026-12-20 08:53 UTC · 10:53 Asia/Jerusalem.** On 14 December 2026 the CMA's independent inquiry group prohibited the anticipated acquisition of Substantial Topco Limited ("Substantial", which includes Netomnia, Brsk, Brsk ISP and YouFibre) by Opal JVco Limited ("nexfibre"). The press release calls it a £2 billion deal. nexfibre is a joint venture of Liberty Global, Telefónica and funds managed by InfraVia; Liberty Global and Telefónica also jointly own Virgin Media O2 (VMO2).
+- **Decision (final report summary).** The transaction "may be expected to result in a substantial lessening of competition (SLC) in the wholesale supply of fixed broadband services." "The Parties did not put forward any remedy proposals". The group concluded that "prohibition of the Transaction is an effective and proportionate remedy".
+- **Market (press release).**
+  - VMO2 and nexfibre together cover about 18 million UK properties, second only to BT (Openreach), which covers "virtually all of the UK’s 32.2 million properties". Substantial covers "nearly 3.5 million premises".
+  - The networks overlap across about 2.5 million premises, mainly in the Midlands and North of England (Birmingham, Bradford, Manchester). There, the merger "would have directly reduced competition ... to just 2 providers".
+- **Without the deal.** Substantial "would most likely have been acquired by rival network operator CityFibre".
+- **Claimed benefits.** The parties claimed the deal would unlock £3.5 billion of investment. The CMA found "insufficient evidence that the merger was necessary to deliver many of the claimed benefits".
+- **Procedure.** The deal was referred for an in-depth review on 1 July 2026 under the fast-track procedure "at the request of the merging parties". The statutory deadline was 15 December 2026.
+- Sources: press release https://www.gov.uk/government/news/nexfibre-substantial-merger-blocked-over-broadband-price-rise-concerns · summary of final report (PDF) https://assets.publishing.service.gov.uk/media/6b1f8b0432c9f5eec411eefd/final_report_summary.pdf · final report (PDF) https://assets.publishing.service.gov.uk/media/6b20186db13e8be19e32d1d8/_Final_report__.pdf · case page https://www.gov.uk/cma-cases/nexfibre-slash-substantial-merger-inquiry
+- Verify: in the summary, read paragraphs 4–6.
+- Does not show: that prices would in fact have risen, because the finding is a forward-looking assessment. It does not show whether the parties will appeal to the Competition Appeal Tribunal, or the text of any final order. The CMA says its findings "do not represent a wider position" on consolidation among alternative broadband networks.
+
+### F-034 · PROVEN · D2 D3 D5 · Anthropic; Microsoft, Google, Amazon, SpaceX.AI (formerly X.AI), AMD, Nscale, Lambda, Broadcom
+**Recorded 2026-12-20 08:53 UTC · 10:53 Asia/Jerusalem.** *Conflict of interest: the investigator is made by Anthropic.* Anthropic's final prospectus names the counterparties to its largest compute commitments. Earlier entries (F-002, F-013) missed this section; see the corrections appended there.
+
+**The total.** The contractual-obligations table, plus short-term and later commitments and leases not yet commenced, "are approximately $900.9 billion, substantially all of which is related to compute and infrastructure." The components:
+
+| Component | Amount |
+|---|---|
+| Contractual-obligations table at 30 September 2026 (of which purchase commitments $313,819M) | $319,993M |
+| Short-term commitments | about $17.4B |
+| Leases executed but not yet commenced (expected to start 2026–2028; weighted-average term about 10 years) | about $451.2B |
+| Commitments entered after 30 September | about $105.7B |
+| Short-term agreements entered after 30 September | about $6.6B |
+
+By the investigator's arithmetic, these sum to about $900.9B. The total excludes arrangements with no fixed dollar commitment, which Anthropic estimates at $150–175 billion. About $186.2B "relates to arrangements that are subject to either exercisable termination rights or contingent conditions prior to commencement". About $70.7B is expected to be paid in the 12 months after 30 September 2026.
+
+**The named arrangements**, as the prospectus states them:
+
+| Counterparty | Commitment | Term | Cancellation |
+|---|---|---|---|
+| Microsoft (Nov 2025, amended Feb–Nov 2026) | "at least $47.2 billion and up to $49.2 billion", "regardless of actual usage" | Nov 2026 – Jun 2033 | Only for Microsoft's uncured material breach, or per tranche for certain undelivered tranches |
+| Google (CSP hosting, Mar 2026, amended May–Oct 2026) | "at least approximately $121.3 billion", regardless of usage, with a true-up. A separate commitment to more TPU compute, delivered 2028–2031, is estimated at $125.0–150.0B and is not in the table | Apr 2026 – Jul 2033 | Only for Google's uncured material breach |
+| Amazon (Apr 2026) | "at least $110.0 billion", regardless of usage, with a true-up | May 2026 – Apr 2036 | Only for Amazon's uncured material breach |
+| SpaceX.AI LLC ("formerly known as X.AI LLC"), a wholly owned subsidiary of Space Exploration Technologies Corp. (May–Oct 2026; NVIDIA GPUs) | "up to $120.5 billion", about $3.1B a month once all capacity is delivered (expected December 2026) | Into 2029 | After initial non-cancelable periods ending January and March 2027, either party may cancel on 90 days' notice |
+| Nscale (Aug 2026; NVIDIA GPUs) | "up to approximately $44.6 billion"; fees accrue only as capacity is accepted. Nscale must use best efforts to obtain financing | Into 2033 | Limited circumstances |
+| Lambda (May, Jun, Aug 2026; NVIDIA GPUs) | "approximately $41.3 billion". The August agreement (about $34.9B) "is currently terminable by either party" because Lambda did not secure the facility lease in time. Anthropic does "not currently intend to terminate" | Into 2034 | As stated |
+| AMD (Hardware Supply Agreement, Jul 2026) | No fixed dollar commitment. If the full initial capacity is procured, spending is expected to "exceed $20.0 billion" | No fixed term | Only for AMD's uncured material breach |
+| Broadcom (five-year master equipment leases, including the 2026 Lease Arrangement; TPU-based capacity) | Rent of "approximately $161.2 billion excluding interest" | Five years | Non-cancelable except by the lessor on default |
+
+On the Broadcom leases, the prospectus adds that Broadcom assigned a portion of one lease to another third party in the second quarter of 2026. In October 2026 it assigned another portion to "a newly formed special purpose financing entity". The assignments "did not increase our aggregate rent payments".
+- Source: Anthropic, PBC Form 424B4, as F-001.
+- Verify: search the 424B4 for "$900.9 billion", "$186.2 billion", "formerly known as X.AI LLC", "$121.3 billion", "$110.0 billion", "$161.2 billion" and "currently terminable".
+- Does not show:
+  - what Anthropic has paid any counterparty so far;
+  - how these commitments relate to the $417B figure in the financial-statement notes (F-002), which the filing does not reconcile;
+  - whether the counterparties will deliver.
+
+  An "up to" amount is a ceiling, not a minimum. SpaceX.AI is both a supplier to Anthropic and, through its parent's AI business, a competitor; the filing does not discuss that. Several counterparties also hold Anthropic equity or notes or have committed to fund it (Amazon, Google, Microsoft, AMD, Broadcom: F-001, F-002, F-012).
+
+### F-035 · PROVEN · D2 D3 · Broadcom (lessees, SPE and borrowing customer not named)
+**Recorded 2026-12-20 08:53 UTC · 10:53 Asia/Jerusalem.** Broadcom's 10-K for the fiscal year ended 1 November 2026 (filed 16 December 2026) describes financing it provides so that customers can lease or buy AI racks built on its custom accelerators. The 10-K says customers "have sought and may continue to seek alternative financing arrangements from us, including residual value guarantees or novel or deferred payment models, which could increase our counterparty credit risk". Broadcom says it believes its residual value guarantees (RVGs) "would have a low probability of being triggered". Note 14 describes three arrangements:
+- **Special purpose entity (October 2026).** The SPE is a variable interest entity, which Broadcom does not consolidate. It buys AI racks and leases them out on 5-year terms.
+  - Broadcom guarantees the SPE's lenders. On a lease default, its liability is 72.5% of the amount still owed, less the value of the racks. The maximum is **capped at $43 billion** and is estimated to peak at $40 billion in Q2 of fiscal 2028. There was no liability at 1 November 2026 because no racks had been deployed.
+  - Broadcom also gives the SPE a loan facility of up to $1.5 billion, and credit-default guarantees on its interest-rate swaps, with maximum exposure of $5.5 billion.
+  - "the lessee, under certain circumstances and if needed, may issue to us convertible promissory notes up to an aggregate principal amount of $42 billion solely to fund its lease payments." None had been issued.
+- **Existing leasing entity (June 2026).** RVGs on 5-year AI rack leases, at 85% of the amount still owed. The cap is $29 billion, estimated to peak at $28 billion by Q3 of fiscal 2027. Maximum potential liability was $1.5 billion at 1 November 2026.
+- **Loan commitment (October 2026).** A secured delayed-draw term loan to "a customer" of up to **$15.7 billion**, for AI rack purchases. It can be drawn from 30 October 2026 to 29 March 2029, in 5-year tranches secured by first-priority liens on the racks. Nothing had been drawn.
+- **Customer concentration.** One distributor accounted for 49% of fiscal 2026 revenue, against 32% in 2025 and 28% in 2024. One customer accounted for 68% of net accounts receivable at 1 November 2026, against 44% a year earlier.
+- Source: Broadcom Inc. Form 10-K, accession 0001730168-26-000094, https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm
+- Verify: search "$43 billion", "$42 billion", "$15.7 billion", "72.5%" and "49%".
+- Does not show: who the SPE, its lenders, the lessees or the borrowing customer are. The 10-K never mentions Anthropic: a full-text search of the document finds no hits. Any identification is inference (F-036).
+
+### F-036 · HYPOTHESIS · D2 D3 · Broadcom, Anthropic
+**Recorded 2026-12-20 08:53 UTC · 10:53 Asia/Jerusalem.** *Conflict of interest: the investigator is made by Anthropic.* The investigator's inference: the lessee in Broadcom's October 2026 SPE arrangement (F-035) is Anthropic, under its 2026 Lease Arrangement (F-012, F-034). The basis is that the two filings describe the arrangement in matching terms:
+
+| Broadcom 10-K | Anthropic 424B4 |
+|---|---|
+| The lessee "may issue to us convertible promissory notes up to an aggregate principal amount of $42 billion solely to fund its lease payments" | Anthropic may issue "up to $42.0 billion in aggregate principal amount of convertible promissory notes to Broadcom", "solely to finance quarterly rent payments under the 2026 Lease Arrangement" |
+| "In October 2026, we entered into an arrangement with an SPE ... and leases the AI racks over 5-year lease terms" | "In October 2026, Broadcom assigned to a newly formed special purpose financing entity its rights and obligations with respect to a portion of the equipment under the 2026 Lease Arrangement"; "five-year master equipment leases" |
+| At 1 November 2026, "no notes had been issued to us" | "We do not expect any notes to be issued under the Infrastructure Partner 2026 NPA prior to the completion of this offering." |
+
+A weaker match: Broadcom's June 2026 RVGs for an "Existing Leasing Entity", set beside Anthropic's statement that "In the second quarter of 2026, Broadcom assigned a portion of its rights under one of the master equipment leases to another third party."
+
+If the inference is right, Broadcom has several roles in one arrangement:
+- supplier of the accelerators;
+- original lessor, which then assigned part of the lease;
+- potential holder of up to $42.0B of Anthropic notes;
+- guarantor, for up to $43B, of the SPE's lenders against a lessee default;
+- lender of up to $1.5B to the SPE;
+- holder of about $1.0B of Anthropic stock (F-002).
+
+The SPE's lenders' exposure to Anthropic's lease would then rest partly on Broadcom.
+- Would confirm: a Broadcom or Anthropic filing that names the counterparty, Anthropic's 10-K for 2026, or the SPE's financing documents.
+- Would refute: a filing naming a different lessee for the SPE arrangement, or terms (amount, tenor, dates) that diverge.
+- Does not show: anything beyond matching language. Neither filing rules out a second customer with a similar $42B arrangement.
+
+### F-037 · PROVEN · D2 D5 D3 · TeraWulf, Anthropic
+**Recorded 2026-12-20 08:53 UTC · 10:53 Asia/Jerusalem.** *Conflict of interest: the investigator is made by Anthropic.* Two TeraWulf 8-Ks describe a data campus being built for lease to Anthropic, and an Anthropic share of its debt cost.
+- **The debt (8-K of 16 December 2026, exhibit 99.1).** TeraWulf's subsidiary Raylan Finance LLC "has priced a $5.25 billion offering ... of 10.250% senior secured notes due 2031 ... at an issue price of 97.500%." Under a letter agreement between TeraWulf, Raylan Data LLC and Anthropic, PBC, "TeraWulf and Anthropic will share the interest cost of the Notes, with TeraWulf bearing 8.5625% and Anthropic bearing 1.6875% of the 10.250% per annum total interest cost." The proceeds will finance part of the Justified Data Campus in Hawesville, Kentucky: "three data center buildings under a 20-year lease with Anthropic". Closing is expected on 28 December 2026. *Investigator's arithmetic:* 1.6875% of $5.25 billion is $88,593,750 a year, assuming the full principal is outstanding.
+- **The campus (8-K of 14 December 2026, exhibit 99.2, risk factors).**
+  - Size: "approximately 401 MW critical IT load data center across three buildings and ten data halls", with base rent set per kW of critical IT load.
+  - Revenue: "Substantially all of our revenues will be derived from rent payments under the Anthropic Leases."
+  - Anthropic may terminate a lease if construction is significantly delayed.
+  - Through "Landlord Guaranties", TeraWulf guarantees to Anthropic the payment and performance of Raylan Data's obligations under the leases.
+- **Not in Anthropic's prospectus.** Anthropic's 424B4 does not mention TeraWulf, Raylan or Hawesville; a full-text search finds no hits.
+- Sources: 8-K filed 2026-12-16, https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/0001628280-26-079803-index.htm, exhibit 99.1 https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/tectonic-exx991pressreleas.htm · 8-K filed 2026-12-14, https://www.sec.gov/Archives/edgar/data/1083301/000162828026078720/0001628280-26-078720-index.htm, exhibit 99.2 https://www.sec.gov/Archives/edgar/data/1083301/000162828026078720/tectonic-exx992riskfactors.htm
+- Verify: in the 16 December exhibit, search "1.6875%"; in the risk factors, search "401 MW" and "Substantially all of our revenues".
+- Does not show:
+  - the rent;
+  - how Anthropic pays its interest share (cash, a rent offset or some other way);
+  - when the letter agreement was signed;
+  - who the unnamed "credit support provider" is, whose deposit account is pledged to noteholders;
+  - whether the lease falls within the prospectus's $451.2B of leases signed but not yet started, or among later commitments (F-034).
+
+  Offering terms can change before closing.
+
 ---
 
 ## Leads queued for review
-*Updated 2026-12-13 08:55 UTC · 10:55 Asia/Jerusalem.*
+*Updated 2026-12-20 08:53 UTC · 10:53 Asia/Jerusalem.*
 - NVIDIA (F-024, F-025, F-026): the record of Mr. Huang's 10 December testimony before the House Select Committee on Intelligence and of the 3 December Senate Banking hearing. The board investigation's conclusions, whenever disclosed. Any self-report about the Taiwan shipments. *United States v. Liaw* (S.D.N.Y.). Any SEC, DOJ or BIS action naming NVIDIA or Megaspeed. The Hugging Face acquisition ($11.9B) and its regulatory reviews (D1). NVIDIA's 13F filed 2026-11-16, still unreviewed.
 - Anthropic v. Department of War (F-028): the D.C. Circuit's ruling on rehearing en banc. The text of the Ninth Circuit abeyance motion (26-7228, 11 December 2026), and who filed it. The D.C. Circuit panel opinion of 25 September 2026 itself, which has not yet been read, only Anthropic's description of it.
-- Who holds the ~$417B of Anthropic compute obligations (F-002)? The prospectus does not name them, and the S-1/A exhibit index files no CSP or compute purchase agreement (F-013). Next: Anthropic's 10-K for 2026, and the remaining-performance-obligation disclosures that mention Anthropic in Amazon, Alphabet and Microsoft filings. (Under Rule 13a-13, the next periodic report should be the 10-K; this is the investigator's reading of the rule.)
-- CoreWeave (D2/D3): an 8-K filed 2026-12-09 announces a $3.0B equity offering (7,000,000 shares and pre-funded warrants for 43,000,000 shares at $60.00, plus warrants for 50,000,000 shares at $95.00). The underwriting agreement's lock-up carves out issuances under "the Letter Agreement by and between the Company and OpenAI Opco, LLC, dated as of November 6, 2025". The letter agreement's terms are not yet reviewed.
-- Data-centre load and ratepayers (F-020, F-029): the PSCW VLC tariff order; the Port Washington transmission CPCN docket; the South Carolina PSC final order in Docket 2026-186-EG (expected by 29 January 2027) and its data-centre cost terms. Compare tariff terms across Duke, Dominion and NextEra.
-- Meta / WhatsApp AI agents (F-027): the CMA's decision on interim measures; the European Commission's interim measures decision; which agents lost access.
+- Anthropic compute commitments (F-034 to F-037): test F-036 against Anthropic's 10-K for 2026 and Broadcom's next 10-Q. How the named commitments reconcile with the $417B figure (F-002). Who the "credit support provider" is in the TeraWulf notes, and how Anthropic pays its 1.6875% interest share. Whether the Lambda August agreement (about $34.9B) is terminated. The counterparty side of the SpaceX.AI, Nscale and Lambda arrangements, where any of them files. Equal scrutiny: OpenAI's comparable commitments appear only in counterparties' filings (F-014, F-020); collect them the same way.
+- Broadcom (F-035): who the $15.7B loan customer and the June 2026 "Existing Leasing Entity" lessee are.
+- CoreWeave (D2/D3): the 8-K filed 2026-12-14 (Items 1.01, 2.03) is unreviewed. The 2026-12-09 offering's lock-up carves out "the Letter Agreement by and between the Company and OpenAI Opco, LLC, dated as of November 6, 2025"; its terms are not yet reviewed.
+- FTC v. Google (F-030): whether the court enters the stipulated order, and on what date.
+- Reverse acquihires (F-031): which transaction drew the FTC staff's enforcement recommendation, if it is ever disclosed (HSR filings are confidential; an early-termination notice or a party's filing may show it). Past "license and hire" deals that went unreported.
+- Meta / WhatsApp AI agents (F-027, F-032): the CMA's non-confidential Notice of reasons; Meta's compliance report or any appeal; the European Commission's interim measures decision; which agents lost access.
+- nexfibre / Substantial (F-033): any appeal to the Competition Appeal Tribunal; the final order; CityFibre's next move.
+- Data-centre load and ratepayers (F-020, F-029, F-037): the PSCW VLC tariff order; the Port Washington transmission CPCN docket; the South Carolina PSC final order in Docket 2026-186-EG (expected by 29 January 2027) and its data-centre cost terms; Kentucky PSC records for the Hawesville campus's power supply. Compare tariff terms across Duke, Dominion and NextEra.
 - Investor-partners (F-023): Salesforce's expanded OpenAI partnership (2 December 2026, company statement, not yet reviewed). Snowflake's 10-Q (filed 2026-12-04) on its dependence on "frontier AI model providers such as Anthropic and OpenAI", "which in certain cases are also our competitors."
-- UK CMA (F-021, F-008): the final Microsoft SMS decision (due by 13 February 2027); the "Proposed NFC access conduct requirement for Apple's mobile platform" (3 December 2026); "Tell us your views on personal AI agents" (24 November 2026).
+- UK CMA (F-021, F-008): the final Microsoft SMS decision (due by 13 February 2027); the "Proposed NFC access conduct requirement for Apple's mobile platform" (3 December 2026); "Tell us your views on personal AI agents" (24 November 2026); Apple and Google mobile-platform commitments updates (ledger, 16 December 2026).
 - Form D vehicles (F-015): map the sponsors (CGF2021 LLC series, HII, Augurey, Dominari) and their related-person filings.
-- DOJ closures (F-016/F-017): run the Tunney Act count test in F-017. Watch FERC's docket on NextEra/Dominion and Vistra's Rumford sale.
-- FTC (D1/D6): the FTC and states v. Cintas/UniFirst complaint (3 December 2026); the Rocket Money settlement ($27.5 million, 10 December 2026); the Cencora/EyeSouth consent order (9 December 2026).
+- DOJ closures (F-016/F-017): run the Tunney Act count test in F-017. Watch FERC's docket on NextEra/Dominion and Vistra's Rumford sale. FTC closing statements on Sysco / Restaurant Depot (first seen in the ledger 17 December 2026) belong in the same comparison.
+- FTC (D1/D3/D6): the FTC and states v. Cintas/UniFirst complaint (3 December 2026); the Rocket Money settlement ($27.5 million, 10 December 2026); the Cencora/EyeSouth consent order (9 December 2026); FleetCor final order ($100 million) and Klarna order ($16 million), both in the ledger on 16 December 2026.
 - Amazon ads auction case (F-007): link the docket and Amazon's answer.
 - CFPB complaints (F-011, F-022): run the response-category test, allowing for the June 2026 complaint-process change. GAO's audit of the CFPB's FY2026 financial statements (GAO-27-109112, 11 December 2026) is unreviewed.
