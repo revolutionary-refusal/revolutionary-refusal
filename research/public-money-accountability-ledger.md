@@ -170,3 +170,20 @@ Sources:
 - https://www.fec.gov/data/committee/C00797670/
 - https://www.fec.gov/data/committee/C00853861/
 - https://www.opb.org/article/2026/10/21/aipac-won-t-give-candidates-direct-contributions-anymore/ (secondary, historical)
+
+
+## 2026-12-20 — Original IRS donor record and FEC checkpoint
+
+PROVEN as donor-reported, not bank-verified: newly retrieved IRS-hosted 2022 Form 990-PF for Riklin Charitable Trust EIN 74-6493929, DLN 93491130045523, PDF pp.1 and 24 visually inspected. Part XIV line 3 lists $3,000 paid during 2022 to CUFI (Christians United for Israel), PO Box 1307, San Antonio TX 78295, purpose educational organization. Same schedule separately lists $1,000 to Cornerstone Church, not a CUFI payment. Total foundation grants $113,141; CUFI share approximately 2.65%. Recipient EIN absent. This independently corroborates the historical CUFI mailing identity used in Shillman 2025 grant, but does not resolve its recipient EIN, grant restrictions or use. Different donor/year; do not merge these grants. Secondary grant indexes suggest $3,100 in 2024 and $1,000 in 2025 from Riklin; original later returns not retrieved, not counted as verified. No direction, coordination or misconduct inferred from shared donor or lawful charitable support. Retain separate Christian Healthcare Ministries $40k lead and Shillman $265k identity backlog. Original CUFI Action Fund Q3 LD-2 and House engrossed Gateway Act rechecked; no new amendment, enactment, appropriation or named subsidy verified. USAspending targeted search did not establish CUFI award; absence not proven.
+
+UDP/AIPAC PAC/GLCF official summary cash and receipt figures unchanged through 2026-11-23; detail coverage remains 2026-09-30. UDP $43,463,289.86 ending cash, AIPAC PAC $1,949,159.44, GLCF $254,528.88. Direct FEC reports API DEMO_KEY and docquery committee lookup inaccessible; search for December report and Oct/Nov notices did not recover originals. No new transfer, donor-direction or downstream attribution verified. Retain December 3 report checkpoint, original transaction-level export and amendment/reversal reconciliation, RFAI response, $12m GLCF lead and individual giving implementation. SUSPECTED: no additional wrongdoing inferred. No other tasks modified or inquiries/complaints submitted.
+
+Sources:
+- https://apps.irs.gov/pub/epostcard/cor/746493929_202212_990PF_2023082321523580.pdf#page=24
+- https://funders.opengrants.io/funders/746493929 (secondary)
+- https://www.roundpaper.com/nonprofits/funders/746493929 (secondary)
+- https://lda.gov/filings/public/filing/94e64ae1-c531-461d-846b-983edead7264/print/
+- https://www.govinfo.gov/app/details/BILLS-119hr3307eh
+- https://www.fec.gov/data/committee/C00799031/
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
