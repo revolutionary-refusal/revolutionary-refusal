@@ -14,14 +14,17 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (182)
+## Records first seen in the last 30 days (185)
 
-By kind: regulatory-filing 77, lobbying-disclosure 54, regulator-notice 27, regulator-statement 9, oversight-report 8, company-statement 4, government-award 2, court-record 1
+By kind: regulatory-filing 79, lobbying-disclosure 54, regulator-notice 27, oversight-report 9, regulator-statement 9, company-statement 4, government-award 2, court-record 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-21 | U.S. Securities and Exchange Commission (EDGAR) | [Vistra Corp. filed 8-K (Item 7.01: Regulation FD disclosure; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm) | Vistra |  |
+| 2026-12-21 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Vistra Corp. (VST) 8-K filed 2026-12-21 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/0001140361-26-048913-index.htm) | Vistra |  |
+| 2026-12-21 | U.S. Government Accountability Office | [Navy Submarine Construction Programs: Persistent Challenges Hinder Progress](https://www.gao.gov/products/gao-27-109418) |  | complaint-or-charge (allegation) |
 | 2026-12-18 | Federal Register (Federal Communications Commission) | [Notice: Information Collection Being Reviewed by the Federal Communications Commission Under Delegated Authority](https://www.federalregister.gov/documents/2026/12/18/2026-25771/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated) |  |  |
 | 2026-12-18 | Federal Register (Federal Communications Commission) | [Rule: Unleashing American Drone Dominance; Spectrum Rules and Policies for the Operation of Unmanned Aircraft Systems; Facilitating Opportunities for Advanced Air Mobility](https://www.federalregister.gov/documents/2026/12/18/2026-25770/unleashing-american-drone-dominance-spectrum-rules-and-policies-for-the-operation-of-unmanned) |  |  |
 | 2026-12-18 | UK Competition and Markets Authority (GOV.UK) | [CMA provisionally finds 13 businesses involved in illegal construction cartel](https://www.gov.uk/government/news/cma-provisionally-finds-13-businesses-involved-in-illegal-construction-cartel) |  |  |

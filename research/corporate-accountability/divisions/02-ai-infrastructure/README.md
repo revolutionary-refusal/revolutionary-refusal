@@ -14,14 +14,28 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (1427)
+## Records first seen in the last 30 days (1441)
 
-By kind: court-record 798, regulatory-filing 354, company-statement 155, government-award 69, regulator-notice 27, regulator-statement 11, oversight-report 9, lobbying-disclosure 4
+By kind: court-record 806, regulatory-filing 357, company-statement 158, government-award 69, regulator-notice 27, regulator-statement 11, oversight-report 9, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-21 | U.S. Securities and Exchange Commission (EDGAR) | [Vistra Corp. filed 8-K (Item 7.01: Regulation FD disclosure; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm) | Vistra |  |
+| 2026-12-21 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [TMC the metals Co Inc. (TMC) 8-K filed 2026-12-21 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1798562/000110465926139440/0001104659-26-139440-index.htm) | Anthropic, PBC |  |
+| 2026-12-21 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Vistra Corp. (VST) 8-K filed 2026-12-21 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/0001140361-26-048913-index.htm) | Vistra |  |
+| 2026-12-21 | OpenAI | [Introducing OpenAI Voyager](https://openai.com/index/voyager) | OpenAI |  |
+| 2026-12-21 | OpenAI | [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics) | OpenAI |  |
+| 2026-12-21 | OpenAI | [The next generation of game development](https://openai.com/index/next-generation-game-development) | OpenAI |  |
+| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: TUROSKI v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/69808420/turoski-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Massachusetts Institute of Technology v. Amazon Web Services, Inc.](https://www.courtlistener.com/docket/74945553/massachusetts-institute-of-technology-v-amazon-web-services-inc/) | Amazon / AWS |  |
+| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Creston Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75496510/creston-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Roland-Story Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75541749/roland-story-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-20 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Barclay v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/74756768/barclay-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-20 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Costallos v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75549942/costallos-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-20 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Board of Education of the City of Jersey City, Hudson County v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75156998/board-of-education-of-the-city-of-jersey-city-hudson-county-v-meta/) | Meta Platforms |  |
+| 2026-12-20 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Weahkee obo J.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75549888/weahkee-obo-jc-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-20 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: HEADWATER RESEARCH LLC v. Amazon.com, Inc.](https://www.courtlistener.com/docket/70597563/headwater-research-llc-v-amazoncom-inc/) | Amazon / AWS |  |
 | 2026-12-20 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: COWLEY v. META PLATFORMS, INC.](https://www.courtlistener.com/docket/75093852/cowley-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Kelsey obo A.K. v. Google LLC](https://www.courtlistener.com/docket/75549431/kelsey-obo-ak-v-google-llc/) | Alphabet / Google |  |
@@ -208,21 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 |  | Anthropic | [Anthropic published a new page: physical ai (title derived from URL)](https://www.anthropic.com/news/physical-ai) | Anthropic, PBC |  |
 | 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Microsoft Corporation v. Nady](https://www.courtlistener.com/docket/69534984/microsoft-corporation-v-nady/) | Microsoft |  |
 | 2026-12-14 | U.S. Securities and Exchange Commission (EDGAR) | [ORACLE CORP filed 8-K (Item 2.02; Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm) | Oracle |  |
-| 2026-12-14 | U.S. Securities and Exchange Commission (EDGAR) | [CoreWeave, Inc. filed 8-K (Item 1.01: Entry into a material definitive agreement; Item 2.03: Creation of a direct financial obligation; Item 7.01: Regulation FD disclosure; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm) | CoreWeave |  |
-| 2026-12-14 | U.S. Securities and Exchange Commission (EDGAR) | [EQUINIX INC filed 8-K (Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1101239/000110465926136948/tm2631772d1_8k.htm) | Equinix |  |
-| 2026-12-14 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [TERAWULF INC. (WULF) 8-K filed 2026-12-14 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1083301/000162828026078720/0001628280-26-078720-index.htm) | Anthropic, PBC |  |
-| 2026-12-14 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Applied Digital Corp. (APLD) 8-K filed 2026-12-14 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/0001493152-26-056589-index.htm) |  |  |
-| 2026-12-14 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [FLEX LTD. (FLEX) 8-K filed 2026-12-14 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/866374/000119312526495915/0001193125-26-495915-index.htm) |  |  |
-| 2026-12-14 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Axiom Solutions International, Inc. (AXM) 8-K filed 2026-12-14 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2130999/000119312526495914/0001193125-26-495914-index.htm) |  |  |
-| 2026-12-14 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [DoorDash, Inc. (DASH) S-4 filed 2026-12-14 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1792789/000114036126048031/0001140361-26-048031-index.htm) |  |  |
-| 2026-12-14 | UK Competition and Markets Authority (GOV.UK) | [CMA orders Meta to allow rival AI agents access to WhatsApp](https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp) |  |  |
-| 2026-12-14 | OpenAI | [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026) | OpenAI |  |
-| 2026-12-14 | OpenAI | [Meet Skydive](https://openai.com/index/meet-skydive) | OpenAI |  |
-| 2026-12-14 | OpenAI | [Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding) | OpenAI |  |
-| 2026-12-14 | OpenAI | [Is insurance the answer?](https://openai.com/index/is-insurance-the-answer) | OpenAI |  |
-| 2026-12-14 | NVIDIA | [What Should Companies Invest in When AI Models Keep Getting Better?](https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/) | NVIDIA |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Emily Lyons v. OpenAi Foundation](https://www.courtlistener.com/docket/72086157/emily-lyons-v-openai-foundation/) | OpenAI |  |
 
-_1227 older rows omitted here; all are in `ledger/`._
+_1241 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
