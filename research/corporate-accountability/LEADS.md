@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-20T19:21:24+00:00 UTC / 2026-12-20 21:21 Asia/Jerusalem.
+Generated 2026-12-21T00:24:38+00:00 UTC / 2026-12-21 02:24 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 15, R2 941, R3 26, R4 142, R5 47, R6 25, R7 14
+Leads by rule: R1 15, R2 942, R3 26, R4 142, R5 47, R6 25, R7 14
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -77,6 +77,7 @@ Leads by rule: R1 15, R2 941, R3 26, R4 142, R5 47, R6 25, R7 14
 | 3 | R5 | 2024-07-17 | Microsoft | [Federal contract: Department of Agriculture to MICROSOFT CORPORATION, $114,888,285 (award 12314424F0350)](https://www.usaspending.gov/award/CONT_AWD_12314424F0350_1205_12314424G0011_1205) |  |
 | 3 | R5 | 2021-06-14 | Amazon / AWS | [Federal contract: General Services Administration to AMAZON WEB SERVICES, INC., $104,554,319 (award 47QDCB21F0015)](https://www.usaspending.gov/award/CONT_AWD_47QDCB21F0015_4732_47QTCA19D000C_4732) |  |
 | 2 | R2 | 2026-12-20 | Meta Platforms | [Federal case: COWLEY v. META PLATFORMS, INC.](https://www.courtlistener.com/docket/75093852/cowley-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-20 | Amazon / AWS | [Federal case: HEADWATER RESEARCH LLC v. Amazon.com, Inc.](https://www.courtlistener.com/docket/70597563/headwater-research-llc-v-amazoncom-inc/) |  |
 | 2 | R2 | 2026-12-19 | Meta Platforms | [Federal case: Nazarenko v. Meta Platforms Inc.](https://www.courtlistener.com/docket/73641325/nazarenko-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-19 | Alphabet / Google | [Federal case: Epic Games, Inc. v. Google LLC](https://www.courtlistener.com/docket/17443962/epic-games-inc-v-google-llc/) |  |
 | 2 | R2 | 2026-12-19 | Alphabet / Google | [Federal case: Kelsey obo A.K. v. Google LLC](https://www.courtlistener.com/docket/75549431/kelsey-obo-ak-v-google-llc/) |  |
@@ -317,4 +318,3 @@ Leads by rule: R1 15, R2 941, R3 26, R4 142, R5 47, R6 25, R7 14
 | 2 | R2 | 2026-12-10 | Amazon / AWS | [Federal case: Brown v. Amazon.com Services LLC](https://www.courtlistener.com/docket/72344742/brown-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-12-10 | Amazon / AWS | [Federal case: Newanforbi v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74725653/newanforbi-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-12-10 | Amazon / AWS | [Federal case: Rosales v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74828156/rosales-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-10 | Amazon / AWS | [Federal case: Mares v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/73378584/mares-v-amazoncom-services-llc/) |  |
