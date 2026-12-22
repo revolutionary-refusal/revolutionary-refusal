@@ -187,3 +187,20 @@ Sources:
 - https://www.fec.gov/data/committee/C00799031/
 - https://www.fec.gov/data/committee/C00797670/
 - https://www.fec.gov/data/committee/C00853861/
+
+
+## 2026-12-21 — no substantive political-finance update
+
+CUFI / Action Fund: rechecked Q3 primary LD-2, 2024 return index (EIN 46-1868892), searched original IRS grant returns, USAspending recipient/award records and subsequent Gateway Act legislative action. No new verified amendment, grant transfer, award, appropriation or enactment obtained. House-engrossed H.R.3307 remains latest primary text retrieved; congressional site blocked. Preserve Shillman $265k recipient EIN, Christian Healthcare Ministries $40k, original returns, BIRD and state subaward leads; absence of search hits is not evidence of absence. No new verified connection to government debt cases.
+
+UDP / AIPAC PAC / GLCF: official FEC aggregates unchanged through 2026-11-23. UDP cycle $28,802,895.10 + $113,921,036.63 - $99,260,641.87 = $43,463,289.86; AIPAC PAC closing $1,949,159.44; GLCF $254,528.88. UDP detail coverage through September 30, unlike summary. Direct reports API DEMO_KEY and docquery lookup inaccessible today; targeted search did not obtain original October–November 24/48-hour notices or December 3 post-general report. Secondary candidate totals conflict, not used for attribution or addition. Preserve period reconciliation, amendments/reversals, $12m GLCF lead and RFAI response. AIPAC-hosted October commentary and reporting corroborate previously recorded organized individual giving strategy, no new implementation evidence or attributable donor direction. SUSPECTED: no additional wrongdoing inferred. UNVERIFIED: original transaction-level reconciliation and recipient-specific transfers. No other tasks modified; no inquiries, complaints or requests submitted.
+
+Sources:
+- https://lda.gov/filings/public/filing/94e64ae1-c531-461d-846b-983edead7264/print/
+- https://projects.propublica.org/nonprofits/organizations/461868892
+- https://www.govinfo.gov/content/pkg/BILLS-119hr3307eh/html/BILLS-119hr3307eh.htm
+- https://www.fec.gov/data/committee/C00799031/
+- https://www.fec.gov/data/committee/C00799031/?tab=filings
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
+- https://aipac.org/editorials/courage-to-evolve
