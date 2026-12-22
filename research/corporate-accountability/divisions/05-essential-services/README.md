@@ -14,14 +14,15 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (186)
+## Records first seen in the last 30 days (187)
 
-By kind: regulatory-filing 79, lobbying-disclosure 54, regulator-notice 27, regulator-statement 10, oversight-report 9, company-statement 4, government-award 2, court-record 1
+By kind: regulatory-filing 79, lobbying-disclosure 54, regulator-notice 27, regulator-statement 11, oversight-report 9, company-statement 4, government-award 2, court-record 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-21 | European Commission | [Commission approves Czech State aid for construction and operation of two new nuclear units in Dukovany](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891) |  |  |
 | 2026-12-21 | U.S. Federal Trade Commission | [FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree) |  |  |
 | 2026-12-21 | U.S. Securities and Exchange Commission (EDGAR) | [Vistra Corp. filed 8-K (Item 7.01: Regulation FD disclosure; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm) | Vistra |  |
 | 2026-12-21 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Vistra Corp. (VST) 8-K filed 2026-12-21 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/0001140361-26-048913-index.htm) | Vistra |  |

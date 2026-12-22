@@ -14,14 +14,28 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Palantir Technologies, Andreessen Horowitz
 
-## Records first seen in the last 30 days (1029)
+## Records first seen in the last 30 days (1043)
 
-By kind: court-record 709, lobbying-disclosure 207, regulator-notice 42, regulator-statement 37, regulatory-filing 22, oversight-report 9, complaint-database 2, company-statement 1
+By kind: court-record 718, lobbying-disclosure 207, regulator-notice 46, regulator-statement 38, regulatory-filing 22, oversight-report 9, complaint-database 2, company-statement 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-22 | Federal Register (Commerce Department, Industry and Security Bureau) | [Rule: Additions and Revisions to the Entity List](https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list) |  |  |
+| 2026-12-22 | Federal Register (Federal Reserve System) | [Proposed Rule: Updates to Regulatory Thresholds](https://www.federalregister.gov/documents/2026/12/22/2026-25986/updates-to-regulatory-thresholds) |  | rulemaking |
+| 2026-12-22 | Federal Register (Consumer Financial Protection Bureau) | [Rule: Home Mortgage Disclosure (Regulation C) Adjustment to Asset-Size Exemption Threshold](https://www.federalregister.gov/documents/2026/12/22/2026-26085/home-mortgage-disclosure-regulation-c-adjustment-to-asset-size-exemption-threshold) |  |  |
+| 2026-12-22 | Federal Register (Consumer Financial Protection Bureau) | [Rule: Truth in Lending Act (Regulation Z) Adjustment to Asset-Size Exemption Threshold](https://www.federalregister.gov/documents/2026/12/22/2026-26045/truth-in-lending-act-regulation-z-adjustment-to-asset-size-exemption-threshold) |  |  |
+| 2026-12-22 | U.S. Federal Trade Commission | [FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety) |  |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ragland v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75556389/ragland-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Crete-Monee Community Unit School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75556789/crete-monee-community-unit-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Allababidi v. Microsoft Corporation](https://www.courtlistener.com/docket/74800315/allababidi-v-microsoft-corporation/) | Microsoft |  |
+| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Keene v. Google LLC](https://www.courtlistener.com/docket/71417738/keene-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Jong Won Paik v. Google LLC](https://www.courtlistener.com/docket/75402565/paik/) | Alphabet / Google |  |
+| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Gloucester Public Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75551902/gloucester-public-schools-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Licking R-8 School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75552449/licking-r-8-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: P. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75552862/p-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Beulah School District 27 v. Meta Platforms Inc.](https://www.courtlistener.com/docket/75552299/beulah-school-district-27-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-21 | U.S. Federal Trade Commission | [FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree) |  |  |
 | 2026-12-21 | U.S. Federal Trade Commission | [FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree) |  |  |
 | 2026-12-21 | U.S. Government Accountability Office | [Medicare: Updates to Physician Fee Schedule Have Done Little to Control Program Spending](https://www.gao.gov/products/gao-27-109030) |  |  |
@@ -208,21 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-11 | Federal Register (Labor Department, Employment and Training Administration) | [Rule: Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States](https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals) |  |  |
 | 2026-12-11 | Federal Register (Health and Human Services Department, Children and Families Administration) | [Rule: Reducing Federal Burden for Head Start Programs](https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs) |  |  |
 | 2026-12-11 | U.S. Government Accountability Office | [Financial Audit: Consumer Financial Protection Bureau's FY 2026 and FY 2025 Financial Statements](https://www.gao.gov/products/gao-27-109112) |  |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Anthropic, PBC v. United States Department of War, et al.](https://www.courtlistener.com/docket/75052464/anthropic-pbc-v-united-states-department-of-war-et-al/) | Anthropic, PBC |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Arslani v. Microsoft Corporation](https://www.courtlistener.com/docket/72509053/arslani-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Emmerich Newspapers, Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/75500386/emmerich-newspapers-inc-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Moussa v. Microsoft Corporation](https://www.courtlistener.com/docket/73306520/moussa-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: H. v. Google LLC](https://www.courtlistener.com/docket/73548486/h-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Duffy v. Amazon.com.ca, Inc.](https://www.courtlistener.com/docket/68458844/duffy-v-amazoncomca-inc/) | Amazon / AWS |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Genia v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75499147/genia-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Amazon.com Inc v. Letova LLC](https://www.courtlistener.com/docket/73601218/amazoncom-inc-v-letova-llc/) | Amazon / AWS |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Clarke Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75496367/clarke-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mullen Industries LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/68408222/mullen-industries-llc-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Tustin Unified School District v. Meta Platforms Inc.](https://www.courtlistener.com/docket/74962252/tustin-unified-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Murrieta Valley Unified School District v. Meta Platforms Inc.](https://www.courtlistener.com/docket/75019454/murrieta-valley-unified-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Chew v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75498095/chew-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Glasgow v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75498375/glasgow-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_829 older rows omitted here; all are in `ledger/`._
+_843 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

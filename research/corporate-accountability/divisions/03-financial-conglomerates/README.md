@@ -14,14 +14,22 @@
 
 SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Ares Management, Oaktree Capital Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (165)
+## Records first seen in the last 30 days (173)
 
-By kind: regulatory-filing 75, regulator-notice 49, regulator-statement 20, lobbying-disclosure 15, oversight-report 2, complaint-database 2, company-statement 1, government-award 1
+By kind: regulatory-filing 75, regulator-notice 54, regulator-statement 22, lobbying-disclosure 15, oversight-report 2, complaint-database 2, court-record 1, company-statement 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-22 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/22/2026-26042/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |
+| 2026-12-22 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company](https://www.federalregister.gov/documents/2026/12/22/2026-26041/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company) |  |  |
+| 2026-12-22 | Federal Register (Federal Reserve System) | [Proposed Rule: Updates to Regulatory Thresholds](https://www.federalregister.gov/documents/2026/12/22/2026-25986/updates-to-regulatory-thresholds) |  | rulemaking |
+| 2026-12-22 | Federal Register (Consumer Financial Protection Bureau) | [Rule: Home Mortgage Disclosure (Regulation C) Adjustment to Asset-Size Exemption Threshold](https://www.federalregister.gov/documents/2026/12/22/2026-26085/home-mortgage-disclosure-regulation-c-adjustment-to-asset-size-exemption-threshold) |  |  |
+| 2026-12-22 | Federal Register (Consumer Financial Protection Bureau) | [Rule: Truth in Lending Act (Regulation Z) Adjustment to Asset-Size Exemption Threshold](https://www.federalregister.gov/documents/2026/12/22/2026-26045/truth-in-lending-act-regulation-z-adjustment-to-asset-size-exemption-threshold) |  |  |
+| 2026-12-22 | European Commission | [Daily News 22 / 12 / 2026](https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2910) |  |  |
+| 2026-12-21 | European Commission | [Commission disburses nearly €10 billion to Ukraine under the €90 billion Ukraine Support Loan*](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2898) |  |  |
+| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Banks County School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75551141/banks-county-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-21 | U.S. Federal Trade Commission | [FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree) |  |  |
 | 2026-12-21 | U.S. Federal Trade Commission | [FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree) |  |  |
 | 2026-12-18 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Hyperscale Data, Inc. (GPUS, GPUS-PD) 8-K filed 2026-12-18 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/896493/000121465926015641/0001214659-26-015641-index.htm) |  |  |

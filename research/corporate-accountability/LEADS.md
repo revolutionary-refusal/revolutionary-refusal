@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-22T00:39:02+00:00 UTC / 2026-12-22 02:39 Asia/Jerusalem.
+Generated 2026-12-22T14:05:14+00:00 UTC / 2026-12-22 16:05 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 15, R2 951, R3 26, R4 146, R5 47, R6 25, R7 14
+Leads by rule: R1 15, R2 963, R3 26, R4 146, R5 47, R6 25, R7 14
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -76,6 +76,8 @@ Leads by rule: R1 15, R2 951, R3 26, R4 146, R5 47, R6 25, R7 14
 | 3 | R5 | 2025-01-31 | Oracle | [Federal contract: Department of Agriculture to ORACLE AMERICA, INC., $27,450,515 (award 12314425F0071)](https://www.usaspending.gov/award/CONT_AWD_12314425F0071_1205_12314424G0070_1205) |  |
 | 3 | R5 | 2024-07-17 | Microsoft | [Federal contract: Department of Agriculture to MICROSOFT CORPORATION, $114,888,285 (award 12314424F0350)](https://www.usaspending.gov/award/CONT_AWD_12314424F0350_1205_12314424G0011_1205) |  |
 | 3 | R5 | 2021-06-14 | Amazon / AWS | [Federal contract: General Services Administration to AMAZON WEB SERVICES, INC., $104,554,319 (award 47QDCB21F0015)](https://www.usaspending.gov/award/CONT_AWD_47QDCB21F0015_4732_47QTCA19D000C_4732) |  |
+| 2 | R2 | 2026-12-22 | Amazon / AWS | [Federal case: Ragland v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75556389/ragland-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-22 | Meta Platforms | [Federal case: Crete-Monee Community Unit School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75556789/crete-monee-community-unit-school-district-v-meta-platforms-inc/) |  |
 | 2 | R4 | 2026-12-21 | Anthropic, PBC | [TMC the metals Co Inc. (TMC) 8-K filed 2026-12-21 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1798562/000110465926139440/0001104659-26-139440-index.htm) |  |
 | 2 | R4 | 2026-12-21 | Vistra | [Vistra Corp. (VST) 8-K filed 2026-12-21 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/0001140361-26-048913-index.htm) |  |
 | 2 | R2 | 2026-12-21 | Amazon / AWS | [Federal case: TUROSKI v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/69808420/turoski-v-amazoncom-services-llc/) |  |
@@ -84,6 +86,16 @@ Leads by rule: R1 15, R2 951, R3 26, R4 146, R5 47, R6 25, R7 14
 | 2 | R2 | 2026-12-21 | Meta Platforms | [Federal case: Roland-Story Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75541749/roland-story-community-school-district-v-meta-platforms-inc/) |  |
 | 2 | R4 | 2026-12-21 | OpenAI | [Talyxor Corp S-1/A filed 2026-12-21 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/2150122/000215012226000006/0002150122-26-000006-index.htm) |  |
 | 2 | R4 | 2026-12-21 | Anthropic, PBC | [Talyxor Corp S-1/A filed 2026-12-21 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/2150122/000215012226000006/0002150122-26-000006-index.htm) |  |
+| 2 | R2 | 2026-12-21 | Microsoft | [Federal case: Allababidi v. Microsoft Corporation](https://www.courtlistener.com/docket/74800315/allababidi-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-21 | Alphabet / Google | [Federal case: Keene v. Google LLC](https://www.courtlistener.com/docket/71417738/keene-v-google-llc/) |  |
+| 2 | R2 | 2026-12-21 | Alphabet / Google | [Federal case: Jong Won Paik v. Google LLC](https://www.courtlistener.com/docket/75402565/paik/) |  |
+| 2 | R2 | 2026-12-21 | Meta Platforms | [Federal case: Gloucester Public Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75551902/gloucester-public-schools-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-21 | Meta Platforms | [Federal case: Licking R-8 School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75552449/licking-r-8-school-district-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-21 | Meta Platforms | [Federal case: Banks County School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75551141/banks-county-school-district-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-21 | Meta Platforms | [Federal case: P. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75552862/p-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-21 | Meta Platforms | [Federal case: Beulah School District 27 v. Meta Platforms Inc.](https://www.courtlistener.com/docket/75552299/beulah-school-district-27-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-21 | Apple | [Federal case: Ghoneim v. Apple Inc.](https://www.courtlistener.com/docket/75024113/ghoneim-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-21 | Apple | [Federal case: Haseltine v. Apple Inc.](https://www.courtlistener.com/docket/75556267/haseltine-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-20 | Meta Platforms | [Federal case: COWLEY v. META PLATFORMS, INC.](https://www.courtlistener.com/docket/75093852/cowley-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-20 | Amazon / AWS | [Federal case: HEADWATER RESEARCH LLC v. Amazon.com, Inc.](https://www.courtlistener.com/docket/70597563/headwater-research-llc-v-amazoncom-inc/) |  |
 | 2 | R2 | 2026-12-20 | Amazon / AWS | [Federal case: Barclay v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/74756768/barclay-v-amazoncom-services-llc/) |  |
@@ -306,15 +318,3 @@ Leads by rule: R1 15, R2 951, R3 26, R4 146, R5 47, R6 25, R7 14
 | 2 | R2 | 2026-12-11 | Meta Platforms | [Federal case: Clarke Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75496367/clarke-community-school-district-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-11 | Meta Platforms | [Federal case: Mullen Industries LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/68408222/mullen-industries-llc-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-11 | Meta Platforms | [Federal case: Tustin Unified School District v. Meta Platforms Inc.](https://www.courtlistener.com/docket/74962252/tustin-unified-school-district-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-11 | Meta Platforms | [Federal case: Murrieta Valley Unified School District v. Meta Platforms Inc.](https://www.courtlistener.com/docket/75019454/murrieta-valley-unified-school-district-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-11 | Meta Platforms | [Federal case: Chew v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75498095/chew-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-11 | Meta Platforms | [Federal case: Glasgow v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75498375/glasgow-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-11 | Meta Platforms | [Federal case: A.F., individually and as next friend to minor child, J.F. v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75497375/af-individually-and-as-next-friend-to-minor-child-jf-v-meta/) |  |
-| 2 | R2 | 2026-12-11 | Meta Platforms | [Federal case: F.C., individually and as next friend to minor child, A.C. v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75497373/fc-individually-and-as-next-friend-to-minor-child-ac-v-meta/) |  |
-| 2 | R2 | 2026-12-11 | Apple | [Federal case: Apple Inc. v. Ramacciotti](https://www.courtlistener.com/docket/70833801/apple-inc-v-ramacciotti/) |  |
-| 2 | R2 | 2026-12-11 | Apple | [Federal case: Alshara v. Apple, Inc](https://www.courtlistener.com/docket/73444431/alshara-v-apple-inc/) |  |
-| 2 | R2 | 2026-12-11 | Apple | [Federal case: Mila US Inc v. Apple Inc.](https://www.courtlistener.com/docket/73687202/mila-us-inc-v-apple-inc/) |  |
-| 2 | R2 | 2026-12-11 | Apple | [Federal case: ALLANI v. Apple, Inc.](https://www.courtlistener.com/docket/68824791/allani-v-apple-inc/) |  |
-| 2 | R2 | 2026-12-11 | Amazon / AWS | [Federal case: Munoz v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75502074/munoz-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-11 | Apple | [Federal case: Ramirez v. Apple, Inc.](https://www.courtlistener.com/docket/73671732/ramirez-v-apple-inc/) |  |
-| 2 | R2 | 2026-12-10 | Microsoft | [Federal case: Comstock v. Microsoft Corporation](https://www.courtlistener.com/docket/73441361/comstock-v-microsoft-corporation/) |  |
