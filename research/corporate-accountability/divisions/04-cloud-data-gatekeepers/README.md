@@ -14,14 +14,15 @@
 
 Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, Apple, IBM, Salesforce, Snowflake, Palantir Technologies, Equinix, Digital Realty, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (909)
+## Records first seen in the last 30 days (910)
 
-By kind: court-record 811, regulatory-filing 45, government-award 21, regulator-statement 14, company-statement 6, oversight-report 5, regulator-notice 3, complaint-database 2, lobbying-disclosure 2
+By kind: court-record 811, regulatory-filing 45, government-award 21, regulator-statement 15, company-statement 6, oversight-report 5, regulator-notice 3, complaint-database 2, lobbying-disclosure 2
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-22 | U.S. Federal Trade Commission | [FTC Warns Four Companies About Compliance with Children’s Privacy Law](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law) |  |  |
 | 2026-12-22 | U.S. Federal Trade Commission | [FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety) |  |  |
 | 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ragland v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75556389/ragland-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Crete-Monee Community Unit School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75556789/crete-monee-community-unit-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
@@ -221,8 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Munoz v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75502074/munoz-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ramirez v. Apple, Inc.](https://www.courtlistener.com/docket/73671732/ramirez-v-apple-inc/) | Apple |  |
 | 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Arslani v. Microsoft Corporation](https://www.courtlistener.com/docket/72509053/arslani-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Emmerich Newspapers, Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/75500386/emmerich-newspapers-inc-v-microsoft-corporation/) | Microsoft |  |
 
-_709 older rows omitted here; all are in `ledger/`._
+_710 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
