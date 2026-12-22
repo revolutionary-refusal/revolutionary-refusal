@@ -3,47 +3,47 @@
   "health": {
     "cfpb-complaints": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T15:27:51+00:00"
+      "last_success": "2026-12-22T00:39:02+00:00"
     },
     "company-sitemaps": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T15:27:51+00:00"
+      "last_success": "2026-12-22T00:39:02+00:00"
     },
     "courtlistener-recap": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_success": "2026-12-21T15:27:51+00:00"
     },
     "doj-press": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T15:27:51+00:00"
+      "last_success": "2026-12-22T00:39:02+00:00"
     },
     "federal-register": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T15:27:51+00:00"
+      "last_success": "2026-12-22T00:39:02+00:00"
     },
     "lda-lobbying": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T15:27:51+00:00"
+      "last_success": "2026-12-22T00:39:02+00:00"
     },
     "rss-feeds": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T15:27:51+00:00"
+      "last_success": "2026-12-22T00:39:02+00:00"
     },
     "sec-edgar-filings": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T15:27:51+00:00"
+      "last_success": "2026-12-22T00:39:02+00:00"
     },
     "sec-edgar-fulltext": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T15:27:51+00:00"
+      "last_success": "2026-12-22T00:39:02+00:00"
     },
     "uk-cma": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T15:27:51+00:00"
+      "last_success": "2026-12-22T00:39:02+00:00"
     },
     "usaspending-awards": {
       "consecutive_failures": 0,
-      "last_success": "2026-12-21T15:27:51+00:00"
+      "last_success": "2026-12-22T00:39:02+00:00"
     }
   },
   "sitemap_known_urls": {
@@ -273,6 +273,7 @@
       "https://www.anthropic.com/news/partnerships",
       "https://www.anthropic.com/news/paul-smith-to-join-anthropic",
       "https://www.anthropic.com/news/physical-ai",
+      "https://www.anthropic.com/news/piloting-a-speed-limit",
       "https://www.anthropic.com/news/policy",
       "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "https://www.anthropic.com/news/policy-recap-q4-2023",
@@ -328,6 +329,7 @@
       "https://www.anthropic.com/news/tino-cuellar",
       "https://www.anthropic.com/news/uk-ai-safety-summit",
       "https://www.anthropic.com/news/updates-to-our-consumer-terms",
+      "https://www.anthropic.com/news/updating-claudes-constitution",
       "https://www.anthropic.com/news/updating-our-usage-policy",
       "https://www.anthropic.com/news/updating-restrictions-of-sales-to-unsupported-regions",
       "https://www.anthropic.com/news/us-elections-readiness",

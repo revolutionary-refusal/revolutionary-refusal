@@ -14,14 +14,16 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Palantir Technologies, Andreessen Horowitz
 
-## Records first seen in the last 30 days (1027)
+## Records first seen in the last 30 days (1029)
 
-By kind: court-record 709, lobbying-disclosure 207, regulator-notice 42, regulator-statement 35, regulatory-filing 22, oversight-report 9, complaint-database 2, company-statement 1
+By kind: court-record 709, lobbying-disclosure 207, regulator-notice 42, regulator-statement 37, regulatory-filing 22, oversight-report 9, complaint-database 2, company-statement 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-21 | U.S. Federal Trade Commission | [FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree) |  |  |
+| 2026-12-21 | U.S. Federal Trade Commission | [FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree) |  |  |
 | 2026-12-21 | U.S. Government Accountability Office | [Medicare: Updates to Physician Fee Schedule Have Done Little to Control Program Spending](https://www.gao.gov/products/gao-27-109030) |  |  |
 | 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: TUROSKI v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/69808420/turoski-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Massachusetts Institute of Technology v. Amazon Web Services, Inc.](https://www.courtlistener.com/docket/74945553/massachusetts-institute-of-technology-v-amazon-web-services-inc/) | Amazon / AWS |  |
@@ -220,9 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Murrieta Valley Unified School District v. Meta Platforms Inc.](https://www.courtlistener.com/docket/75019454/murrieta-valley-unified-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Chew v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75498095/chew-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Glasgow v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75498375/glasgow-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: A.F., individually and as next friend to minor child, J.F. v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75497375/af-individually-and-as-next-friend-to-minor-child-jf-v-meta/) | Meta Platforms |  |
-| 2026-12-11 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: F.C., individually and as next friend to minor child, A.C. v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75497373/fc-individually-and-as-next-friend-to-minor-child-ac-v-meta/) | Meta Platforms |  |
 
-_827 older rows omitted here; all are in `ledger/`._
+_829 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

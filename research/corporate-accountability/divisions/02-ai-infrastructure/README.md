@@ -14,14 +14,24 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (1441)
+## Records first seen in the last 30 days (1451)
 
-By kind: court-record 806, regulatory-filing 357, company-statement 158, government-award 69, regulator-notice 27, regulator-statement 11, oversight-report 9, lobbying-disclosure 4
+By kind: court-record 806, regulatory-filing 364, company-statement 161, government-award 69, regulator-notice 27, regulator-statement 11, oversight-report 9, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+|  | Anthropic | [Anthropic published a new page: piloting a speed limit (title derived from URL)](https://www.anthropic.com/news/piloting-a-speed-limit) | Anthropic, PBC |  |
+|  | Anthropic | [Anthropic published a new page: updating claudes constitution (title derived from URL)](https://www.anthropic.com/news/updating-claudes-constitution) | Anthropic, PBC |  |
+| 2026-12-21 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Talyxor Corp S-1/A filed 2026-12-21 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/2150122/000215012226000006/0002150122-26-000006-index.htm) | OpenAI |  |
+| 2026-12-21 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Talyxor Corp S-1/A filed 2026-12-21 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/2150122/000215012226000006/0002150122-26-000006-index.htm) | Anthropic, PBC |  |
+| 2026-12-21 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Definitive Healthcare Corp. (DH) 8-K filed 2026-12-21 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1861795/000119312526505713/0001193125-26-505713-index.htm) |  |  |
+| 2026-12-21 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Trane Technologies plc (TT) 8-K/A filed 2026-12-21 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/0001628280-26-080656-index.htm) |  |  |
+| 2026-12-21 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Cars.com Inc. (CARS) 8-K filed 2026-12-21 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm) |  |  |
+| 2026-12-21 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Newbury Street II Acquisition Corp (NTWO, NTWOU, NTWOW) DEFM14A filed 2026-12-21 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2028027/000118518526006170/0001185185-26-006170-index.htm) |  |  |
+| 2026-12-21 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Irenic Acquisition Corp. (IACQ, IACQU, IACQW) 8-K filed 2026-12-21 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2122505/000110465926139299/0001104659-26-139299-index.htm) |  |  |
+| 2026-12-21 | OpenAI | [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber) | OpenAI |  |
 | 2026-12-21 | U.S. Securities and Exchange Commission (EDGAR) | [Vistra Corp. filed 8-K (Item 7.01: Regulation FD disclosure; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm) | Vistra |  |
 | 2026-12-21 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [TMC the metals Co Inc. (TMC) 8-K filed 2026-12-21 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1798562/000110465926139440/0001104659-26-139440-index.htm) | Anthropic, PBC |  |
 | 2026-12-21 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Vistra Corp. (VST) 8-K filed 2026-12-21 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/0001140361-26-048913-index.htm) | Vistra |  |
@@ -212,17 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Gambale v. Amazon.com, Inc.](https://www.courtlistener.com/docket/69137482/gambale-v-amazoncom-inc/) | Amazon / AWS |  |
 | 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Marks v. Amazon.com, Inc.](https://www.courtlistener.com/docket/75150028/marks-v-amazoncom-inc/) | Amazon / AWS |  |
 | 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Elwood v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75516814/elwood-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Barkley v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75509164/barkley-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Northwest Allen County Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75116992/northwest-allen-county-schools-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wahluke School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75519917/wahluke-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: T. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75500088/t-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Richton Separate School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75516740/richton-separate-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Stewart v. Oracle America Inc.](https://www.courtlistener.com/docket/73591215/stewart-v-oracle-america-inc/) | Oracle |  |
-| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Barrows v. Oracle Corporation](https://www.courtlistener.com/docket/72230302/barrows-v-oracle-corporation/) | Oracle |  |
-|  | Anthropic | [Anthropic published a new page: physical ai (title derived from URL)](https://www.anthropic.com/news/physical-ai) | Anthropic, PBC |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Microsoft Corporation v. Nady](https://www.courtlistener.com/docket/69534984/microsoft-corporation-v-nady/) | Microsoft |  |
-| 2026-12-14 | U.S. Securities and Exchange Commission (EDGAR) | [ORACLE CORP filed 8-K (Item 2.02; Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm) | Oracle |  |
 
-_1241 older rows omitted here; all are in `ledger/`._
+_1251 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

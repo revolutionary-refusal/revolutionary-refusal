@@ -14,14 +14,16 @@
 
 SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Ares Management, Oaktree Capital Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (163)
+## Records first seen in the last 30 days (165)
 
-By kind: regulatory-filing 75, regulator-notice 49, regulator-statement 18, lobbying-disclosure 15, oversight-report 2, complaint-database 2, company-statement 1, government-award 1
+By kind: regulatory-filing 75, regulator-notice 49, regulator-statement 20, lobbying-disclosure 15, oversight-report 2, complaint-database 2, company-statement 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-21 | U.S. Federal Trade Commission | [FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree) |  |  |
+| 2026-12-21 | U.S. Federal Trade Commission | [FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree) |  |  |
 | 2026-12-18 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Hyperscale Data, Inc. (GPUS, GPUS-PD) 8-K filed 2026-12-18 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/896493/000121465926015641/0001214659-26-015641-index.htm) |  |  |
 | 2026-12-18 | U.S. Government Accountability Office | [SBA Disaster Loans: Rule Change Was Associated with Higher Approval Rates and Fewer Applications](https://www.gao.gov/products/gao-27-107916) |  |  |
 | 2026-12-18 | U.S. Government Accountability Office | [Retirement Plans: Few Participants Have Used Funds for Disaster Recovery](https://www.gao.gov/products/gao-27-107715) |  |  |

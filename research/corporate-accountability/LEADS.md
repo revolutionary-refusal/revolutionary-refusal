@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-21T15:27:51+00:00 UTC / 2026-12-21 17:27 Asia/Jerusalem.
+Generated 2026-12-22T00:39:02+00:00 UTC / 2026-12-22 02:39 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 15, R2 951, R3 26, R4 144, R5 47, R6 25, R7 14
+Leads by rule: R1 15, R2 951, R3 26, R4 146, R5 47, R6 25, R7 14
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -82,6 +82,8 @@ Leads by rule: R1 15, R2 951, R3 26, R4 144, R5 47, R6 25, R7 14
 | 2 | R2 | 2026-12-21 | Amazon / AWS | [Federal case: Massachusetts Institute of Technology v. Amazon Web Services, Inc.](https://www.courtlistener.com/docket/74945553/massachusetts-institute-of-technology-v-amazon-web-services-inc/) |  |
 | 2 | R2 | 2026-12-21 | Meta Platforms | [Federal case: Creston Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75496510/creston-community-school-district-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-21 | Meta Platforms | [Federal case: Roland-Story Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75541749/roland-story-community-school-district-v-meta-platforms-inc/) |  |
+| 2 | R4 | 2026-12-21 | OpenAI | [Talyxor Corp S-1/A filed 2026-12-21 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/2150122/000215012226000006/0002150122-26-000006-index.htm) |  |
+| 2 | R4 | 2026-12-21 | Anthropic, PBC | [Talyxor Corp S-1/A filed 2026-12-21 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/2150122/000215012226000006/0002150122-26-000006-index.htm) |  |
 | 2 | R2 | 2026-12-20 | Meta Platforms | [Federal case: COWLEY v. META PLATFORMS, INC.](https://www.courtlistener.com/docket/75093852/cowley-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-20 | Amazon / AWS | [Federal case: HEADWATER RESEARCH LLC v. Amazon.com, Inc.](https://www.courtlistener.com/docket/70597563/headwater-research-llc-v-amazoncom-inc/) |  |
 | 2 | R2 | 2026-12-20 | Amazon / AWS | [Federal case: Barclay v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/74756768/barclay-v-amazoncom-services-llc/) |  |
@@ -316,5 +318,3 @@ Leads by rule: R1 15, R2 951, R3 26, R4 144, R5 47, R6 25, R7 14
 | 2 | R2 | 2026-12-11 | Amazon / AWS | [Federal case: Munoz v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75502074/munoz-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-12-11 | Apple | [Federal case: Ramirez v. Apple, Inc.](https://www.courtlistener.com/docket/73671732/ramirez-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-10 | Microsoft | [Federal case: Comstock v. Microsoft Corporation](https://www.courtlistener.com/docket/73441361/comstock-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-12-10 | Microsoft | [Federal case: Snowflake ITM, Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/73187639/snowflake-itm-inc-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-12-10 | Microsoft | [Federal case: Proxense, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/67312721/proxense-llc-v-microsoft-corporation/) |  |
