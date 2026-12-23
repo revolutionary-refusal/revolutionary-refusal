@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-23T01:25:21+00:00 UTC / 2026-12-23 03:25 Asia/Jerusalem.
+Generated 2026-12-23T13:52:22+00:00 UTC / 2026-12-23 15:52 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 15, R2 979, R3 26, R4 147, R5 47, R6 25, R7 14
+Leads by rule: R1 15, R2 984, R3 26, R4 147, R5 48, R6 25, R7 14
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -76,6 +76,11 @@ Leads by rule: R1 15, R2 979, R3 26, R4 147, R5 47, R6 25, R7 14
 | 3 | R5 | 2025-01-31 | Oracle | [Federal contract: Department of Agriculture to ORACLE AMERICA, INC., $27,450,515 (award 12314425F0071)](https://www.usaspending.gov/award/CONT_AWD_12314425F0071_1205_12314424G0070_1205) |  |
 | 3 | R5 | 2024-07-17 | Microsoft | [Federal contract: Department of Agriculture to MICROSOFT CORPORATION, $114,888,285 (award 12314424F0350)](https://www.usaspending.gov/award/CONT_AWD_12314424F0350_1205_12314424G0011_1205) |  |
 | 3 | R5 | 2021-06-14 | Amazon / AWS | [Federal contract: General Services Administration to AMAZON WEB SERVICES, INC., $104,554,319 (award 47QDCB21F0015)](https://www.usaspending.gov/award/CONT_AWD_47QDCB21F0015_4732_47QTCA19D000C_4732) |  |
+| 2 | R2 | 2026-12-23 | Alphabet / Google | [Federal case: Frederick v. Google LLC](https://www.courtlistener.com/docket/75563996/frederick-v-google-llc/) |  |
+| 2 | R2 | 2026-12-23 | Alphabet / Google | [Federal case: Gannett Co., Inc. v. Google LLC](https://www.courtlistener.com/docket/67511610/gannett-co-inc-v-google-llc/) |  |
+| 2 | R2 | 2026-12-23 | Amazon / AWS | [Federal case: Lacroix v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73491505/2/) |  |
+| 2 | R2 | 2026-12-23 | Apple | [Federal case: El-Nady v. Apple Inc.](https://www.courtlistener.com/docket/74859370/el-nady-v-apple-inc/) |  |
+| 2 | R5 | 2026-12-23 | Amazon / AWS | [Federal contract: Department of Homeland Security to AMAZON WEB SERVICES, INC., $1,159,527 (award 70B04C27F00000069)](https://www.usaspending.gov/award/CONT_AWD_70B04C27F00000069_7014_70RTAC26D00000004_7001) |  |
 | 2 | R2 | 2026-12-22 | Amazon / AWS | [Federal case: Ragland v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75556389/ragland-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-12-22 | Meta Platforms | [Federal case: Crete-Monee Community Unit School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75556789/crete-monee-community-unit-school-district-v-meta-platforms-inc/) |  |
 | 2 | R4 | 2026-12-22 | Anthropic, PBC | [HeartCore Enterprises, Inc. (HTCR) 8-K filed 2026-12-22 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1892322/000149315226057881/0001493152-26-057881-index.htm) |  |
@@ -95,6 +100,7 @@ Leads by rule: R1 15, R2 979, R3 26, R4 147, R5 47, R6 25, R7 14
 | 2 | R2 | 2026-12-22 | Apple | [Federal case: Whitney v. Apple, Inc.](https://www.courtlistener.com/docket/71380895/whitney-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-22 | Apple | [Federal case: Grabowski v. Apple Inc](https://www.courtlistener.com/docket/63160057/grabowski-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-22 | Apple | [Federal case: Vossah v. Apple Inc.](https://www.courtlistener.com/docket/71369100/vossah-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-22 | Meta Platforms | [Federal case: Riverside Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75563832/riverside-community-school-district-v-meta-platforms-inc/) |  |
 | 2 | R4 | 2026-12-21 | Anthropic, PBC | [TMC the metals Co Inc. (TMC) 8-K filed 2026-12-21 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1798562/000110465926139440/0001104659-26-139440-index.htm) |  |
 | 2 | R4 | 2026-12-21 | Vistra | [Vistra Corp. (VST) 8-K filed 2026-12-21 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/0001140361-26-048913-index.htm) |  |
 | 2 | R2 | 2026-12-21 | Amazon / AWS | [Federal case: TUROSKI v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/69808420/turoski-v-amazoncom-services-llc/) |  |
@@ -312,9 +318,3 @@ Leads by rule: R1 15, R2 979, R3 26, R4 147, R5 47, R6 25, R7 14
 | 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: Greater Love Christian Academy v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75154844/greater-love-christian-academy-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: La Porte Independent School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75505665/la-porte-independent-school-district-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: Brazosport Independent School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75500947/brazosport-independent-school-district-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-14 | Apple | [Federal case: Wilcox v. Apple Inc.](https://www.courtlistener.com/docket/72386171/wilcox-v-apple-inc/) |  |
-| 2 | R2 | 2026-12-14 | Apple | [Federal case: Doe BGFL-0032 v. Apple Inc.](https://www.courtlistener.com/docket/75064246/doe-bgfl-0032-v-apple-inc/) |  |
-| 2 | R2 | 2026-12-14 | Apple | [Federal case: Apple Inc. v. VK LLC](https://www.courtlistener.com/docket/74990268/apple-inc-v-vk-llc/) |  |
-| 2 | R2 | 2026-12-14 | Apple | [Federal case: Doe GS-0008 v. Apple Inc.](https://www.courtlistener.com/docket/75509140/doe-gs-0008-v-apple-inc/) |  |
-| 2 | R2 | 2026-12-14 | Microsoft | [Federal case: Microsoft Corporation v. Nady](https://www.courtlistener.com/docket/69534984/microsoft-corporation-v-nady/) |  |
-| 2 | R2 | 2026-12-13 | Meta Platforms | [Federal case: The School Board of St. Lucie County, Florida v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75504189/the-school-board-of-st-lucie-county-florida-v-meta-platforms-inc/) |  |

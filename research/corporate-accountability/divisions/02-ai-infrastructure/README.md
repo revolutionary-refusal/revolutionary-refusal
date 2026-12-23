@@ -14,14 +14,21 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (1483)
+## Records first seen in the last 30 days (1491)
 
-By kind: court-record 828, regulatory-filing 370, company-statement 164, government-award 69, regulator-notice 28, regulator-statement 11, oversight-report 9, lobbying-disclosure 4
+By kind: court-record 832, regulatory-filing 373, company-statement 164, government-award 70, regulator-notice 28, regulator-statement 11, oversight-report 9, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-23 | U.S. Securities and Exchange Commission (EDGAR) | [TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD filed 6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm) | Taiwan Semiconductor Manufacturing |  |
+| 2026-12-23 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [New ERA Energy & Digital, Inc. (NUAI, NUAIW) 8-K filed 2026-12-23 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/0001193125-26-507404-index.htm) |  |  |
+| 2026-12-23 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Surgery Partners, Inc. (SGRY) DEFM14A filed 2026-12-23 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1638833/000110465926140315/0001104659-26-140315-index.htm) |  |  |
+| 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Frederick v. Google LLC](https://www.courtlistener.com/docket/75563996/frederick-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Gannett Co., Inc. v. Google LLC](https://www.courtlistener.com/docket/67511610/gannett-co-inc-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Lacroix v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73491505/2/) | Amazon / AWS |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Riverside Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75563832/riverside-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-22 | U.S. Securities and Exchange Commission (EDGAR) | [Blackstone Inc. filed 8-K (Item 7.01: Regulation FD disclosure; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1393818/000119312526506878/d329735d8k.htm) | Blackstone |  |
 | 2026-12-22 | U.S. Securities and Exchange Commission (EDGAR) | [Constellation Energy Corp filed 8-K (Item 8.01: Other events)](https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm) | Constellation Energy |  |
 | 2026-12-22 | U.S. Securities and Exchange Commission (EDGAR) | [Vistra Corp. filed 8-K (Item 8.01: Other events)](https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm) | Vistra |  |
@@ -215,14 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Algozino v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75486021/algozino-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Centers v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75520885/centers-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: A. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75510782/a-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: New Haven Ecology Project, Inc. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75512201/new-haven-ecology-project-inc-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: R. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75510526/r-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Woodford County Public School District, by and through the Woodford County Board of Education v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75520688/woodford-county-public-school-district-by-and-through-the-woodford-county/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Maine School Administrative District No. 75 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75512191/maine-school-administrative-district-no-75-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mellott v. Meta Platforms, Inc. fka Facebook, inc.](https://www.courtlistener.com/docket/75519590/mellott-v-meta-platforms-inc-fka-facebook-inc/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: P. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75515884/p-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: G. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75510797/g-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_1283 older rows omitted here; all are in `ledger/`._
+_1291 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
