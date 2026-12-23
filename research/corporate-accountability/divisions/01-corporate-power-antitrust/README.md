@@ -14,14 +14,15 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (1281)
+## Records first seen in the last 30 days (1282)
 
-By kind: court-record 883, regulatory-filing 173, regulator-statement 161, regulator-notice 31, lobbying-disclosure 25, oversight-report 8
+By kind: court-record 883, regulatory-filing 173, regulator-statement 161, regulator-notice 32, lobbying-disclosure 25, oversight-report 8
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-23 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company](https://www.federalregister.gov/documents/2026/12/23/2026-26174/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company) |  |  |
 | 2026-12-23 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Surgery Partners, Inc. (SGRY) DEFM14A filed 2026-12-23 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1638833/000110465926140315/0001104659-26-140315-index.htm) |  |  |
 | 2026-12-23 | UK Competition and Markets Authority (GOV.UK) | [ABP / Dovecote Park merger inquiry](https://www.gov.uk/cma-cases/abp-slash-dovecote-park-merger-inquiry) |  |  |
 | 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Frederick v. Google LLC](https://www.courtlistener.com/docket/75563996/frederick-v-google-llc/) | Alphabet / Google |  |
@@ -221,8 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Perez v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75332684/perez-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sullivan v. Amazon.com, Inc.](https://www.courtlistener.com/docket/72151105/sullivan-v-amazoncom-inc/) | Amazon / AWS |  |
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Algozino v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75486021/algozino-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Centers v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75520885/centers-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_1081 older rows omitted here; all are in `ledger/`._
+_1082 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

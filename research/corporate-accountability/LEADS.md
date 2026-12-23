@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-23T13:52:22+00:00 UTC / 2026-12-23 15:52 Asia/Jerusalem.
+Generated 2026-12-23T20:43:55+00:00 UTC / 2026-12-23 22:43 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 

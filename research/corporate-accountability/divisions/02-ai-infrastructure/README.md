@@ -14,14 +14,16 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (1491)
+## Records first seen in the last 30 days (1493)
 
-By kind: court-record 832, regulatory-filing 373, company-statement 164, government-award 70, regulator-notice 28, regulator-statement 11, oversight-report 9, lobbying-disclosure 4
+By kind: court-record 832, regulatory-filing 373, company-statement 165, government-award 70, regulator-notice 29, regulator-statement 11, oversight-report 9, lobbying-disclosure 4
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-23 | Federal Register (Treasury Department, Financial Crimes Enforcement Network) | [Rule: Whistleblower Incentives and Protections](https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections) |  |  |
+| 2026-12-23 | OpenAI | [Animating worlds](https://openai.com/index/animating-worlds) | OpenAI |  |
 | 2026-12-23 | U.S. Securities and Exchange Commission (EDGAR) | [TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD filed 6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm) | Taiwan Semiconductor Manufacturing |  |
 | 2026-12-23 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [New ERA Energy & Digital, Inc. (NUAI, NUAIW) 8-K filed 2026-12-23 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/0001193125-26-507404-index.htm) |  |  |
 | 2026-12-23 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Surgery Partners, Inc. (SGRY) DEFM14A filed 2026-12-23 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1638833/000110465926140315/0001104659-26-140315-index.htm) |  |  |
@@ -220,9 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Perez v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75332684/perez-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Sullivan v. Amazon.com, Inc.](https://www.courtlistener.com/docket/72151105/sullivan-v-amazoncom-inc/) | Amazon / AWS |  |
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Algozino v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75486021/algozino-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Centers v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75520885/centers-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: A. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75510782/a-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_1291 older rows omitted here; all are in `ledger/`._
+_1293 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
