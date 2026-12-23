@@ -14,14 +14,15 @@
 
 SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Ares Management, Oaktree Capital Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (175)
+## Records first seen in the last 30 days (176)
 
-By kind: regulatory-filing 75, regulator-notice 54, regulator-statement 22, lobbying-disclosure 15, oversight-report 4, complaint-database 2, court-record 1, company-statement 1, government-award 1
+By kind: regulatory-filing 76, regulator-notice 54, regulator-statement 22, lobbying-disclosure 15, oversight-report 4, complaint-database 2, court-record 1, company-statement 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-22 | U.S. Securities and Exchange Commission (EDGAR) | [Blackstone Inc. filed 8-K (Item 7.01: Regulation FD disclosure; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1393818/000119312526506878/d329735d8k.htm) | Blackstone |  |
 | 2026-12-22 | U.S. Government Accountability Office | [Child Care: Options to Address Potential Benefits and Risks from Growth of Investor-Backed Providers](https://www.gao.gov/products/gao-27-108109) |  |  |
 | 2026-12-22 | U.S. Government Accountability Office | [Native American Issues: Over 30 Federal Programs Provide Housing Support but Reach is Limited](https://www.gao.gov/products/gao-27-108001) |  |  |
 | 2026-12-22 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/22/2026-26042/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |

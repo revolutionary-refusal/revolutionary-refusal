@@ -14,14 +14,33 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (1254)
+## Records first seen in the last 30 days (1273)
 
-By kind: court-record 862, regulatory-filing 171, regulator-statement 157, regulator-notice 31, lobbying-disclosure 25, oversight-report 8
+By kind: court-record 878, regulatory-filing 172, regulator-statement 159, regulator-notice 31, lobbying-disclosure 25, oversight-report 8
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-22 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Lumentum Holdings Inc. (LITE) DEFM14A filed 2026-12-22 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1633978/000110465926140133/0001104659-26-140133-index.htm) |  |  |
+| 2026-12-22 | U.S. Federal Trade Commission | [Federal Trade Commission Approves Order Preserving Competition in Market for Wound Care Products](https://www.ftc.gov/news-events/news/press-releases/2026/12/federal-trade-commission-approves-order-preserving-competition-market-wound-care-products) |  |  |
+| 2026-12-22 | U.S. Federal Trade Commission | [Federal Trade Commission Approves Order Preserving Competition in Market for Wound Care Products](https://www.ftc.gov/news-events/news/press-releases/2026/12/federal-trade-commission-approves-order-preserving-competition-market-wound-care-products) |  |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Silverman v. OpenAI, Inc.](https://www.courtlistener.com/docket/69950496/silverman-v-openai-inc/) | OpenAI |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Carreyrou v. OpenAI, Inc.](https://www.courtlistener.com/docket/73284844/carreyrou-v-openai-inc/) | OpenAI |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Idrobo v. Microsoft](https://www.courtlistener.com/docket/68002250/idrobo-v-microsoft/) | Microsoft |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Layton v. Google, LLC](https://www.courtlistener.com/docket/75558627/layton-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: BenedorTSE, LLC v. Google LLC](https://www.courtlistener.com/docket/73285152/benedortse-llc-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Perez v. Google LLC](https://www.courtlistener.com/docket/75559208/perez-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Dark Gray Google Pixel Cellphone (Self Sealing Evidence Envelope No. S001875105)](https://www.courtlistener.com/docket/74866273/united-states-v-dark-gray-google-pixel-cellphone-self-sealing-evidence/) | Alphabet / Google |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Cuttino v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75563094/cuttino-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Cano v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75559851/cano-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: E.T., individually and as next friend to minor child J.T. v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75561450/et-individually-and-as-next-friend-to-minor-child-jt-v-meta/) | Meta Platforms |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: D.S., individually and as next friend to minor child, D.S. v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75561395/ds-individually-and-as-next-friend-to-minor-child-ds-v-meta/) | Meta Platforms |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Red Hill Community Unit School District No. 10 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75555402/red-hill-community-unit-school-district-no-10-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: West Northfield School District 31 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75556125/west-northfield-school-district-31-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Whitney v. Apple, Inc.](https://www.courtlistener.com/docket/71380895/whitney-v-apple-inc/) | Apple |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Grabowski v. Apple Inc](https://www.courtlistener.com/docket/63160057/grabowski-v-apple-inc/) | Apple |  |
+| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Vossah v. Apple Inc.](https://www.courtlistener.com/docket/71369100/vossah-v-apple-inc/) | Apple |  |
 | 2026-12-22 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Future Money Acquisition Corp (FMAC, FMACR, FMACU) 8-K filed 2026-12-22 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2099232/000149315226057781/0001493152-26-057781-index.htm) |  |  |
 | 2026-12-22 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/22/2026-26042/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |
 | 2026-12-22 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company](https://www.federalregister.gov/documents/2026/12/22/2026-26041/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company) |  |  |
@@ -203,26 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mellott v. Meta Platforms, Inc. fka Facebook, inc.](https://www.courtlistener.com/docket/75519590/mellott-v-meta-platforms-inc-fka-facebook-inc/) | Meta Platforms |  |
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: P. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75515884/p-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: G. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75510797/g-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Parker v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75517190/parker-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Billerica Pubic Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75514709/billerica-pubic-schools-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Monroe-Gregg School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75512398/monroe-gregg-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Calumet City School District No. 155 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75519756/calumet-city-school-district-no-155-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Epic Games, Inc. v. Apple Inc.](https://www.courtlistener.com/docket/17442392/epic-games-inc-v-apple-inc/) | Apple |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Edwards v. Apple, Inc.](https://www.courtlistener.com/docket/69075499/edwards-v-apple-inc/) | Apple |  |
-| 2026-12-15 | U.S. Securities and Exchange Commission (EDGAR) | [UNITEDHEALTH GROUP INC filed 8-K (Item 7.01: Regulation FD disclosure)](https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm) | UnitedHealth Group |  |
-| 2026-12-15 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [RHYTHM PHARMACEUTICALS, INC. (RYTM) 8-K filed 2026-12-15 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/0001104659-26-137100-index.htm) |  |  |
-| 2026-12-15 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [TRIMBLE INC. (TRMB) 8-K filed 2026-12-15 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/864749/000086474926000125/0000864749-26-000125-index.htm) |  |  |
-| 2026-12-15 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [ACP Holdings Acquisition Corp. (ACGC, ACGCU, ACGCW) S-4/A filed 2026-12-15 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2111542/000121390026129801/0001213900-26-129801-index.htm) |  |  |
-| 2026-12-15 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/15/2026-25475/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |
-| 2026-12-15 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company](https://www.federalregister.gov/documents/2026/12/15/2026-25474/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company) |  |  |
-| 2026-12-15 | UK Competition and Markets Authority (GOV.UK) | [Competition and Markets Authority cases and projects](https://www.gov.uk/cma-cases) |  |  |
-| 2026-12-15 | UK Competition and Markets Authority (GOV.UK) | [CMA: meetings with other organisations, Q2 2026 to 2027](https://www.gov.uk/government/publications/cma-meetings-with-other-organisations-q2-2026-to-2027) |  |  |
-| 2026-12-15 | UK Competition and Markets Authority (GOV.UK) | [CMA: senior officials’ business expenses, hospitality and meetings data](https://www.gov.uk/government/collections/cma-senior-officials-business-expenses-hospitality-and-meetings-data) |  |  |
-| 2026-12-15 | UK Competition and Markets Authority (GOV.UK) | [Commitments made in respect of aspects of Apple's mobile platform](https://www.gov.uk/find-digital-markets-measures/commitments-made-in-respect-of-aspects-of-apples-mobile-platform) |  |  |
-| 2026-12-15 | UK Competition and Markets Authority (GOV.UK) | [Commitments made in respect of aspects of Google’s mobile platform](https://www.gov.uk/find-digital-markets-measures/commitments-made-in-respect-of-aspects-of-googles-mobile-platform) | Alphabet / Google |  |
-| 2026-12-15 | UK Competition and Markets Authority (GOV.UK) | [The CMA's programme of work across mobile platforms](https://www.gov.uk/guidance/the-cmas-programme-of-work-across-mobile-platforms) |  |  |
-| 2026-12-15 | UK Competition and Markets Authority (GOV.UK) | [Apple’s app certainty and interoperability commitments update](https://www.gov.uk/government/publications/apples-app-certainty-and-interoperability-commitments-update) |  |  |
 
-_1054 older rows omitted here; all are in `ledger/`._
+_1073 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
