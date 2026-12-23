@@ -689,3 +689,22 @@ Sources:
 - https://www.globenewswire.com/news-release/2026/12/21/3425597/0/en/philips-respironics-finalizes-previously-announced-agreement-in-principle-with-the-us-department-of-justice.html (issuer statement)
 - https://www.justice.gov/usao-mdtn/pr/jamestown-pharmacist-sentenced-federal-prison-8-million-health-care-fraud-scheme
 - https://www.justice.gov/usao-nj/pr/real-estate-investor-admits-mortgage-fraud-covid-19-relief-program-fraud-schemes
+
+
+## 2026-12-22 — Joint Medicare restitution; Medicaid settlement and separate federal grant
+
+D-066 — Dustin Marshall York and Vince Carter (Discover DME co-owners); government healthcare programs Medicare/TRICARE, exact creditor allocation UNKNOWN. DOJ WDOK 2026-12-22 confirms sentences on 2026-11-23 (Carter) and 2026-12-16 (York), both guilty pleas March 2026, joint and several restitution $989,777.68. Record ONE shared obligation, not $1,979,555.36. Original 2024 DOJ charging summary alleged over $4.8m billed and over $1.1m paid; those historical allegation figures are not additive to the restitution order; exact reconciliation, credits and original judgments unavailable. Actual collections UNKNOWN, outstanding UNKNOWN as of 2026-12-22. No award-level Discover DME record verified; Medicare reimbursements not necessarily prime federal awards. No political-finance link established.
+
+D-067 — The Devereux Foundation d/b/a Devereux Advanced Behavioral Health; United States/state Medicaid interests, exact allocation UNKNOWN. DOJ EDPA 2026-12-22 announces $7,750,000 agreed civil settlement concerning 2015–2021 Pennsylvania psychiatric residential treatment Medicaid billing, and agreement to enter HHS OIG corporate integrity agreement. Allegations only, no determination of liability. Executed settlement document, payment dates, relator shares (if any), actual collections and outstanding balance UNKNOWN as of 2026-12-22. Separately, official USAspending indexed award summary ASST_NON_90ZU0593_075, FAIN 90ZU0593, UEI GGR5TV1UFBV4, HHS/ACF Office of Refugee Resettlement, reports $1,436,365 obligated AND $1,436,365 outlayed, performance 2024-01-01 to 2024-06-30, completed cooperative agreement for residential treatment services under assistance listing 93.676. Same named nonprofit, but different program and later dates than Medicaid settlement; no evidence award involved in alleged conduct. Not recovery, not a new 2026 payment, not additive to debt. Direct award page returns JS shell; agency indexed award summary accessible; transaction history not obtained. Preserve award as separate context only, no connection to CUFI established.
+
+D-037 SOH scheduled $500k installment checkpoint 2026-12-22: original agreement re-read, no receipt or default evidence obtained. Do not assume paid/unpaid; prior obligations and schedule unchanged. Spitzer scheduled 2026-12-21 sentencing no new judgment located. SEC LR-26728 dated 2026-12-22 records Duarte judgment entered Dec 7: $854,279.09 disgorgement + $257,806.04 interest + $175,000 penalty = $1,287,085.13; private investor context, creditor distributions/receipts not established; backlog only pending original judgment and overlap review, not added to government recovery totals. DOJ Roberts/Davis private investor restitution $9,405,168 joint and several, distinct forfeitures $379,690 and $7,875,428; backlog only, no additive government recovery. GAO/OIG current searches did not identify new audit-confirmed collection receipt. Preserve all earlier deadlines including Hernandez Dec 30, Block Jan 3 and Apr 13, Shaffer provisional Jan 21. SUSPECTED: no additional wrongdoing inferred. UNVERIFIED: actual collections, balances, credit and allocation details. No inquiries, complaints or requests submitted.
+
+Sources:
+- https://www.justice.gov/usao-wdok/pr/oklahoma-city-pair-ordered-serve-prison-time-and-pay-989000-restitution-medicare-fraud
+- https://www.justice.gov/fraud/2024-national-hcf-case-summaries
+- https://www.justice.gov/usao-edpa/pr/devereux-foundation-pay-775-million-resolve-allegations-related-psychiatric
+- https://www.usaspending.gov/award/ASST_NON_90ZU0593_075
+- https://www.justice.gov/usao-ndtx/media/1476026/dl
+- https://www.justice.gov/usao-nj/pr/real-estate-investor-admits-mortgage-fraud-covid-19-relief-program-fraud-schemes
+- https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26728
+- https://www.justice.gov/usao-mdfl/pr/pair-who-led-multi-million-dollar-fraud-scheme-sentenced-prison
