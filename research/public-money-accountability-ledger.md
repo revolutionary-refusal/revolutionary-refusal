@@ -204,3 +204,22 @@ Sources:
 - https://www.fec.gov/data/committee/C00797670/
 - https://www.fec.gov/data/committee/C00853861/
 - https://aipac.org/editorials/courage-to-evolve
+
+
+## 2026-12-22 — Historical original CUFI Action Fund return; current reporting checkpoint
+
+PROVEN as filer-reported: newly retrieved original IRS-hosted 2015 Form 990, DLN 93493228011106, signed 2016-08-10, EIN 46-1868892, Delaware corporation formed 2013, 501(c)(4) checked. PDF pp.1,4,10 visually inspected. Beginning net assets $41,448 + contributions $654,007 - expenses $445,837 = ending net assets $249,618; reported liabilities zero. Part IX advertising/promotion $212,445 and conferences $130,000; combined $342,445 (76.81% of expenses); no payees identified by those lines. Part IV lines 34/35a answer No to related/controlled entities as defined for tax reporting; Part IX line 21 payments to affiliates blank. This is historical self-reporting, not evidence of no current affiliations or transfers; the current Action Fund site expressly describes a relationship to CUFI, which alone does not prove Schedule R control. Nonemployee lobbying fee line blank does not establish zero in-house lobbying. No donor identities or subsidy receipt established. FY2025 secondary search excerpt now reports rounded revenue $100k, expense $573k, assets (net) $872k, but direct page returns FY2024 and ProPublica still lists 2024; mark FY2025 UNVERIFIED pending original return, do not use for totals or infer mismatch with LD-2. Preserve Shillman $265k recipient EIN, Christian Healthcare Ministries $40k and state subaward leads. Current Q3 LD-2 rechecked, House engrossed H.R.3307 still latest retrieved; no fresh amendment, appropriation or CUFI-specific award verified. Dec 21 Action Fund policy statement not a financial change.
+
+UDP / AIPAC PAC / GLCF: FEC official summary figures through 2026-11-23 unchanged; UDP $28,802,895.10 + $113,921,036.63 - $99,260,641.87 = $43,463,289.86; AIPAC PAC closing $1,949,159.44; GLCF $254,528.88. Filing tab loads empty table shells for regular and 24/48-hour filings; report API DEMO_KEY and docquery committee lookup inaccessible. Targeted searches did not recover October/November original notices or post-general transaction export. No attribution of overlapping individual donors; no new implementation evidence beyond October organizational strategy statements. Retain December 3 checkpoint, amendments/reversals, GLCF $12m lead and RFAI response. SUSPECTED: no additional wrongdoing inferred. UNVERIFIED: transaction-level reconciliation, 2025 CUFI return, current control and exact recipient-specific transfers. No political-finance link to separate debt cases. No inquiries, complaints or requests submitted.
+
+Sources:
+- https://apps.irs.gov/pub/epostcard/cor/461868892_201512_990O_2016122114022677.pdf
+- https://cufiactionfund.org/
+- https://projects.propublica.org/nonprofits/organizations/461868892
+- https://philanthropy.org/990/report/461868892/christians-united-for-israel-action-fund (conflicting secondary index/rendering)
+- https://lda.gov/filings/public/filing/94e64ae1-c531-461d-846b-983edead7264/print/
+- https://www.govinfo.gov/app/details/BILLS-119hr3307eh
+- https://www.fec.gov/data/committee/C00799031/?tab=filings
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
+- https://aipac.org/editorials/courage-to-evolve
