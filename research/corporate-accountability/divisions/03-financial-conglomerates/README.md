@@ -14,9 +14,9 @@
 
 SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Ares Management, Oaktree Capital Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (87)
+## Records first seen in the last 30 days (84)
 
-By kind: regulator-notice 46, regulatory-filing 18, regulator-statement 14, oversight-report 4, court-record 1, company-statement 1, complaint-database 1, lobbying-disclosure 1, government-award 1
+By kind: regulator-notice 43, regulatory-filing 18, regulator-statement 14, oversight-report 4, court-record 1, company-statement 1, complaint-database 1, lobbying-disclosure 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
@@ -88,9 +88,6 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-27 | U.S. Securities and Exchange Commission (EDGAR) | [CITIGROUP INC filed 8-K (Item 9.01)](https://www.sec.gov/Archives/edgar/data/831001/000119312526480258/d227861d8k.htm) | Citigroup |  |
 | 2026-11-25 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Morningstar, Inc. (MORN) 8-K filed 2026-11-25 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/1289419/000128941926000058/0001289419-26-000058-index.htm) |  |  |
 | 2026-11-25 | U.S. Lobbying Disclosure Act filings (LDA.gov) | [Lobbying: META PLATFORMS INC (FORMERLY FACEBOOK INC AND VARIOUS SUBSIDIARIES — 2nd Quarter - Amendment 2026, registrant HOLLIER & ASSOCIATES, reported $22,500](https://lda.gov/filings/public/filing/6c4a1fff-30ba-4089-a165-42109baab848/print/) | Meta Platforms |  |
-| 2026-11-24 | Federal Register (Securities and Exchange Commission) | [Proposed Rule: Restructuring the Governance and Funding Model of the Consolidated Audit Trail](https://www.federalregister.gov/documents/2026/11/24/2026-23951/restructuring-the-governance-and-funding-model-of-the-consolidated-audit-trail) |  | rulemaking |
-| 2026-11-24 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company](https://www.federalregister.gov/documents/2026/11/24/2026-23904/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company) |  |  |
-| 2026-11-24 | Federal Register (Treasury Department, Comptroller of the Currency) | [Rule: Notification of Inflation Adjustments for Civil Money Penalties](https://www.federalregister.gov/documents/2026/11/24/2026-23851/notification-of-inflation-adjustments-for-civil-money-penalties) |  |  |
 | 2026-11-12 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [OPENAI SPV D filed 2026-11-12 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/2155110/000215511026000001/0002155110-26-000001-index.htm) | OpenAI |  |
 | 2026-11-09 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [ANTHROPIC SPV D filed 2026-11-09 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/2154504/000215450426000001/0002154504-26-000001-index.htm) | Anthropic, PBC |  |
 | 2026-06-18 | USAspending.gov (U.S. Treasury) | [Federal contract: General Services Administration to PALANTIR TECHNOLOGIES INC., $9,655,566 (award 47QACA26F0278)](https://www.usaspending.gov/award/CONT_AWD_47QACA26F0278_4732_47QTCA24D004L_4732) | Palantir Technologies |  |
