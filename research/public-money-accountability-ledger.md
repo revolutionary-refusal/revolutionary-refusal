@@ -223,3 +223,23 @@ Sources:
 - https://www.fec.gov/data/committee/C00797670/
 - https://www.fec.gov/data/committee/C00853861/
 - https://aipac.org/editorials/courage-to-evolve
+
+
+## 2026-12-23 — FY2025 CUFI Action Fund tax data newly indexed; primary Q1 lobbying and UDP bank receipt
+
+PROVEN as filer-reported data extracted by ProPublica from IRS Form 990 (not independently bank-verified): FY2025 return for EIN 46-1868892 now indexed, filed 2026-11-10, object 202623149349306802, site updated 2026-12-22. $65,921 contributions + $34,312 investment income = $100,233 revenue; $572,603 expenses, deficit $472,370; opening net assets $1,344,382 - deficit = $872,012 closing net assets, also $1,075,598 assets - $203,586 liabilities. Liabilities increased from $11,876 to $203,586 (+$191,710); nature, creditors, maturity and cash payments unknown. Net assets fell $472,370 (35.14%). FY2025 lobbying index totals $679,410 exceed Form 990 total expenses by $106,807; LDA estimates and tax reporting can differ in methodology, timing and allocation; no misconduct inferred, compare original forms and schedules before drawing conclusions. Full filing wrapper now accessible, embedded schedules/raw XML not verified on this run; prior rounded secondary lead superseded by exact IRS-derived index. No CUFI-specific award identified; no proof of absence.
+
+Newly retrieved primary Q1 2026 LD-2 signed 2026-04-16, Senate ID 401104012-12, House ID 432540001, self registrant/client, $70,000 estimated expenses. Together with previously verified Q2 $70,000 and Q3 $200,000 confirms $340,000 Q1–Q3, not a new transaction. Q1 names H.R.3307, H.R.1229/S.554 defense partnership and FY2026 NSGP among issues. No per-bill allocation or causal influence established. House engrossed Gateway Act latest GPO record dated Dec 16.
+
+UDP newly retrieved original FEC April monthly report filed 2026-04-20, coverage 2026-03-01 through 03-31, image 202604209866594841, pp.2 and 40 visually inspected. March opening cash $91,612,372.03 + receipts $5,436,044.51 - disbursements $3,615,844.26 = closing $93,432,572.28. Schedule A line 17 Chain Bridge Bank receipt 2026-03-31 $220,531.59, transaction A6EEFD6B9166245C385B; aggregate year-to-date $739,792.45, classified interest/dividends/capital gains from investments, not a political contribution. Do not add receipt to cumulative field or cycle totals. Secondary raw-filing index suggests Oct 31 receipt $99,364 rounded, YTD $2,050,081 rounded; original October report/transaction not retrieved, keep UNVERIFIED. No bank-directed political activity inferred. FEC official aggregates through 2026-11-23 unchanged (UDP $43,463,289.86 cash, AIPAC PAC $1,949,159.44, GLCF $254,528.88). Detail coverage still Sep 30; filing tab shells and DEMO_KEY report API inaccessible. Dec 3 checkpoint, Oct/Nov notices, amendment/reversal lineage, GLCF $12m attribution, RFAI response and organized individual-giving implementation remain open. No new direction evidence. SUSPECTED: no additional wrongdoing inferred. No inquiries, complaints or requests submitted.
+
+Sources:
+- https://projects.propublica.org/nonprofits/organizations/461868892
+- https://projects.propublica.org/nonprofits/organizations/461868892/202623149349306802/full
+- https://lda.gov/filings/public/filing/81ddcdc7-6c6c-420a-892e-6112cb0878a7/print/
+- https://www.govinfo.gov/app/details/BILLS-119hr3307eh
+- https://docquery.fec.gov/pdf/841/202604209866594841/202604209866594841.pdf#page=40
+- https://www.fec.gov/data/committee/C00799031/
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
+- https://capitolhillaccess.com/tr/tr_ef_receipts?sCycle=2026&sFECFrm=F3X&sFECID=C00799031 (secondary lead only)
