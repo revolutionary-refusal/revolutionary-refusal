@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-23T20:43:55+00:00 UTC / 2026-12-23 22:43 Asia/Jerusalem.
+Generated 2026-12-24T01:29:40+00:00 UTC / 2026-12-24 03:29 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 15, R2 984, R3 26, R4 147, R5 48, R6 25, R7 14
+Leads by rule: R1 15, R2 999, R3 26, R4 147, R5 48, R6 25, R7 14
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -81,6 +81,21 @@ Leads by rule: R1 15, R2 984, R3 26, R4 147, R5 48, R6 25, R7 14
 | 2 | R2 | 2026-12-23 | Amazon / AWS | [Federal case: Lacroix v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73491505/2/) |  |
 | 2 | R2 | 2026-12-23 | Apple | [Federal case: El-Nady v. Apple Inc.](https://www.courtlistener.com/docket/74859370/el-nady-v-apple-inc/) |  |
 | 2 | R5 | 2026-12-23 | Amazon / AWS | [Federal contract: Department of Homeland Security to AMAZON WEB SERVICES, INC., $1,159,527 (award 70B04C27F00000069)](https://www.usaspending.gov/award/CONT_AWD_70B04C27F00000069_7014_70RTAC26D00000004_7001) |  |
+| 2 | R2 | 2026-12-23 | OpenAI | [Federal case: Gholami v. OpenAI, Inc.](https://www.courtlistener.com/docket/72116364/gholami-v-openai-inc/) |  |
+| 2 | R2 | 2026-12-23 | NVIDIA | [Federal case: PulseLink Systems, LLC v. NVIDIA Corporation](https://www.courtlistener.com/docket/74864939/pulselink-systems-llc-v-nvidia-corporation/) |  |
+| 2 | R2 | 2026-12-23 | Microsoft | [Federal case: United States v. Microsoft Corporation anthonyhessert.grayoptics@outlook.com](https://www.courtlistener.com/docket/75568162/united-states-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-23 | Microsoft | [Federal case: INTERUM GROUP INC. v. Microsoft Corporation](https://www.courtlistener.com/docket/75570285/interum-group-inc-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-23 | Alphabet / Google | [Federal case: De Morais Filho v. Google LLC](https://www.courtlistener.com/docket/73143083/de-morais-filho-v-google-llc/) |  |
+| 2 | R2 | 2026-12-23 | Alphabet / Google | [Federal case: Blanchard v. Google, LLC](https://www.courtlistener.com/docket/75032480/blanchard-v-google-llc/) |  |
+| 2 | R2 | 2026-12-23 | Alphabet / Google | [Federal case: Williams IV v. Google LLC (Public Integrity Unit)](https://www.courtlistener.com/docket/73431000/williams-iv-v-google-llc-public-integrity-unit/) |  |
+| 2 | R2 | 2026-12-23 | Meta Platforms | [Federal case: M. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75565472/m-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-23 | Meta Platforms | [Federal case: Bourbon County Board of Education v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75566944/bourbon-county-board-of-education-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-23 | Meta Platforms | [Federal case: BELIEVE Academy STL v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75568021/believe-academy-stl-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-23 | Meta Platforms | [Federal case: Herron-Riverside High School v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75568678/herron-riverside-high-school-v-meta-platforms-inc-formerly-known-as/) |  |
+| 2 | R2 | 2026-12-23 | Apple | [Federal case: Jane Doe GS-0009 v. Apple Inc.](https://www.courtlistener.com/docket/75567299/jane-doe-gs-0009-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-23 | Apple | [Federal case: Lopez v. Apple, Inc.](https://www.courtlistener.com/docket/16027233/lopez-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-23 | Apple | [Federal case: Yates v. APPLE, INC.](https://www.courtlistener.com/docket/75570255/yates-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-23 | Apple | [Federal case: Ibrahim v. Apple Inc.](https://www.courtlistener.com/docket/70415101/ibrahim-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-22 | Amazon / AWS | [Federal case: Ragland v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75556389/ragland-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-12-22 | Meta Platforms | [Federal case: Crete-Monee Community Unit School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75556789/crete-monee-community-unit-school-district-v-meta-platforms-inc/) |  |
 | 2 | R4 | 2026-12-22 | Anthropic, PBC | [HeartCore Enterprises, Inc. (HTCR) 8-K filed 2026-12-22 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/1892322/000149315226057881/0001493152-26-057881-index.htm) |  |
@@ -303,18 +318,3 @@ Leads by rule: R1 15, R2 984, R3 26, R4 147, R5 48, R6 25, R7 14
 | 2 | R2 | 2026-12-14 | Microsoft | [Federal case: Virsec Systems, Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/74978238/virsec-systems-inc-v-microsoft-corporation/) |  |
 | 2 | R2 | 2026-12-14 | Alphabet / Google | [Federal case: Corder obo M.C. v. Google LLC](https://www.courtlistener.com/docket/75504582/corder-obo-mc-v-google-llc/) |  |
 | 2 | R2 | 2026-12-14 | Alphabet / Google | [Federal case: Frank v. Google LLC](https://www.courtlistener.com/docket/73533013/frank-v-google-llc/) |  |
-| 2 | R2 | 2026-12-14 | Alphabet / Google | [Federal case: HEADWATER RESEARCH LLC v. Google LLC](https://www.courtlistener.com/docket/73525610/headwater-research-llc-v-google-llc/) |  |
-| 2 | R2 | 2026-12-14 | Alphabet / Google | [Federal case: Carmichael v. Google LLC](https://www.courtlistener.com/docket/73322803/carmichael-v-google-llc/) |  |
-| 2 | R2 | 2026-12-14 | Alphabet / Google | [Federal case: Rivas v. Google LLC](https://www.courtlistener.com/docket/73297682/rivas-v-google-llc/) |  |
-| 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: M.R. v. Amazon.com, Inc.](https://www.courtlistener.com/docket/73583344/mr-v-amazoncom-inc/) |  |
-| 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: Amazon.com, Inc. v. Luna](https://www.courtlistener.com/docket/74716611/amazoncom-inc-v-luna/) |  |
-| 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: Binh Thanh Import Export Production & Trade Joint Stock Co. v. Amazon.com Services LLC](https://www.courtlistener.com/docket/66719591/binh-thanh-import-export-production-trade-joint-stock-co-v-amazoncom/) |  |
-| 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: Vaughn v. Amazon.com Services LLC](https://www.courtlistener.com/docket/72155225/vaughn-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: HARHOURI v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/75504512/harhouri-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: Unified School District of Marshfield v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75509145/unified-school-district-of-marshfield-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: A. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75509712/a-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: B. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75509879/b-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: S. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75510423/s-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: Greater Love Christian Academy v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75154844/greater-love-christian-academy-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: La Porte Independent School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75505665/la-porte-independent-school-district-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: Brazosport Independent School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75500947/brazosport-independent-school-district-v-meta-platforms-inc/) |  |

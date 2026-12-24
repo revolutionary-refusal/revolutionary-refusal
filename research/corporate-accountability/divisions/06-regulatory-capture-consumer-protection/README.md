@@ -14,14 +14,25 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Palantir Technologies, Andreessen Horowitz
 
-## Records first seen in the last 30 days (1065)
+## Records first seen in the last 30 days (1076)
 
-By kind: court-record 735, lobbying-disclosure 207, regulator-notice 47, regulator-statement 42, regulatory-filing 22, oversight-report 9, complaint-database 2, company-statement 1
+By kind: court-record 746, lobbying-disclosure 207, regulator-notice 47, regulator-statement 42, regulatory-filing 22, oversight-report 9, complaint-database 2, company-statement 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Gholami v. OpenAI, Inc.](https://www.courtlistener.com/docket/72116364/gholami-v-openai-inc/) | OpenAI |  |
+| 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: PulseLink Systems, LLC v. NVIDIA Corporation](https://www.courtlistener.com/docket/74864939/pulselink-systems-llc-v-nvidia-corporation/) | NVIDIA |  |
+| 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Microsoft Corporation anthonyhessert.grayoptics@outlook.com](https://www.courtlistener.com/docket/75568162/united-states-v-microsoft-corporation/) | Microsoft |  |
+| 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: INTERUM GROUP INC. v. Microsoft Corporation](https://www.courtlistener.com/docket/75570285/interum-group-inc-v-microsoft-corporation/) | Microsoft |  |
+| 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: De Morais Filho v. Google LLC](https://www.courtlistener.com/docket/73143083/de-morais-filho-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Blanchard v. Google, LLC](https://www.courtlistener.com/docket/75032480/blanchard-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Williams IV v. Google LLC (Public Integrity Unit)](https://www.courtlistener.com/docket/73431000/williams-iv-v-google-llc-public-integrity-unit/) | Alphabet / Google |  |
+| 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: M. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75565472/m-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Bourbon County Board of Education v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75566944/bourbon-county-board-of-education-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: BELIEVE Academy STL v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75568021/believe-academy-stl-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Herron-Riverside High School v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75568678/herron-riverside-high-school-v-meta-platforms-inc-formerly-known-as/) | Meta Platforms |  |
 | 2026-12-23 | Federal Register (Treasury Department, Financial Crimes Enforcement Network) | [Rule: Whistleblower Incentives and Protections](https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections) |  |  |
 | 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Frederick v. Google LLC](https://www.courtlistener.com/docket/75563996/frederick-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Gannett Co., Inc. v. Google LLC](https://www.courtlistener.com/docket/67511610/gannett-co-inc-v-google-llc/) | Alphabet / Google |  |
@@ -211,18 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wahluke School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75519917/wahluke-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: T. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75500088/t-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Richton Separate School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75516740/richton-separate-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-15 | U.S. Lobbying Disclosure Act filings (LDA.gov) | [Lobbying: BLACKROCK FUNDS SERVICES GROUP, LLC — Registration 2026, registrant PUBLIC STRATEGIES WASHINGTON, INC.](https://lda.gov/filings/public/filing/9b682baa-2b48-4e2a-92dc-61d629533bcb/print/) | BlackRock |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Microsoft Corporation v. Nady](https://www.courtlistener.com/docket/69534984/microsoft-corporation-v-nady/) | Microsoft |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Emily Lyons v. OpenAi Foundation](https://www.courtlistener.com/docket/72086157/emily-lyons-v-openai-foundation/) | OpenAI |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Penning v. NVIDIA Corporation](https://www.courtlistener.com/docket/71747365/penning-v-nvidia-corporation/) | NVIDIA |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ostergaard v. Microsoft Corporation](https://www.courtlistener.com/docket/73566375/ostergaard-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Virsec Systems, Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/74978238/virsec-systems-inc-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Corder obo M.C. v. Google LLC](https://www.courtlistener.com/docket/75504582/corder-obo-mc-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Frank v. Google LLC](https://www.courtlistener.com/docket/73533013/frank-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: HEADWATER RESEARCH LLC v. Google LLC](https://www.courtlistener.com/docket/73525610/headwater-research-llc-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Carmichael v. Google LLC](https://www.courtlistener.com/docket/73322803/carmichael-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-14 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rivas v. Google LLC](https://www.courtlistener.com/docket/73297682/rivas-v-google-llc/) | Alphabet / Google |  |
 
-_865 older rows omitted here; all are in `ledger/`._
+_876 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
