@@ -708,3 +708,19 @@ Sources:
 - https://www.justice.gov/usao-nj/pr/real-estate-investor-admits-mortgage-fraud-covid-19-relief-program-fraud-schemes
 - https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26728
 - https://www.justice.gov/usao-mdfl/pr/pair-who-led-multi-million-dollar-fraud-scheme-sentenced-prison
+
+
+## 2026-12-23 — USAID audit-confirmed recovery and childcare restitution
+
+D-068 — USAID foreign assistance audit portfolio, multiple unnamed implementing partners; creditor US government. Original USAID OIG information brief 8-000-26-002-A dated 2026-08-24, pp.1–3 visually inspected. 605 nonfederal audits Oct 2023–Mar 2026 examined $2,921,366,511 expenditure; $50,627,731 questioned, including unsupported or ineligible costs, not established debt. PROVEN as OIG-reported actual recovery approximately $2.7m (~5.3% of questioned costs); 187 of 278 recommendations implemented, 91 awaiting determination. Page 1 says as of March 2026, p.3 says as of May 2026; same rounded recovery and recommendation counts, not two recoveries. Exact as-of date requires clarification from records, no inquiry submitted. OIG cites example Kenya essential medications program approximately $83k VAT recovery following FY2025 audit, not added to aggregate absent evidence it is separate. Regional questioned costs include Near East $15,027,472; West Bank/Gaza $1,666,093 is a subset, not additive. No individual debtor or current collectible balance established; arithmetic difference from questioned costs not debt. Many USAID functions transferred to State July 1 2025; track successor management determinations and recoveries, not infer fraud from geography or program. No prior report ID or exact aggregate in ledger. No political-organization connection established.
+
+D-069 — Sharon Jackson, government childcare/nutrition programs and IRS, precise creditor allocation UNKNOWN. DOJ SD Indiana announcement 2026-12-23 reports guilty pleas and $664,296.07 restitution ordered. DOJ identifies approximately $352,879.60 CCDF funds improperly obtained and $287,381.79 tax liability, plus CACFP fraud of unspecified amount. Arithmetic residual $24,034.68 is not confirmed CACFP restitution; actual judgment and allocation unavailable. Do not add underlying program losses or tax debt to restitution or assume these are exact components. Actual collections and outstanding balance UNKNOWN as of 2026-12-23. No political-organization connection established.
+
+SEC litigation index latest visible releases Dec 22; no new verified collection. DOJ Minnesota Medicaid HSS $3.4m plea Dec 22, district announcement Dec 23, restitution not established in retrieved summary; backlog only. Spitzer Dec 21 sentencing checkpoint rechecked, no new judgment obtained. GAO OIG-27-02 already recorded; no duplicate. No new USAspending transaction verified. Preserve prior deadlines including SOH Dec 22 (receipt unverified), Hernandez Dec 30, Block Jan 3 and Apr 13, Shaffer provisional Jan 21. SUSPECTED: no additional wrongdoing inferred. No complaints, inquiries or requests submitted.
+
+Sources:
+- https://www.oversight.gov/sites/default/files/documents/reports/2026-10/8-000-26-002-A.pdf
+- https://www.justice.gov/usao-sdin/pr/former-indianapolis-daycare-operator-sentenced-federal-prison-government-program-fraud
+- https://www.justice.gov/usao-mn/pr/minnesota-man-pleads-guilty-34-million-conspiracy-defraud-medicaid-housing-services
+- https://www.sec.gov/enforcement-litigation/litigation-releases
+- https://www.justice.gov/usao-nj/pr/real-estate-investor-admits-mortgage-fraud-covid-19-relief-program-fraud-schemes
