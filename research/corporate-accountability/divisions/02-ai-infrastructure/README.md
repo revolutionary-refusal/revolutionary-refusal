@@ -14,14 +14,15 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (1511)
+## Records first seen in the last 30 days (1044)
 
-By kind: court-record 843, regulatory-filing 380, company-statement 165, government-award 70, regulator-notice 29, regulator-statement 11, oversight-report 9, lobbying-disclosure 4
+By kind: court-record 739, regulatory-filing 167, company-statement 86, regulator-notice 23, government-award 13, regulator-statement 11, oversight-report 5
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-23 | OpenAI | [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1) | OpenAI |  |
 | 2026-12-23 | U.S. Securities and Exchange Commission (EDGAR) | [MICRON TECHNOLOGY INC filed SCHEDULE 13G](https://www.sec.gov/Archives/edgar/data/723125/000110465926140573/xslSCHEDULE_13G_X02/primary_doc.xml) | Micron Technology |  |
 | 2026-12-23 | U.S. Securities and Exchange Commission (EDGAR) | [ARM HOLDINGS PLC /UK filed 6-K](https://www.sec.gov/Archives/edgar/data/1973239/000197323926000161/arm-20261223.htm) | Arm Holdings |  |
 | 2026-12-23 | U.S. Securities and Exchange Commission (EDGAR) | [Super Micro Computer, Inc. filed DEF 14A](https://www.sec.gov/Archives/edgar/data/1375365/000137536526000029/smci-20261223.htm) | Super Micro Computer |  |
@@ -48,6 +49,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Frederick v. Google LLC](https://www.courtlistener.com/docket/75563996/frederick-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Gannett Co., Inc. v. Google LLC](https://www.courtlistener.com/docket/67511610/gannett-co-inc-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Lacroix v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73491505/2/) | Amazon / AWS |  |
+| 2026-12-22 | USAspending.gov (U.S. Treasury) | [Federal contract: Department of Homeland Security to PALANTIR TECHNOLOGIES INC., $28,755,983 (award 70SBUR27F00000016)](https://www.usaspending.gov/award/CONT_AWD_70SBUR27F00000016_7003_70RTAC26A00000001_7001) | Palantir Technologies |  |
 | 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Riverside Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75563832/riverside-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-22 | U.S. Securities and Exchange Commission (EDGAR) | [Blackstone Inc. filed 8-K (Item 7.01: Regulation FD disclosure; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1393818/000119312526506878/d329735d8k.htm) | Blackstone |  |
 | 2026-12-22 | U.S. Securities and Exchange Commission (EDGAR) | [Constellation Energy Corp filed 8-K (Item 8.01: Other events)](https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm) | Constellation Energy |  |
@@ -220,9 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-16 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Criteo S.A. (CRTO) 8-K filed 2026-12-16 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm) |  |  |
 | 2026-12-16 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Reservoir Media, Inc. (RSVR) 8-K filed 2026-12-16 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/0001104659-26-137629-index.htm) |  |  |
 | 2026-12-16 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Axiom Intelligence Acquisition Corp 1 (AXIN, AXINR, AXINU) 8-K filed 2026-12-16 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2057030/000121390026129877/0001213900-26-129877-index.htm) |  |  |
-| 2026-12-16 | Federal Register (Civil Rights Commission) | [Notice: Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights](https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights) |  |  |
-|  | Anthropic | [Anthropic published a new page: model hardware standard arm (title derived from URL)](https://www.anthropic.com/news/model-hardware-standard-arm) | Anthropic, PBC |  |
 
-_1311 older rows omitted here; all are in `ledger/`._
+_844 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

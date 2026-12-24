@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-24T01:29:40+00:00 UTC / 2026-12-24 03:29 Asia/Jerusalem.
+Generated 2026-12-24T13:56:14+00:00 UTC / 2026-12-24 15:56 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,13 +14,14 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 15, R2 999, R3 26, R4 147, R5 48, R6 25, R7 14
+Leads by rule: R1 10, R2 882, R3 9, R4 53, R5 12, R6 4, R7 8
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
 | 5 | R1 | 2026-12-16 | Alphabet / Google | [FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law) | complaint-or-charge (allegation) |
 | 5 | R1 | 2026-12-08 | NVIDIA | [Three Defendants Charged In Superseding Indictment With Conspiring To Divert U.S. Technology To China](https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) | complaint-or-charge (allegation) |
 | 5 | R1 | 2026-12-08 | NVIDIA | [Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china) | complaint-or-charge (allegation) |
+| 3 | R5 | 2026-12-22 | Palantir Technologies | [Federal contract: Department of Homeland Security to PALANTIR TECHNOLOGIES INC., $28,755,983 (award 70SBUR27F00000016)](https://www.usaspending.gov/award/CONT_AWD_70SBUR27F00000016_7003_70RTAC26A00000001_7001) |  |
 | 3 | R3 | 2026-12-17 | NextEra Energy | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926138573/tm2627455d16_425.htm) |  |
 | 3 | R3 | 2026-12-17 | NextEra Energy | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926138570/tm2627455d17_425.htm) |  |
 | 3 | R1 | 2026-12-15 | Alphabet / Google | [Commitments made in respect of aspects of Google’s mobile platform](https://www.gov.uk/find-digital-markets-measures/commitments-made-in-respect-of-aspects-of-googles-mobile-platform) |  |
@@ -37,45 +38,9 @@ Leads by rule: R1 15, R2 999, R3 26, R4 147, R5 48, R6 25, R7 14
 | 3 | R1 | 2026-12-02 | Microsoft | [Microsoft’s business software ecosystem](https://www.gov.uk/cma-cases/microsofts-business-software-ecosystem) |  |
 | 3 | R1 | 2026-12-02 | Microsoft | [Proposed decision: SMS investigation into Microsoft’s business software ecosystem](https://www.gov.uk/government/consultations/proposed-decision-sms-investigation-into-microsofts-business-software-ecosystem) |  |
 | 3 | R3 | 2026-11-25 | Anthropic, PBC | [Anthropic, PBC filed 8-K (Item 1.01: Entry into a material definitive agreement; Item 3.02; Item 3.03; Item 5.03; Item 7.01: Regulation FD disclosure; Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) |  |
-| 3 | R1 | 2026-11-23 | Alphabet / Google | [Google’s general search services: proposed user choice conduct requirement](https://www.gov.uk/government/consultations/googles-general-search-services-proposed-user-choice-conduct-requirement) |  |
-| 3 | R3 | 2026-11-20 | NextEra Energy | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926130293/tm2627455d11_425.htm) |  |
-| 3 | R3 | 2026-11-19 | Anthropic, PBC | [Anthropic, PBC filed 424B4](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) |  |
-| 3 | R1 | 2026-11-19 | Dominion Energy, NextEra Energy | [Justice Department’s Statement on the Closing of Its Investigation of NextEra’s Acquisition of Dominion](https://www.justice.gov/opa/pr/justice-departments-statement-closing-its-investigation-nexteras-acquisition-dominion) | closure-or-clearance |
-| 3 | R3 | 2026-11-18 | NextEra Energy | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926129175/tm2627455d9_425.htm) |  |
-| 3 | R3 | 2026-11-17 | Anthropic, PBC | [Anthropic, PBC filed S-1/A](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) |  |
-| 3 | R3 | 2026-11-17 | NextEra Energy | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926129158/tm2627455d10_425.htm) |  |
-| 3 | R3 | 2026-11-17 | NextEra Energy | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926128732/tm2629988d1_425.htm) |  |
-| 3 | R3 | 2026-11-13 | Apollo Global Management | [Apollo Global Management, Inc. filed 8-K (Item 1.01: Entry into a material definitive agreement; Item 2.03: Creation of a direct financial obligation; Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1858681/000119312526460879/d143669d8k.htm) |  |
-| 3 | R3 | 2026-11-13 | NextEra Energy | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926126423/tm2627455d8_425.htm) |  |
-| 3 | R3 | 2026-11-10 | Anthropic, PBC | [Anthropic, PBC filed S-1/A](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm) |  |
-| 3 | R3 | 2026-11-10 | Duke Energy | [Duke Energy CORP filed 8-K (Item 1.01: Entry into a material definitive agreement; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1326160/000110465926124699/tm2629239d1_8k.htm) |  |
-| 3 | R3 | 2026-11-06 | NextEra Energy | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926123900/tm2627455d7_425.htm) |  |
-| 3 | R3 | 2026-11-05 | NextEra Energy | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000075330826000087/needated11x05x2026xdominio.htm) |  |
-| 3 | R3 | 2026-11-05 | Vistra | [Vistra Corp. filed 8-K (Item 2.01: Completion of acquisition or disposition of assets; Item 2.03: Creation of a direct financial obligation; Item 3.02; Item 7.01: Regulation FD disclosure; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1692819/000114036126042013/ef20084950_8k.htm) |  |
-| 3 | R1 | 2026-11-05 | Alphabet / Google | [Google's general search and search advertising services](https://www.gov.uk/cma-cases/googles-general-search-and-search-advertising-services) |  |
-| 3 | R1 | 2026-11-05 | Alphabet / Google | [Google’s mobile platform](https://www.gov.uk/cma-cases/googles-mobile-platform) |  |
-| 3 | R1 | 2026-11-05 | Amazon / AWS | [New Details Emerge in Amazon Ads Auction-Rigging Case](https://www.ftc.gov/news-events/news/press-releases/2026/11/new-details-emerge-amazon-ads-auction-rigging-case) |  |
-| 3 | R3 | 2026-11-04 | NextEra Energy | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926122214/tm2627455d6_425.htm) |  |
-| 3 | R3 | 2026-11-03 | NextEra Energy | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926122044/tm2627455d5_425.htm) |  |
-| 3 | R3 | 2026-11-03 | NextEra Energy | [NEXTERA ENERGY INC filed 425](https://www.sec.gov/Archives/edgar/data/753308/000110465926122035/tm2627455d4_425.htm) |  |
-| 3 | R3 | 2026-11-03 | Dominion Energy | [DOMINION ENERGY, INC filed 425](https://www.sec.gov/Archives/edgar/data/715957/000119312526445640/d114334d425.htm) |  |
-| 3 | R5 | 2026-09-30 | Palantir Technologies | [Federal contract: Department of Homeland Security to PALANTIR TECHNOLOGIES INC., $32,106,350 (award 70RCSJ26FC0000028)](https://www.usaspending.gov/award/CONT_AWD_70RCSJ26FC0000028_7001_70RTAC26A00000001_7001) |  |
-| 3 | R5 | 2026-09-28 | Palantir Technologies | [Federal contract: Department of the Treasury to PALANTIR TECHNOLOGIES INC., $11,380,366 (award 2023H226F00067)](https://www.usaspending.gov/award/CONT_AWD_2023H226F00067_2050_2023H225A00002_2050) |  |
-| 3 | R5 | 2026-09-16 | Palantir Technologies | [Federal contract: Department of Housing and Urban Development to PALANTIR TECHNOLOGIES INC., $10,427,242 (award 86615426F00004)](https://www.usaspending.gov/award/CONT_AWD_86615426F00004_8600_47QTCA24D004L_4732) |  |
-| 3 | R5 | 2026-09-01 | Amazon / AWS | [Federal contract: Department of Homeland Security to AMAZON WEB SERVICES, INC., $83,417,225 (award 70RCSJ26FR0000028)](https://www.usaspending.gov/award/CONT_AWD_70RCSJ26FR0000028_7001_70RTAC26D00000004_7001) |  |
-| 3 | R5 | 2026-09-01 | Amazon / AWS | [Federal contract: Department of Homeland Security to AMAZON WEB SERVICES, INC., $23,983,145 (award 70RTAC26FR0000045)](https://www.usaspending.gov/award/CONT_AWD_70RTAC26FR0000045_7001_70RTAC26D00000004_7001) |  |
+| 3 | R5 | 2026-10-09 | Palantir Technologies | [Federal contract: Department of Transportation to PALANTIR TECHNOLOGIES INC., $14,599,876 (award 693JJ427F00002N)](https://www.usaspending.gov/award/CONT_AWD_693JJ427F00002N_6953_47QTCA24D004L_4732) |  |
 | 3 | R5 | 2026-08-28 | Oracle | [Federal contract: Department of Homeland Security to ORACLE AMERICA, INC, $12,281,977 (award 70RTAC26FR0000043)](https://www.usaspending.gov/award/CONT_AWD_70RTAC26FR0000043_7001_70RTAC26D00000005_7001) |  |
-| 3 | R5 | 2026-04-18 | Palantir Technologies | [Federal contract: Department of Agriculture to PALANTIR TECHNOLOGIES INC., $94,687,811 (award 12314426F0126)](https://www.usaspending.gov/award/CONT_AWD_12314426F0126_1205_12314426A0009_1205) |  |
-| 3 | R5 | 2026-01-05 | Amazon / AWS | [Federal contract: Department of Energy to AMAZON WEB SERVICES, INC., $10,000,000 (award 89233126PNA000208)](https://www.usaspending.gov/award/CONT_AWD_89233126PNA000208_8900_-NONE-_-NONE-) |  |
-| 3 | R5 | 2025-09-30 | Palantir Technologies | [Federal contract: Department of Veterans Affairs to PALANTIR TECHNOLOGIES INC., $74,703,140 (award 36C10B25F0313)](https://www.usaspending.gov/award/CONT_AWD_36C10B25F0313_3600_GS35F0086U_4730) |  |
-| 3 | R5 | 2025-09-30 | Palantir Technologies | [Federal contract: Department of State to PALANTIR USG INC, $23,632,090 (award 19AQMM25F7362)](https://www.usaspending.gov/award/CONT_AWD_19AQMM25F7362_1900_19AQMM25A1228_1900) |  |
-| 3 | R5 | 2025-09-30 | Palantir Technologies | [Federal contract: Department of State to PALANTIR USG INC, $22,524,671 (award 19AQMM25F7270)](https://www.usaspending.gov/award/CONT_AWD_19AQMM25F7270_1900_19AQMM25A1228_1900) |  |
-| 3 | R5 | 2025-09-30 | Palantir Technologies | [Federal contract: Department of Justice to PALANTIR TECHNOLOGIES INC., $19,009,763 (award 15JPSS25F00000911)](https://www.usaspending.gov/award/CONT_AWD_15JPSS25F00000911_1501_47QTCA24D004L_4732) |  |
-| 3 | R5 | 2025-09-30 | Palantir Technologies | [Federal contract: Department of State to PALANTIR USG INC, $14,789,416 (award 19AQMM25F7364)](https://www.usaspending.gov/award/CONT_AWD_19AQMM25F7364_1900_19AQMM25A1228_1900) |  |
-| 3 | R5 | 2025-08-04 | Palantir Technologies | [Federal contract: Department of Health and Human Services to PALANTIR TECHNOLOGIES INC., $19,778,616 (award 75P00125F37006)](https://www.usaspending.gov/award/CONT_AWD_75P00125F37006_7570_75P00122A00010_7570) |  |
-| 3 | R5 | 2025-01-31 | Oracle | [Federal contract: Department of Agriculture to ORACLE AMERICA, INC., $27,450,515 (award 12314425F0071)](https://www.usaspending.gov/award/CONT_AWD_12314425F0071_1205_12314424G0070_1205) |  |
-| 3 | R5 | 2024-07-17 | Microsoft | [Federal contract: Department of Agriculture to MICROSOFT CORPORATION, $114,888,285 (award 12314424F0350)](https://www.usaspending.gov/award/CONT_AWD_12314424F0350_1205_12314424G0011_1205) |  |
-| 3 | R5 | 2021-06-14 | Amazon / AWS | [Federal contract: General Services Administration to AMAZON WEB SERVICES, INC., $104,554,319 (award 47QDCB21F0015)](https://www.usaspending.gov/award/CONT_AWD_47QDCB21F0015_4732_47QTCA19D000C_4732) |  |
+| 2 | R2 | 2026-12-24 | Apple | [Federal case: Kafeel v. Apple Inc.](https://www.courtlistener.com/docket/72137117/kafeel-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-23 | Alphabet / Google | [Federal case: Frederick v. Google LLC](https://www.courtlistener.com/docket/75563996/frederick-v-google-llc/) |  |
 | 2 | R2 | 2026-12-23 | Alphabet / Google | [Federal case: Gannett Co., Inc. v. Google LLC](https://www.courtlistener.com/docket/67511610/gannett-co-inc-v-google-llc/) |  |
 | 2 | R2 | 2026-12-23 | Amazon / AWS | [Federal case: Lacroix v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73491505/2/) |  |
@@ -318,3 +283,38 @@ Leads by rule: R1 15, R2 999, R3 26, R4 147, R5 48, R6 25, R7 14
 | 2 | R2 | 2026-12-14 | Microsoft | [Federal case: Virsec Systems, Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/74978238/virsec-systems-inc-v-microsoft-corporation/) |  |
 | 2 | R2 | 2026-12-14 | Alphabet / Google | [Federal case: Corder obo M.C. v. Google LLC](https://www.courtlistener.com/docket/75504582/corder-obo-mc-v-google-llc/) |  |
 | 2 | R2 | 2026-12-14 | Alphabet / Google | [Federal case: Frank v. Google LLC](https://www.courtlistener.com/docket/73533013/frank-v-google-llc/) |  |
+| 2 | R2 | 2026-12-14 | Alphabet / Google | [Federal case: HEADWATER RESEARCH LLC v. Google LLC](https://www.courtlistener.com/docket/73525610/headwater-research-llc-v-google-llc/) |  |
+| 2 | R2 | 2026-12-14 | Alphabet / Google | [Federal case: Carmichael v. Google LLC](https://www.courtlistener.com/docket/73322803/carmichael-v-google-llc/) |  |
+| 2 | R2 | 2026-12-14 | Alphabet / Google | [Federal case: Rivas v. Google LLC](https://www.courtlistener.com/docket/73297682/rivas-v-google-llc/) |  |
+| 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: M.R. v. Amazon.com, Inc.](https://www.courtlistener.com/docket/73583344/mr-v-amazoncom-inc/) |  |
+| 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: Amazon.com, Inc. v. Luna](https://www.courtlistener.com/docket/74716611/amazoncom-inc-v-luna/) |  |
+| 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: Binh Thanh Import Export Production & Trade Joint Stock Co. v. Amazon.com Services LLC](https://www.courtlistener.com/docket/66719591/binh-thanh-import-export-production-trade-joint-stock-co-v-amazoncom/) |  |
+| 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: Vaughn v. Amazon.com Services LLC](https://www.courtlistener.com/docket/72155225/vaughn-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: HARHOURI v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/75504512/harhouri-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: Unified School District of Marshfield v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75509145/unified-school-district-of-marshfield-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: A. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75509712/a-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: B. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75509879/b-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: S. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75510423/s-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: Greater Love Christian Academy v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75154844/greater-love-christian-academy-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: La Porte Independent School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75505665/la-porte-independent-school-district-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: Brazosport Independent School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75500947/brazosport-independent-school-district-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-14 | Apple | [Federal case: Wilcox v. Apple Inc.](https://www.courtlistener.com/docket/72386171/wilcox-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-14 | Apple | [Federal case: Doe BGFL-0032 v. Apple Inc.](https://www.courtlistener.com/docket/75064246/doe-bgfl-0032-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-14 | Apple | [Federal case: Apple Inc. v. VK LLC](https://www.courtlistener.com/docket/74990268/apple-inc-v-vk-llc/) |  |
+| 2 | R2 | 2026-12-14 | Apple | [Federal case: Doe GS-0008 v. Apple Inc.](https://www.courtlistener.com/docket/75509140/doe-gs-0008-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-14 | Microsoft | [Federal case: Microsoft Corporation v. Nady](https://www.courtlistener.com/docket/69534984/microsoft-corporation-v-nady/) |  |
+| 2 | R2 | 2026-12-13 | Meta Platforms | [Federal case: The School Board of St. Lucie County, Florida v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75504189/the-school-board-of-st-lucie-county-florida-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-12 | Amazon / AWS | [Federal case: Caveon Smith v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75503782/caveon-smith-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-12 | Amazon / AWS | [Federal case: Caveon Smith v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75406857/caveon-smith-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-12 | Amazon / AWS | [Federal case: Vilaire v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73305361/vilaire-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-12 | Meta Platforms | [Federal case: Simpson v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/71469494/simpson-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-12 | Meta Platforms | [Federal case: Sedlock v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75243022/sedlock-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-11 | Anthropic, PBC | [Federal case: Anthropic, PBC v. United States Department of War, et al.](https://www.courtlistener.com/docket/75052464/anthropic-pbc-v-united-states-department-of-war-et-al/) |  |
+| 2 | R2 | 2026-12-11 | xAI | [Federal case: Haley v. X.AI Corp.](https://www.courtlistener.com/docket/73458129/haley-v-xai-corp/) |  |
+| 2 | R2 | 2026-12-11 | Microsoft | [Federal case: Arslani v. Microsoft Corporation](https://www.courtlistener.com/docket/72509053/arslani-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-11 | Microsoft | [Federal case: Emmerich Newspapers, Inc. v. Microsoft Corporation](https://www.courtlistener.com/docket/75500386/emmerich-newspapers-inc-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-11 | Microsoft | [Federal case: Moussa v. Microsoft Corporation](https://www.courtlistener.com/docket/73306520/moussa-v-microsoft-corporation/) |  |
+| 2 | R2 | 2026-12-11 | Alphabet / Google | [Federal case: H. v. Google LLC](https://www.courtlistener.com/docket/73548486/h-v-google-llc/) |  |
+| 2 | R2 | 2026-12-11 | Amazon / AWS | [Federal case: Duffy v. Amazon.com.ca, Inc.](https://www.courtlistener.com/docket/68458844/duffy-v-amazoncomca-inc/) |  |
+| 2 | R2 | 2026-12-11 | Amazon / AWS | [Federal case: Genia v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75499147/genia-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-11 | Amazon / AWS | [Federal case: Amazon.com Inc v. Letova LLC](https://www.courtlistener.com/docket/73601218/amazoncom-inc-v-letova-llc/) |  |

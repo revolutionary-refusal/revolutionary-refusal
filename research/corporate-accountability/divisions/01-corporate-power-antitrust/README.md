@@ -14,14 +14,15 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (1301)
+## Records first seen in the last 30 days (1025)
 
-By kind: court-record 898, regulatory-filing 177, regulator-statement 161, regulator-notice 32, lobbying-disclosure 25, oversight-report 8
+By kind: court-record 812, regulator-statement 97, regulatory-filing 90, regulator-notice 20, oversight-report 5, lobbying-disclosure 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Kafeel v. Apple Inc.](https://www.courtlistener.com/docket/72137117/kafeel-v-apple-inc/) | Apple |  |
 | 2026-12-23 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [RESOURCES CONNECTION, INC. (RGP) 8-K filed 2026-12-23 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1084765/000108476526000087/0001084765-26-000087-index.htm) |  |  |
 | 2026-12-23 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Commerce.com, Inc. (CMRC) 8-K filed 2026-12-23 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm) |  |  |
 | 2026-12-23 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Texas Ventures Acquisition III Corp (TVA, TVACU, TVACW) S-4/A filed 2026-12-23 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2033991/000119312526508805/0001193125-26-508805-index.htm) |  |  |
@@ -221,8 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-16 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Axiom Intelligence Acquisition Corp 1 (AXIN, AXINR, AXINU) 8-K filed 2026-12-16 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2057030/000121390026129877/0001213900-26-129877-index.htm) |  |  |
 | 2026-12-16 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company](https://www.federalregister.gov/documents/2026/12/16/2026-25612/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company) |  |  |
 | 2026-12-16 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/16/2026-25610/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |
-| 2026-12-16 | UK Competition and Markets Authority (GOV.UK) | [Intersurgical / Teleflex (acute care and interventional urology businesses) merger inquiry](https://www.gov.uk/cma-cases/intersurgical-slash-teleflex-acute-care-and-interventional-urology-businesses-merger-inquiry) |  |  |
 
-_1101 older rows omitted here; all are in `ledger/`._
+_825 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

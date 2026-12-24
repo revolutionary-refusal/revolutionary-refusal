@@ -14,9 +14,9 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Palantir Technologies, Andreessen Horowitz
 
-## Records first seen in the last 30 days (1076)
+## Records first seen in the last 30 days (758)
 
-By kind: court-record 746, lobbying-disclosure 207, regulator-notice 47, regulator-statement 42, regulatory-filing 22, oversight-report 9, complaint-database 2, company-statement 1
+By kind: court-record 672, regulator-notice 35, regulator-statement 28, oversight-report 8, regulatory-filing 8, lobbying-disclosure 5, company-statement 1, complaint-database 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
@@ -223,6 +223,6 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: T. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75500088/t-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Richton Separate School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75516740/richton-separate-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_876 older rows omitted here; all are in `ledger/`._
+_558 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
