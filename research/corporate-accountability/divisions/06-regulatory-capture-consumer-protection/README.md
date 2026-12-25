@@ -14,14 +14,19 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Palantir Technologies, Andreessen Horowitz
 
-## Records first seen in the last 30 days (748)
+## Records first seen in the last 30 days (753)
 
-By kind: court-record 662, regulator-notice 34, regulator-statement 29, oversight-report 8, regulatory-filing 8, lobbying-disclosure 5, company-statement 1, complaint-database 1
+By kind: court-record 667, regulator-notice 34, regulator-statement 29, oversight-report 8, regulatory-filing 8, lobbying-disclosure 5, company-statement 1, complaint-database 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Tan v. Amazon.com, Inc.](https://www.courtlistener.com/docket/73678482/tan-v-amazoncom-inc/) | Amazon / AWS |  |
+| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Simpson v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74997580/simpson-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Medal v. Amazon.com Services LLC](https://www.courtlistener.com/docket/68111059/medal-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Bremen City Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75557878/bremen-city-schools-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Northshore School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75562808/northshore-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Komor v. OpenAI OpCo, LLC](https://www.courtlistener.com/docket/75571470/komor-v-openai-opco-llc/) | OpenAI |  |
 | 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Culkin v. Amazon Web Services, Inc.](https://www.courtlistener.com/docket/75571278/culkin-v-amazon-web-services-inc/) | Amazon / AWS |  |
 | 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Cho v. Amazon Web Services, Inc.](https://www.courtlistener.com/docket/73379993/cho-v-amazon-web-services-inc/) | Amazon / AWS |  |
@@ -217,12 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Woodford County Public School District, by and through the Woodford County Board of Education v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75520688/woodford-county-public-school-district-by-and-through-the-woodford-county/) | Meta Platforms |  |
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Maine School Administrative District No. 75 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75512191/maine-school-administrative-district-no-75-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mellott v. Meta Platforms, Inc. fka Facebook, inc.](https://www.courtlistener.com/docket/75519590/mellott-v-meta-platforms-inc-fka-facebook-inc/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: P. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75515884/p-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: G. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75510797/g-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Parker v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75517190/parker-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Billerica Pubic Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75514709/billerica-pubic-schools-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Monroe-Gregg School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75512398/monroe-gregg-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_548 older rows omitted here; all are in `ledger/`._
+_553 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

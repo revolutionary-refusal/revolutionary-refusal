@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-24T20:40:24+00:00 UTC / 2026-12-24 22:40 Asia/Jerusalem.
+Generated 2026-12-25T01:21:08+00:00 UTC / 2026-12-25 03:21 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 11, R2 862, R3 9, R4 52, R5 12, R6 4, R7 8
+Leads by rule: R1 11, R2 867, R3 9, R4 52, R5 12, R6 4, R7 8
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -65,6 +65,11 @@ Leads by rule: R1 11, R2 862, R3 9, R4 52, R5 12, R6 4, R7 8
 | 2 | R2 | 2026-12-24 | Meta Platforms | [Federal case: Youngstown Community School v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74706891/youngstown-community-school-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-24 | Meta Platforms | [Federal case: Jackson Milton Local Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74705659/jackson-milton-local-schools-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-24 | Apple | [Federal case: Pease-Fradera v. Apple, Inc.](https://www.courtlistener.com/docket/69813223/pease-fradera-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-24 | Amazon / AWS | [Federal case: Tan v. Amazon.com, Inc.](https://www.courtlistener.com/docket/73678482/tan-v-amazoncom-inc/) |  |
+| 2 | R2 | 2026-12-24 | Amazon / AWS | [Federal case: Simpson v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74997580/simpson-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-24 | Amazon / AWS | [Federal case: Medal v. Amazon.com Services LLC](https://www.courtlistener.com/docket/68111059/medal-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-24 | Meta Platforms | [Federal case: Bremen City Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75557878/bremen-city-schools-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-24 | Meta Platforms | [Federal case: Northshore School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75562808/northshore-school-district-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-23 | Alphabet / Google | [Federal case: Frederick v. Google LLC](https://www.courtlistener.com/docket/75563996/frederick-v-google-llc/) |  |
 | 2 | R2 | 2026-12-23 | Alphabet / Google | [Federal case: Gannett Co., Inc. v. Google LLC](https://www.courtlistener.com/docket/67511610/gannett-co-inc-v-google-llc/) |  |
 | 2 | R2 | 2026-12-23 | Amazon / AWS | [Federal case: Lacroix v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73491505/2/) |  |
@@ -313,8 +318,3 @@ Leads by rule: R1 11, R2 862, R3 9, R4 52, R5 12, R6 4, R7 8
 | 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: M.R. v. Amazon.com, Inc.](https://www.courtlistener.com/docket/73583344/mr-v-amazoncom-inc/) |  |
 | 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: Amazon.com, Inc. v. Luna](https://www.courtlistener.com/docket/74716611/amazoncom-inc-v-luna/) |  |
 | 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: Binh Thanh Import Export Production & Trade Joint Stock Co. v. Amazon.com Services LLC](https://www.courtlistener.com/docket/66719591/binh-thanh-import-export-production-trade-joint-stock-co-v-amazoncom/) |  |
-| 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: Vaughn v. Amazon.com Services LLC](https://www.courtlistener.com/docket/72155225/vaughn-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: HARHOURI v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/75504512/harhouri-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: Unified School District of Marshfield v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75509145/unified-school-district-of-marshfield-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: A. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75509712/a-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-14 | Meta Platforms | [Federal case: B. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75509879/b-v-meta-platforms-inc/) |  |

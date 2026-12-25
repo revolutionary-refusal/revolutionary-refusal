@@ -14,14 +14,19 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (1004)
+## Records first seen in the last 30 days (1009)
 
-By kind: court-record 798, regulator-statement 92, regulatory-filing 88, regulator-notice 20, oversight-report 5, lobbying-disclosure 1
+By kind: court-record 803, regulator-statement 92, regulatory-filing 88, regulator-notice 20, oversight-report 5, lobbying-disclosure 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Tan v. Amazon.com, Inc.](https://www.courtlistener.com/docket/73678482/tan-v-amazoncom-inc/) | Amazon / AWS |  |
+| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Simpson v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74997580/simpson-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Medal v. Amazon.com Services LLC](https://www.courtlistener.com/docket/68111059/medal-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Bremen City Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75557878/bremen-city-schools-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Northshore School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75562808/northshore-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Komor v. OpenAI OpCo, LLC](https://www.courtlistener.com/docket/75571470/komor-v-openai-opco-llc/) | OpenAI |  |
 | 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Culkin v. Amazon Web Services, Inc.](https://www.courtlistener.com/docket/75571278/culkin-v-amazon-web-services-inc/) | Amazon / AWS |  |
 | 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Cho v. Amazon Web Services, Inc.](https://www.courtlistener.com/docket/73379993/cho-v-amazon-web-services-inc/) | Amazon / AWS |  |
@@ -217,12 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-17 | UK Competition and Markets Authority (GOV.UK) | [Healthcare Ireland to sell all Hutchinson Homes sites to resolve competition concerns](https://www.gov.uk/government/news/healthcare-ireland-to-sell-all-hutchinson-homes-sites-to-resolve-competition-concerns) |  |  |
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Corning Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533670/corning-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Harlan Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533676/harlan-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Entrepreneur Media, LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/71883091/entrepreneur-media-llc-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | U.S. Government Accountability Office | [Oil and Gas: BLM Uses Various Procedures to Ensure Compliance with Acreage Limits, Which Are Rarely Exceeded](https://www.gao.gov/products/gao-27-108893) |  |  |
-| 2026-12-16 | U.S. Securities and Exchange Commission (EDGAR) | [Broadcom Inc. filed 10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm) | Broadcom |  |
-| 2026-12-16 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [StoneBridge Acquisition II Corp (APAC, APACR, APACU) 8-K filed 2026-12-16 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2043630/000143774926040058/0001437749-26-040058-index.htm) |  |  |
-| 2026-12-16 | U.S. Federal Trade Commission | [Statements on the Closing of the FTC’s Investigation of Sysco’s Proposed Acquisition of Restaurant Depot](https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot) |  |  |
 
-_804 older rows omitted here; all are in `ledger/`._
+_809 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

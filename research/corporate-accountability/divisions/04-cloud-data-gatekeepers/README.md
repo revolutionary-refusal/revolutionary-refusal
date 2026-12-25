@@ -14,14 +14,19 @@
 
 Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, Apple, IBM, Salesforce, Snowflake, Palantir Technologies, Equinix, Digital Realty, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (796)
+## Records first seen in the last 30 days (801)
 
-By kind: court-record 754, regulatory-filing 18, regulator-statement 8, company-statement 5, government-award 4, oversight-report 3, regulator-notice 3, complaint-database 1
+By kind: court-record 759, regulatory-filing 18, regulator-statement 8, company-statement 5, government-award 4, oversight-report 3, regulator-notice 3, complaint-database 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Tan v. Amazon.com, Inc.](https://www.courtlistener.com/docket/73678482/tan-v-amazoncom-inc/) | Amazon / AWS |  |
+| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Simpson v. Amazon.com Services LLC](https://www.courtlistener.com/docket/74997580/simpson-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Medal v. Amazon.com Services LLC](https://www.courtlistener.com/docket/68111059/medal-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Bremen City Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75557878/bremen-city-schools-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Northshore School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75562808/northshore-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Culkin v. Amazon Web Services, Inc.](https://www.courtlistener.com/docket/75571278/culkin-v-amazon-web-services-inc/) | Amazon / AWS |  |
 | 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Cho v. Amazon Web Services, Inc.](https://www.courtlistener.com/docket/73379993/cho-v-amazon-web-services-inc/) | Amazon / AWS |  |
 | 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: NIXU FL IP PROTECTION LLC v. AMAZON WEB SERVICES, INC.](https://www.courtlistener.com/docket/75571179/nixu-fl-ip-protection-llc-v-amazon-web-services-inc/) | Amazon / AWS |  |
@@ -217,12 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Epic Games, Inc. v. Apple Inc.](https://www.courtlistener.com/docket/17442392/epic-games-inc-v-apple-inc/) | Apple |  |
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Edwards v. Apple, Inc.](https://www.courtlistener.com/docket/69075499/edwards-v-apple-inc/) | Apple |  |
 | 2026-12-15 | U.S. Securities and Exchange Commission (EDGAR) | [ORACLE CORP filed 10-Q](https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm) | Oracle |  |
-| 2026-12-15 | UK Competition and Markets Authority (GOV.UK) | [Apple’s app certainty and interoperability commitments update](https://www.gov.uk/government/publications/apples-app-certainty-and-interoperability-commitments-update) |  |  |
-| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Espinoza v. Microsoft Corporation](https://www.courtlistener.com/docket/73537021/espinoza-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Joel Michael Fricker v. Microsoft Corporation](https://www.courtlistener.com/docket/75074049/joel-michael-fricker-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: VirtaMove, Corp. v. Microsoft Corporation](https://www.courtlistener.com/docket/69489791/virtamove-corp-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-15 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Dean v. Google LLC](https://www.courtlistener.com/docket/75520029/dean-v-google-llc/) | Alphabet / Google |  |
 
-_596 older rows omitted here; all are in `ledger/`._
+_601 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
