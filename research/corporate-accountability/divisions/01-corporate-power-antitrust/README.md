@@ -14,9 +14,9 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (1009)
+## Records first seen in the last 30 days (970)
 
-By kind: court-record 803, regulator-statement 92, regulatory-filing 88, regulator-notice 20, oversight-report 5, lobbying-disclosure 1
+By kind: court-record 766, regulator-statement 92, regulatory-filing 86, regulator-notice 20, oversight-report 5, lobbying-disclosure 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
@@ -223,6 +223,6 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Corning Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533670/corning-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Harlan Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533676/harlan-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_809 older rows omitted here; all are in `ledger/`._
+_770 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

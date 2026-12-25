@@ -14,9 +14,9 @@
 
 Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, Apple, IBM, Salesforce, Snowflake, Palantir Technologies, Equinix, Digital Realty, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (801)
+## Records first seen in the last 30 days (768)
 
-By kind: court-record 759, regulatory-filing 18, regulator-statement 8, company-statement 5, government-award 4, oversight-report 3, regulator-notice 3, complaint-database 1
+By kind: court-record 726, regulatory-filing 17, regulator-statement 8, company-statement 5, government-award 5, oversight-report 3, regulator-notice 3, complaint-database 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
@@ -223,6 +223,6 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Edwards v. Apple, Inc.](https://www.courtlistener.com/docket/69075499/edwards-v-apple-inc/) | Apple |  |
 | 2026-12-15 | U.S. Securities and Exchange Commission (EDGAR) | [ORACLE CORP filed 10-Q](https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm) | Oracle |  |
 
-_601 older rows omitted here; all are in `ledger/`._
+_568 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
