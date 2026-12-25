@@ -14,9 +14,9 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (75)
+## Records first seen in the last 30 days (73)
 
-By kind: regulatory-filing 32, regulator-notice 19, regulator-statement 9, oversight-report 7, company-statement 4, lobbying-disclosure 3, government-award 1
+By kind: regulatory-filing 32, regulator-notice 17, regulator-statement 9, oversight-report 7, company-statement 4, lobbying-disclosure 3, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
@@ -83,8 +83,6 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-30 | U.S. Government Accountability Office | [DOE Workforce: Deferred Resignation Program Accounted for At Least $235 Million in Administrative Leave in 2025](https://www.gao.gov/products/gao-27-109239) |  |  |
 | 2026-11-27 | European Commission | [Commission prepares for temporary flexibility for plug-in hybrid electric vehicles](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2604) |  |  |
 | 2026-11-27 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Applied Digital Corp. (APLD) 8-K filed 2026-11-27 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/1144879/000114487926000069/0001144879-26-000069-index.htm) |  |  |
-| 2026-11-25 | Federal Register (Health and Human Services Department, Centers for Medicare & Medicaid Services) | [Proposed Rule: Medicare Program; Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Programs of All-Inclusive Care for the Elderly](https://www.federalregister.gov/documents/2026/11/25/2026-23960/medicare-program-contract-year-2028-policy-and-technical-changes-to-the-medicare-advantage-program) |  | rulemaking |
-| 2026-11-25 | Federal Register (Federal Communications Commission) | [Rule: Auction of Flexible-Use Licenses in the Upper C-Band for Next-Generation Wireless Services; Notice and Filing Requirements, Minimum Opening Bids, Upfront Payments, and Other Procedures for Auction 115; Bidding Scheduled To Begin April 27, 2027](https://www.federalregister.gov/documents/2026/11/25/2026-24013/auction-of-flexible-use-licenses-in-the-upper-c-band-for-next-generation-wireless-services-notice) |  |  |
 | 2026-06-18 | USAspending.gov (U.S. Treasury) | [Federal contract: Department of State to PALANTIR TECHNOLOGIES INC., $2,290,608 (award 19AQMM26F0792)](https://www.usaspending.gov/award/CONT_AWD_19AQMM26F0792_1900_47QTCA24D004L_4732) | Palantir Technologies |  |
 | 2026-12-28 | Federal Register (Federal Communications Commission) | [Proposed Rule: Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities](https://www.federalregister.gov/documents/2026/12/28/2026-26380/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional) |  | rulemaking |
 | 2026-12-28 | Federal Register (Federal Communications Commission) | [Notice: Information Collection Being Reviewed by the Federal Communications Commission Under Delegated Authority](https://www.federalregister.gov/documents/2026/12/28/2026-26318/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated) |  |  |

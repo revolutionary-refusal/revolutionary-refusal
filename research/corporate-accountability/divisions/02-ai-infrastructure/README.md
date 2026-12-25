@@ -14,9 +14,9 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (984)
+## Records first seen in the last 30 days (944)
 
-By kind: court-record 694, regulatory-filing 154, company-statement 84, regulator-notice 23, government-award 14, regulator-statement 10, oversight-report 5
+By kind: court-record 659, regulatory-filing 151, company-statement 84, regulator-notice 21, government-award 14, regulator-statement 10, oversight-report 5
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
@@ -223,6 +223,6 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR) | [TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD filed 6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm) | Taiwan Semiconductor Manufacturing |  |
 | 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [FUELCELL ENERGY INC (FCEL, FCELB) 8-K filed 2026-12-17 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/0001104659-26-138076-index.htm) |  |  |
 
-_784 older rows omitted here; all are in `ledger/`._
+_744 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-25T13:51:20+00:00 UTC / 2026-12-25 15:51 Asia/Jerusalem.
+Generated 2026-12-25T20:35:12+00:00 UTC / 2026-12-25 22:35 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 11, R2 826, R3 9, R4 46, R5 13, R6 4, R7 8
+Leads by rule: R1 11, R2 781, R3 9, R4 46, R5 13, R6 4, R7 8
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
