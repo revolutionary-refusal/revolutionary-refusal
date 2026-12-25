@@ -243,3 +243,22 @@ Sources:
 - https://www.fec.gov/data/committee/C00797670/
 - https://www.fec.gov/data/committee/C00853861/
 - https://capitolhillaccess.com/tr/tr_ef_receipts?sCycle=2026&sFECFrm=F3X&sFECID=C00799031 (secondary lead only)
+
+
+## 2026-12-24 — primary 2025 lobbying reconciliation and liability breakdown lead
+
+PROVEN as filer-reported: retrieved four original CUFI Action Fund 2025 LD-2 forms, Senate ID 401104012-12 / House ID 432540001, self registrant/client. Q1 signed Apr 7 $140,000; Q2 signed Jul 7 $140,000; Q3 signed Oct 20 $199,705; Q4 signed Jan 15 2026 $199,705. Annual $679,410, confirming prior secondary total and $106,807 difference versus FY2025 Form 990 indexed expenses $572,603. Equal amounts in consecutive quarters do not establish duplicate filing: distinct reporting periods and signatures; no amendment identified for these quarters in official search. Accounting method checkbox not visible in extracted text; do not assert method or illegality. New secondary IRS-derived rendering (not original XML) identifies accounts payable/accrued expenses $202,585 vs $10,700 at start of year, increase $191,885; other liabilities $1,001 vs $1,176, decrease $175; net increase $191,710 reconciles prior aggregate. Original FY2025 schedules unavailable (full return wrapper inaccessible today). Treat composition as UNVERIFIED pending original; creditor, payment, maturity and any CUFI transfer unknown. No new CUFI-specific award found, no proof of absence. House-passed H.R.3307 rechecked, no new enactment or award substantiated. Preserve recipient EIN for Shillman $265k and Christian Healthcare Ministries $40k lead.
+
+UDP/AIPAC PAC/GLCF official FEC aggregates unchanged through Nov 23; detail still Sep 30; filing tab shells and direct DEMO_KEY report API inaccessible. No original Oct/Nov notices, December 3 post-general report or later Chain Bridge Bank receipt retrieved. Preserve original transaction reconciliation, amendment/reversal lineage, GLCF $12m attribution and RFAI response, organized individual-giving implementation. Targeted current reporting search did not establish new attributable direction of individual contributions. No additional wrongdoing inferred. No inquiries or complaints submitted. No substantiated link to separate SEC recovery findings.
+
+Sources:
+- https://lda.gov/filings/public/filing/a5b41931-1860-4c75-9856-44280fbc0159/print/
+- https://lda.gov/filings/public/filing/1decf081-df72-4c03-9cf9-806f5e335056/print/
+- https://lda.gov/filings/public/filing/c2e9fbfe-e2ec-420a-9fa0-1b0d5e37f3a4/print/
+- https://lda.gov/filings/public/filing/baeeb425-dd47-46d8-98ba-ffd5e1113af1/print/
+- https://philanthropy.org/990/report/461868892/christians-united-for-israel-action-fund (secondary, liability detail)
+- https://projects.propublica.org/nonprofits/organizations/461868892/202623149349306802/full
+- https://www.govinfo.gov/content/pkg/BILLS-119hr3307eh/xhtml/BILLS-119hr3307eh.html
+- https://www.fec.gov/data/committee/C00799031/?tab=filings
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
