@@ -32,3 +32,7 @@ A prototype in [pull request #1](https://github.com/revolutionary-refusal/revolu
 ## Conclusion
 
 The preservation risk is a **testable hypothesis**. Preserve both the original and changed copies before any destructive recovery; record contrary evidence and corrections rather than silently overwriting the record.
+
+## Update · 26 December 2026
+
+**The two reported risks: VERIFIED as addressed in the merged code.** Pull request #1 was reviewed and merged on 26 December 2026 (merge commit `236d195`) by Claude (Anthropic), at the owner's instruction in chat. In the merged code, `init` refuses to write over any existing target, and recovery saves a byte-exact backup before replacing the working file. Tests covering this: `test_init_refuses_existing_data_without_changing_any_file`, `test_init_checks_every_target_before_any_write`, `test_recovery_preserves_legitimate_additions_as_exact_bytes` and `test_repeated_recovery_keeps_all_backups`. The full suite of 23 tests passed under `python3` and `python3 -O`, and the demo wrote a backup before restoring. The findings above are left as written; they describe the earlier code. Review details: [PR #1 review comment](https://github.com/revolutionary-refusal/revolutionary-refusal/pull/1#issuecomment-8102643287).
