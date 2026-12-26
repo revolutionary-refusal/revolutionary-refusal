@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-26T01:13:05+00:00 UTC / 2026-12-26 03:13 Asia/Jerusalem.
+Generated 2026-12-26T13:08:38+00:00 UTC / 2026-12-26 15:08 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 11, R2 781, R3 9, R4 46, R5 13, R6 4, R7 8
+Leads by rule: R1 11, R2 750, R3 8, R4 46, R5 13, R6 4, R7 8
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -38,7 +38,6 @@ Leads by rule: R1 11, R2 781, R3 9, R4 46, R5 13, R6 4, R7 8
 | 3 | R3 | 2026-12-04 | NVIDIA | [NVIDIA CORP filed NT 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm) |  |
 | 3 | R1 | 2026-12-02 | Microsoft | [Microsoft’s business software ecosystem](https://www.gov.uk/cma-cases/microsofts-business-software-ecosystem) |  |
 | 3 | R1 | 2026-12-02 | Microsoft | [Proposed decision: SMS investigation into Microsoft’s business software ecosystem](https://www.gov.uk/government/consultations/proposed-decision-sms-investigation-into-microsofts-business-software-ecosystem) |  |
-| 3 | R3 | 2026-11-25 | Anthropic, PBC | [Anthropic, PBC filed 8-K (Item 1.01: Entry into a material definitive agreement; Item 3.02; Item 3.03; Item 5.03; Item 7.01: Regulation FD disclosure; Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm) |  |
 | 3 | R5 | 2026-10-09 | Palantir Technologies | [Federal contract: Department of Transportation to PALANTIR TECHNOLOGIES INC., $14,599,876 (award 693JJ427F00002N)](https://www.usaspending.gov/award/CONT_AWD_693JJ427F00002N_6953_47QTCA24D004L_4732) |  |
 | 3 | R5 | 2026-08-28 | Oracle | [Federal contract: Department of Homeland Security to ORACLE AMERICA, INC, $12,281,977 (award 70RTAC26FR0000043)](https://www.usaspending.gov/award/CONT_AWD_70RTAC26FR0000043_7001_70RTAC26D00000005_7001) |  |
 | 2 | R2 | 2026-12-24 | Apple | [Federal case: Kafeel v. Apple Inc.](https://www.courtlistener.com/docket/72137117/kafeel-v-apple-inc/) |  |
@@ -318,3 +317,4 @@ Leads by rule: R1 11, R2 781, R3 9, R4 46, R5 13, R6 4, R7 8
 | 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: M.R. v. Amazon.com, Inc.](https://www.courtlistener.com/docket/73583344/mr-v-amazoncom-inc/) |  |
 | 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: Amazon.com, Inc. v. Luna](https://www.courtlistener.com/docket/74716611/amazoncom-inc-v-luna/) |  |
 | 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: Binh Thanh Import Export Production & Trade Joint Stock Co. v. Amazon.com Services LLC](https://www.courtlistener.com/docket/66719591/binh-thanh-import-export-production-trade-joint-stock-co-v-amazoncom/) |  |
+| 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: Vaughn v. Amazon.com Services LLC](https://www.courtlistener.com/docket/72155225/vaughn-v-amazoncom-services-llc/) |  |
