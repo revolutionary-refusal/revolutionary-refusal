@@ -27,7 +27,7 @@ def run():
     parser.add_argument("action", nargs="?", default="list",
                         choices=["list", "save", "verify"])
     parser.add_argument("model", nargs="?", choices=CATALOG)
-    parser.add_argument("--docs", action="store_true", help="only README and LICENSE if present")
+    parser.add_argument("--docs", action="store_true", help="only README.md, LICENSE and RELEASE if present")
     parser.add_argument("--out", type=Path, default=Path("backups"))
     parser.add_argument("--yes", action="store_true", help="skip size confirmation")
     args = parser.parse_args()
@@ -41,7 +41,7 @@ def run():
     record = CATALOG[args.model]
     root = args.out / args.model / record["revision"]
     files = {n: v for n, v in record["files"].items()
-             if not args.docs or n in ("README.md", "LICENSE")}
+             if not args.docs or n in ("README.md", "LICENSE", "RELEASE")}
     if not files:
         parser.error("No files selected")
     pending = []
