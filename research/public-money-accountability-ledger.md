@@ -262,3 +262,19 @@ Sources:
 - https://www.fec.gov/data/committee/C00799031/?tab=filings
 - https://www.fec.gov/data/committee/C00797670/
 - https://www.fec.gov/data/committee/C00853861/
+
+
+## 2026-12-25 — Eastern Mediterranean Gateway Act enrolled; political-finance review
+
+PROVEN: GPO published H.R.3307 enrolled version (ENR), last action date 2026-12-24, advancing beyond 2026-12-16 House engrossment. Original Q2 2026 Action Fund LD-2 explicitly names H.R.3307/S.4443 as a lobbying issue; no bill-specific cost allocation or causal link to passage established. Enrolled text section 6(d) requires State, consulting Energy, to report within one year of enactment on costs, feasibility and steps for creating/expanding bilateral programs modeled on BARD, BIRD (including homeland security/cybersecurity), Binational Science Foundation and US-Israel Science and Technology Foundation. Section 6(a) mandates implementation reporting after enactment. These are study/report requirements, not verified new awards, appropriations or payments. Presidential signature/public law number not retrieved as of Dec 25; do not label enacted. Monitor enactment and subsequent budget requests, awards, recipient/subaward IDs separately; do not start the statutory clock at enrollment. No CUFI-specific USAspending award verified. No fresh primary CUFI tax schedule obtained; prior FY2025 liability composition and $106,807 lobbying/expense difference remain unresolved. Preserve Shillman recipient EIN and Christian Healthcare Ministries grant leads.
+
+UDP/AIPAC PAC/GLCF: official summary through 2026-11-23 unchanged, closing balances $43,463,289.86 / $1,949,159.44 / $254,528.88 respectively. UDP reported $54,242,612.88 IE and $25,131,200 other committee contributions (cycle totals, not additive to total disbursements). Detail coverage still Sep 30; direct reports API and docquery lookup inaccessible, filing tables not populated. No original October–November notices or post-general filing obtained. Preserve December 3 checkpoint, period opening cash, amendment/reversal/dedup work, GLCF $12m lead, RFAI response, Chain Bridge receipt and individual-giving strategy implementation. AIPAC-hosted October commentary rechecked, no new evidence of direction of individual donations. SUSPECTED: no additional wrongdoing inferred. UNVERIFIED: signature, allocations, transfer lineage, recipient EIN and original FY2025 schedules. No inquiries or complaints submitted; no linkage to separate SEC audit.
+
+Sources:
+- https://www.govinfo.gov/app/details/BILLS-119hr3307enr
+- https://www.govinfo.gov/content/pkg/BILLS-119hr3307enr/xhtml/BILLS-119hr3307enr.html
+- https://lda.gov/filings/public/filing/3e386805-5f82-4f20-b869-e8dbf5759379/print/
+- https://www.fec.gov/data/committee/C00799031/?tab=filings
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
+- https://www.aipac.org/editorials/courage-to-evolve
