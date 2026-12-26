@@ -14,9 +14,9 @@
 
 SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Ares Management, Oaktree Capital Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (82)
+## Records first seen in the last 30 days (79)
 
-By kind: regulator-notice 43, regulatory-filing 17, regulator-statement 14, oversight-report 4, court-record 1, company-statement 1, complaint-database 1, government-award 1
+By kind: regulator-notice 40, regulatory-filing 17, regulator-statement 14, oversight-report 4, court-record 1, company-statement 1, complaint-database 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
@@ -101,8 +101,5 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-30 | Federal Register (Treasury Department, Comptroller of the Currency, Federal Reserve System, Consumer Financial Protection Bureau) | [Rule: Appraisals for Higher-Priced Mortgage Loans Exemption Threshold](https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold) |  |  |
 | 2026-11-30 | Federal Register (Securities and Exchange Commission) | [Notice: ETF Series Solutions and APTUS Capital Advisors LLC](https://www.federalregister.gov/documents/2026/11/30/2026-24285/etf-series-solutions-and-aptus-capital-advisors-llc) |  |  |
 | 2026-11-30 | Federal Register (Federal Deposit Insurance Corporation) | [Proposed Rule: Large-Bank Deposit Insurance Determination Modernization; Extension of Comment Period](https://www.federalregister.gov/documents/2026/11/30/2026-24242/large-bank-deposit-insurance-determination-modernization-extension-of-comment-period) |  | rulemaking |
-| 2026-11-27 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company](https://www.federalregister.gov/documents/2026/11/27/2026-24154/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company) |  |  |
-| 2026-11-27 | Federal Register (Securities and Exchange Commission) | [Notice: OX Gamma LLC; Notice of Filing of Application, as Amended, for Registration as a National Securities Exchange Under Section 6 of the Securities Exchange Act of 1934](https://www.federalregister.gov/documents/2026/11/27/2026-24070/ox-gamma-llc-notice-of-filing-of-application-as-amended-for-registration-as-a-national-securities) |  |  |
-| 2026-11-27 | Federal Register (Securities and Exchange Commission) | [Notice: OX Delta LLC; Notice of Filing of Application, as Amended, for Registration as a National Securities Exchange Under Section 6 of the Securities Exchange Act of 1934](https://www.federalregister.gov/documents/2026/11/27/2026-24069/ox-delta-llc-notice-of-filing-of-application-as-amended-for-registration-as-a-national-securities) |  |  |
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
