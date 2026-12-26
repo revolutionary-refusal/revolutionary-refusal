@@ -742,3 +742,16 @@ Sources:
 - https://www.highergov.com/contract/50310221D0010-50310222F0082/ (secondary, unverified current obligation)
 - https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26722
 - https://www.justice.gov/usao-nj/pr/real-estate-investor-admits-mortgage-fraud-covid-19-relief-program-fraud-schemes
+
+
+## 2026-12-25 — SEC records-loss risk, companion to D-070 (nonmonetary evidence)
+
+Newly retrieved SEC OIG Report 596, dated 2026-12-21, executive summary and printed pp.8–9 visually inspected. PROVEN as OIG findings: Enforcement initially identified 75 missing electronic folders pertaining to 74 matters, six not closed, including matters active for distributions. OIG independently found 310 additional folders absent from inventory comparison; 139 and 111 were authorized deletions in March and April 2026, leaving 60 lacking documented deletion, of which 52 lacked destruction authorization, one authorized and seven authorized productions-only. Of the 52, five cases active and ten closed cases had not reached retention threshold. Thus 74 + 60 = 134 affected case folders/cases at summary level (initial 74 is matters, not folder count; exact initial folder count 75, so 135 folders across the two groups), not 134 unpaid debts. Three cases in initial group and three additional cases lacked located paper records; additional three were destruction-eligible, not on preservation hold and not responsive to pending FOIA requests. SEC notified NARA April 17 2026 of unauthorized disposition of 2024 matter records. Most affected historical matters had official paper records; completeness of recovered paper records could not be independently verified at review. Enforcement maintains no operational impact; OIG notes actual staff access attempts and ongoing risk. No specific monetary loss, additional collectible amount, recovered payment or overlap with D-070's 1,440 collection-tracking omissions demonstrated. No new debt ID or amount added. June 2027 pilot of potential centralized records system and standardized procedures expected; four recommendations agreed, closure awaits verification. Track alongside D-070 without equating these distinct populations. No inference of intentional destruction or political-organization involvement.
+
+DOJ, GAO, SEC and OIG current searches yielded no fresh verified payment or material new judgment for existing deadlines; D-069 and GAO OIG-27-02 already recorded. USAspending recipient/award searches no new verified award transaction. Prior deadlines preserved: SOH Dec 22 receipt unknown, Hernandez Dec 30, Block Jan 3 and Apr 13, Shaffer provisional Jan 21, Spitzer judgment pending. Actual collections and balances unchanged in ledger, not evidence of nonpayment. No inquiries or complaints submitted.
+
+Sources:
+- https://www.sec.gov/file/special-review-missing-division-enforcement-electronic-case-folders-report-no-596
+- https://www.oversight.gov/sites/default/files/documents/reports/2026-12/SEC-OIG-AUD-REPORT-596.pdf
+- https://www.sec.gov/enforcement-litigation/litigation-releases
+- https://www.oversight.gov/reports/audit/center-audit-excellence-opportunities-exist-gao-improve-cost-recovery-information
