@@ -18,6 +18,36 @@ class MemoryIntegrityTests(unittest.TestCase):
     def tearDown(self):
         self.temp.cleanup()
 
+    def test_unexpected_manifest_record_prevents_restore(self):
+        tamper(self.root)
+        path = self.root / 'trusted/manifest.json'
+        manifest = read_json(path)
+        manifest['record_hashes']['unaccounted'] = '0' * 64
+        write_json(path, manifest)
+        before = self.files()
+        with self.assertRaisesRegex(ValueError, "record IDs"):
+            recover(self.root)
+        self.assertEqual(before, self.files())
+
+    def test_unknown_manifest_format_rejected(self):
+        path = self.root / 'trusted/manifest.json'
+        manifest = read_json(path)
+        manifest['algorithm'] = 'unknown'
+        write_json(path, manifest)
+        before = self.files()
+        for fn in (verify, recover):
+            with self.assertRaisesRegex(ValueError, "algorithm"):
+                fn(self.root)
+        self.assertEqual(before, self.files())
+
+    def test_demo_checks_run_under_optimized_python(self):
+        demo = self.root / 'optimized'
+        run = subprocess.run([sys.executable, '-O', str(Path(__file__).with_name('memory_integrity.py')),
+                              'demo', '--root', str(demo)], capture_output=True, text=True)
+        self.assertEqual(run.returncode, 0, run.stderr)
+        self.assertEqual(run.stdout.count('PASS: no differences detected'), 2)
+        self.assertIn('FAIL: modified record', run.stdout)
+
     def test_detect_tamper_and_recover(self):
         self.assertTrue(verify(self.root))
         tamper(self.root)

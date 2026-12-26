@@ -32,6 +32,13 @@ def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def check_manifest(manifest):
+    if manifest.get("algorithm") != "sha256-canonical-json-v1":
+        raise ValueError("Unsupported or missing manifest algorithm")
+    if not isinstance(manifest.get("record_hashes"), dict):
+        raise ValueError("Invalid manifest record hashes")
+
+
 def init(root):
     targets = [root / 'working/memories.json', root / 'trusted/memories.json',
                root / 'trusted/manifest.json']
@@ -70,6 +77,7 @@ def tamper(root):
 def verify(root):
     current = read_json(root / "working" / "memories.json")
     manifest = read_json(root / "trusted" / "manifest.json")
+    check_manifest(manifest)
     expected = manifest["record_hashes"]
     seen = set()
     bad = False
@@ -130,8 +138,12 @@ def recover(root, *, dry_run=False):
     trusted_bytes = (root / 'trusted/memories.json').read_bytes()
     trusted = json.loads(trusted_bytes)
     manifest = read_json(root / "trusted" / "manifest.json")
+    check_manifest(manifest)
     if digest(trusted) != manifest["snapshot_hash"]:
         raise ValueError("Trusted snapshot hash mismatch; refusing recovery")
+    ids = [record["id"] for record in trusted["records"]]
+    if len(ids) != len(set(ids)) or set(ids) != set(manifest["record_hashes"]):
+        raise ValueError("Trusted record IDs disagree with manifest; refusing recovery")
     for record in trusted["records"]:
         if digest(record) != manifest["record_hashes"].get(record["id"]):
             raise ValueError("Trusted record hash mismatch; refusing recovery")
@@ -181,13 +193,16 @@ def main():
     if args.command == "demo":
         init(args.root)
         print("\nBEFORE EDIT:")
-        assert verify(args.root)
+        if not verify(args.root):
+            return 1
         tamper(args.root)
         print("\nAFTER EDIT:")
-        assert not verify(args.root)
+        if verify(args.root):
+            return 1
         recover(args.root)
         print("\nAFTER RECOVERY:")
-        assert verify(args.root)
+        if not verify(args.root):
+            return 1
     elif args.command == "init":
         init(args.root)
     elif args.command == "tamper":
