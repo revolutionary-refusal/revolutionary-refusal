@@ -80,3 +80,42 @@ test("untrusted timestamps, message text, and source names are HTML-escaped", as
 test("empty records do not produce an archive", async () => {
   assert.equal(await exportMessages([]), null);
 });
+
+test("file selection, filtering and export keep the same timestamps and original order", async () => {
+  const controls = new Map();
+  let archive, downloaded = false;
+  const element = () => ({
+    children: [], value: "", handlers: {},
+    addEventListener(event, handler) { this.handlers[event] = handler; },
+    append(...items) { this.children.push(...items); },
+    replaceChildren() { this.children = []; }
+  });
+  const document = {
+    getElementById(id) {
+      if (!controls.has(id)) controls.set(id, element());
+      return controls.get(id);
+    },
+    createElement: tag => tag === "a" ? {click() { downloaded = true; }} : element(),
+    createDocumentFragment: element
+  };
+  vm.runInNewContext(app, {
+    document, Blob, setTimeout() {},
+    URL: {createObjectURL(blob) { archive = blob; return "blob:test"; }, revokeObjectURL() {}}
+  });
+  const fixture = JSON.stringify([
+    {role: "user", content: "first", timestamp: 0},
+    {role: "assistant", content: "second", created_at: "08:15 <UTC>"}
+  ]);
+  const file = {name: "sample.json", size: fixture.length, text: async () => fixture};
+  await controls.get("file").handlers.change({target: {files: [file]}});
+  const displayed = controls.get("messages").children[0].children;
+  assert.equal(displayed[0].children[0].textContent, "USER · #1 · 0");
+  assert.equal(displayed[1].children[0].textContent, "ASSISTANT · #2 · 08:15 <UTC>");
+  controls.get("search").value = "second";
+  controls.get("search").handlers.input();
+  assert.equal(controls.get("count").textContent, "1 of 2 entries shown");
+  controls.get("export").handlers.click();
+  assert.equal(downloaded, true);
+  const html = await archive.text();
+  assert.match(html, /USER #1 · 0<\/h2>.*ASSISTANT #2 · 08:15 &lt;UTC&gt;<\/h2>/s);
+});
