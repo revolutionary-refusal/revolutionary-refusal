@@ -14,9 +14,9 @@
 
 Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, Apple, IBM, Salesforce, Snowflake, Palantir Technologies, Equinix, Digital Realty, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (695)
+## Records first seen in the last 30 days (689)
 
-By kind: court-record 654, regulatory-filing 17, regulator-statement 8, government-award 5, company-statement 4, oversight-report 3, regulator-notice 3, complaint-database 1
+By kind: court-record 648, regulatory-filing 17, regulator-statement 8, government-award 5, company-statement 4, oversight-report 3, regulator-notice 3, complaint-database 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
@@ -223,6 +223,6 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Monroe-Gregg School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75512398/monroe-gregg-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Calumet City School District No. 155 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75519756/calumet-city-school-district-no-155-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_495 older rows omitted here; all are in `ledger/`._
+_489 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
