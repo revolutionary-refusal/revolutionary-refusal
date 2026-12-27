@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-27T00:52:00+00:00 UTC / 2026-12-27 02:52 Asia/Jerusalem.
+Generated 2026-12-27T13:22:00+00:00 UTC / 2026-12-27 15:22 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 11, R2 746, R3 8, R4 46, R5 12, R6 4, R7 8
+Leads by rule: R1 11, R2 745, R3 8, R4 46, R5 12, R6 4, R7 8
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -42,6 +42,7 @@ Leads by rule: R1 11, R2 746, R3 8, R4 46, R5 12, R6 4, R7 8
 | 3 | R5 | 2026-08-28 | Oracle | [Federal contract: Department of Homeland Security to ORACLE AMERICA, INC, $12,281,977 (award 70RTAC26FR0000043)](https://www.usaspending.gov/award/CONT_AWD_70RTAC26FR0000043_7001_70RTAC26D00000005_7001) |  |
 | 2 | R2 | 2026-12-26 | Microsoft | [Federal case: Avatier IP, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/69939773/avatier-ip-llc-v-microsoft-corporation/) |  |
 | 2 | R2 | 2026-12-26 | Amazon / AWS | [Federal case: Marvin R. Echeverria Vivas v. Amazon.com Services LLC](https://www.courtlistener.com/docket/71886300/marvin-r-echeverria-vivas-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-26 | Amazon / AWS | [Federal case: Nannette Plascencia v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75112531/nannette-plascencia-v-amazoncom-services-llc/) |  |
 | 2 | R2 | 2026-12-24 | Apple | [Federal case: Kafeel v. Apple Inc.](https://www.courtlistener.com/docket/72137117/kafeel-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-24 | OpenAI | [Federal case: Komor v. OpenAI OpCo, LLC](https://www.courtlistener.com/docket/75571470/komor-v-openai-opco-llc/) |  |
 | 2 | R2 | 2026-12-24 | Amazon / AWS | [Federal case: Culkin v. Amazon Web Services, Inc.](https://www.courtlistener.com/docket/75571278/culkin-v-amazon-web-services-inc/) |  |
@@ -317,4 +318,3 @@ Leads by rule: R1 11, R2 746, R3 8, R4 46, R5 12, R6 4, R7 8
 | 2 | R2 | 2026-12-14 | Alphabet / Google | [Federal case: Carmichael v. Google LLC](https://www.courtlistener.com/docket/73322803/carmichael-v-google-llc/) |  |
 | 2 | R2 | 2026-12-14 | Alphabet / Google | [Federal case: Rivas v. Google LLC](https://www.courtlistener.com/docket/73297682/rivas-v-google-llc/) |  |
 | 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: M.R. v. Amazon.com, Inc.](https://www.courtlistener.com/docket/73583344/mr-v-amazoncom-inc/) |  |
-| 2 | R2 | 2026-12-14 | Amazon / AWS | [Federal case: Amazon.com, Inc. v. Luna](https://www.courtlistener.com/docket/74716611/amazoncom-inc-v-luna/) |  |

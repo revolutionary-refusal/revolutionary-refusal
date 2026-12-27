@@ -14,14 +14,15 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (911)
+## Records first seen in the last 30 days (910)
 
-By kind: court-record 633, regulatory-filing 147, company-statement 83, regulator-notice 20, government-award 13, regulator-statement 10, oversight-report 5
+By kind: court-record 632, regulatory-filing 147, company-statement 83, regulator-notice 20, government-award 13, regulator-statement 10, oversight-report 5
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-26 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Nannette Plascencia v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75112531/nannette-plascencia-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-26 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Marvin R. Echeverria Vivas v. Amazon.com Services LLC](https://www.courtlistener.com/docket/71886300/marvin-r-echeverria-vivas-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-26 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Avatier IP, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/69939773/avatier-ip-llc-v-microsoft-corporation/) | Microsoft |  |
 | 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Tan v. Amazon.com, Inc.](https://www.courtlistener.com/docket/73678482/tan-v-amazoncom-inc/) | Amazon / AWS |  |
@@ -221,8 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Central Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533971/central-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: H. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75536223/h-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Martensdale-St Marys Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75534969/martensdale-st-marys-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Dassanayake v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74746714/dassanayake-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_711 older rows omitted here; all are in `ledger/`._
+_710 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
