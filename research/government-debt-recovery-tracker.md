@@ -755,3 +755,20 @@ Sources:
 - https://www.oversight.gov/sites/default/files/documents/reports/2026-12/SEC-OIG-AUD-REPORT-596.pdf
 - https://www.sec.gov/enforcement-litigation/litigation-releases
 - https://www.oversight.gov/reports/audit/center-audit-excellence-opportunities-exist-gao-improve-cost-recovery-information
+
+
+## 2026-12-26 — Tan restitution and documented payments; USDA audit backlog
+
+D-072 — Claribel Kohchet Chua Tan and Daniel Tan Tan; IRS and health benefit program victims (public/private allocation not obtained), separate patient victims, United States civil claimant. Original Alaska district court order 3:24-cr-00072-SLG-KFR doc 181 filed Dec 1 2026, pp.3 and 44 visually inspected. Court confirms March 17 restitution $16,771,260 to IRS and health benefit program victims; Dec 1 adds $75,191.12 patient restitution, directs amended judgments. Combined $16,846,451.12 across distinct victim groups, not doubled for two defendants; exact liability allocation/credits pending amended judgments. DOJ March 18 confirms actual advance restitution payment approximately $6.3m and civil settlement paid approximately $1.8m. November 2025 plea announcement gives agreed precise amounts $6,300,849 restitution advance and $1,855,144 civil settlement; March confirmation rounded, exact receipts and allocation not obtained. DOJ also confirms approximately $10.4m seized in 2024–25 (earlier precise amount $10,471,106) and agreement to forfeit; do not equate seizure/agreement with final net recovery or add to restitution without credit review. Actual government-only restitution collections and current balances UNKNOWN as of 2026-12-26; advance payment is not necessarily entirely to government, no net balance assumed. Civil amount separate and not counted again as restitution. Patient restitution not government revenue. No link to political-finance organizations. No prior Tan entry identified in ledger.
+
+GAO-27-108614, Dec 14 2026 newly reviewed agency findings: USDA FY2025 estimated improper payments $755m crop insurance (3.29% of outlays), $77m Livestock Forage Disaster Program (6.41%). Sampling may understate crop insurance errors; comprehensive fraud risk assessments lacking for both programs; USDA agreed to three recommendations, listed open. $832m combined estimated improper payments is not established debt, fraud loss or collectible balance; no new debt ID for this audit. Track corrective action and verified collections, do not add estimates to judgments. No political-finance connection established.
+
+Current SEC litigation releases through Dec 22, DOJ, GAO, OIG and USAspending searches checked; no new receipts for existing deadline cases obtained. Preserve SOH Dec 22 receipt unknown, Hernandez Dec 30, Block Jan 3 and Apr 13, Shaffer provisional Jan 21 and Spitzer Dec 21 sentencing order pending. No complaints, inquiries or requests submitted.
+
+Sources:
+- https://www.justice.gov/usao-ak/media/1476166/dl?inline=
+- https://www.justice.gov/opa/pr/anchorage-doctor-sentenced-prison-multi-million-dollar-health-care-fraud-and-tax-evasion
+- https://www.justice.gov/usao-ak/pr/anchorage-doctor-and-husband-plead-guilty-multi-million-dollar-health-care-tax-fraud
+- https://www.justice.gov/usao-ak/united-states-v-tan-et-al
+- https://www.gao.gov/products/gao-27-108614
+- https://www.sec.gov/enforcement-litigation/litigation-releases
