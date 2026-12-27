@@ -278,3 +278,25 @@ Sources:
 - https://www.fec.gov/data/committee/C00797670/
 - https://www.fec.gov/data/committee/C00853861/
 - https://www.aipac.org/editorials/courage-to-evolve
+
+
+## 2026-12-26 — BIRD project award baseline and separate corporate financing
+
+PROVEN as foundation-reported, newly retrieved historical 2026 project approvals: BIRD Board approved $7.5m on May 5 (announcement May 26) and $7.4m in September (announcement October), seven different projects each; $14.9m total conditional grant approvals across 14 projects, approximately $40m expected combined project investment inclusive of grant amounts, not additive. September pairs: Ibex Medical Analytics/Proscia; NovaLink Space/Ciena Corporation; Qarakal Quantum/Quantum Elements; RAAAM Memory Technologies/GlobalFoundries; SpotitEarly/Fox Chase Cancer Center; SeedX/Illinois Foundation Seeds; CustoMED/Myrava. May pairs: Brevel/Ayana Bio; Ensights AI Renewable Energy/Solitude Labs; Greeneye/Nutrien Ag Solutions; HT Vet/VCA Animal Hospitals; Identifai-Genetics/Inocras; Neurogenesis/OrganaBio; NeuroKaire/Mindful Care. Per-project amounts, executed grant contracts, legal recipient IDs, actual disbursements and royalty collections UNKNOWN. Grant amounts conditional, up to 50% of project budget and $1.5m per project; repayments depend on commercialization; do not call these unconditional debts. Next board approvals expected March 2027. These rounds predate Dec 24 Gateway Act enrollment and are baseline, not payments arising from the bill. CUFI Action Fund disclosed lobbying on H.R.3307; section 6(d) names BIRD as a model, not evidence CUFI influenced the particular grant selection or received funding. Senate passage Dec 20 (legislative day Dec 19) confirmed in Dec 24 House calendar. No presidential approval retrieved.
+
+Separate substantiated corporate branch: BIRD identifies GlobalFoundries as RAAAM project partner; SEC Form 6-K December 2026 confirms wholly owned GlobalFoundries U.S. Inc. entered Dec 10 agreements for Fab 8.2 under separate U.S.-Japan strategic investment initiative (up to $21bn for two facilities). ProjectCo responsible for capital and generally owns assets; initial capital call $304m funded by ProjectCo through Q1 2027. Not $304m paid to GlobalFoundries, not a federal grant or BIRD outlay. GF U.S. to receive fees over construction/operation, amounts and receipts unknown. SEC Nov 4 release also reports Oct 2026 reallocation of $955m existing CHIPS incentives, not new incremental award or verified payment. USAspending indexed award HQ072726FE058, parent HQ072723D0003, recipient GLOBALFOUNDRIES U.S. 2 LLC (different named legal entity from GF U.S. Inc.), DOD/DMEA, $965,124 obligations and $0 reported outlays, performance Apr 15 2026–Mar 31 2027; four listed modifications total $769,576 including $0 administrative action; initial action amount not visible, implied $195,548, unverified. Account-level $353,248 is not additive and coverage differs. Do not infer project overlap, parent/subsidiary identity without registry, wrongdoing or subsidy transfer to CUFI; no award specifically funding the RAAAM project verified. Preserve all three financing streams separately.
+
+CUFI Q3 2026 LD-2 and official search checked, no fresh amendment retrieved. FY2025 original schedules still inaccessible; retain $106,807 discrepancy, liability breakdown, Shillman recipient EIN, Christian Healthcare Ministries lead. FEC CUFI C90020926 historical $100k IE already recorded, no duplicate. UDP/AIPAC PAC/GLCF official summaries through Nov 23 unchanged; detail still Sep 30. FEC confirms post-general coverage Oct 15–Nov 23, deadline Dec 3, year-end coverage through Dec 31 due Jan 31 2027; direct API inaccessible, filing tabs lack rows, original notice/report reconciliation incomplete. Preserve opening period cash, amendments, reversals, GLCF $12m attribution, RFAI response, Chain Bridge and individual-giving implementation; no new evidence of direction of individual donations. SUSPECTED: no additional wrongdoing inferred. No complaints, inquiries or requests submitted; no other tasks changed.
+
+Sources:
+- https://www.birdf.com/new-u-s-israel-projects-set-to-receive-7-5million/
+- https://www.birdf.com/bird-approves-7-4-million-for-seven-new-partnerships/
+- https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-24/html/CCAL-119hcal-2026-12-24-pt9.htm
+- https://www.sec.gov/Archives/edgar/data/1709048/000170904826000275/a6-kfilingxfab82signing.htm
+- https://www.sec.gov/Archives/edgar/data/1709048/000170904826000259/globalfoundries3q2026earni.htm
+- https://www.usaspending.gov/award/CONT_AWD_HQ072726FE058_9700_HQ072723D0003_9700/
+- https://lda.gov/filings/public/filing/94e64ae1-c531-461d-846b-983edead7264/print/
+- https://www.fec.gov/data/committee/C00799031/?tab=filings
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
+- https://www.fec.gov/help-candidates-and-committees/dates-and-deadlines/2026-reporting-dates/2026-monthly-filers/
