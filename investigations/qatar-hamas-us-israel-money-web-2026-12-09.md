@@ -1,10 +1,12 @@
 # Qatar, Hamas, the U.S. and Israel: The Money Web
 
-As of December 9, 2026 · Live version: [Claude Doc](https://claude.ai/artifact/TaQG5KSy8PWxNmUBdoQtzq)
+Original investigation dated 9 December 2026 · [Claude Doc](https://claude.ai/artifact/TaQG5KSy8PWxNmUBdoQtzq)
 
 Every party in the December 9 argument over Gaza aid blames another for Hamas's money, but the documented record shows the U.S., Israel and Qatar all helped build the system that money moved through. This file collects the documented links and keeps them separate from interpretation.
 
 **Status key:** documented = reported by named outlets from records or officials · allegation = under investigation or claimed by a party · reading = interpretation, not a finding.
+
+> **[28 December 2026 update](#qatar-investigation-update)** · The records separate the proposed investment from the completed lease at 666 Fifth Avenue, confirm contact between Lysys and Carbyne, and date Affinity’s second Phoenix purchase to 17 January 2025. The original Gaza aid analysis and graphic remain dated 9 December.
 
 ## Where this started
 
@@ -94,7 +96,7 @@ Jared Kushner's investment firm runs largely on Gulf sovereign money, including 
 - **Affinity Partners' backers:** Kushner has named Saudi Arabia's Public Investment Fund, the Qatar Investment Authority and Abu Dhabi's Lunate as the firm's three largest limited partners. [BNN Bloomberg](https://bnnbloomberg.ca/business/company-news/2024/12/20/kushners-affinity-gets-additional-15-billion-from-qatar-abu-dhabis-lunate)
 - **Saudi, 2021:** a $2 billion investment from Saudi Arabia's PIF; fund officials objected, and Crown Prince Mohammed bin Salman overruled them. [Axios](https://www.axios.com/2025/12/08/jared-kushner-paramount-warner-bros-private-equity) · [Wikipedia](https://en.wikipedia.org/wiki/Affinity_Partners)
 - **Qatar, 2024:** Affinity raised $1.5 billion more from the QIA and Lunate. Kushner said the firm raised it "preemptively" to avoid conflicts and would not need to raise again for four years. [Bloomberg](https://www.bloomberg.com/news/articles/2024-12-20/jared-kushner-s-affinity-gets-1-5-billion-more-from-qatar-abu-dhabi-s-lunate) · [Yahoo](https://www.yahoo.com/news/articles/jared-kushner-reportedly-seeks-5b-005742323.html)
-- **An earlier tie:** the Kushner family's 666 Fifth Avenue building was rescued in 2018 by a firm with ties to Qatar's government. [Yahoo (NYT)](https://ca.news.yahoo.com/kushner-investment-firm-steps-potential-170714531.html)
+- **666 Fifth Avenue.** HBJ’s proposed investment fell through. Brookfield later leased the property in 2018. [Financing history and QIA’s response](#666-fifth-avenue) · [Earlier reporting](https://ca.news.yahoo.com/kushner-investment-firm-steps-potential-170714531.html)
 - **The envoy role, August 2026:** Kushner met Hamas political leader Khalil al-Hayya in Egypt to revive Trump's 15-point Gaza road map. Officials from Egypt, Qatar and Turkey were present. [NPR](https://www.npr.org/2026/08/16/g-s1-138948/kushner-gaza-hamas-netanyahu-egypt-talks) · [The Week](https://theweek.com/uk/world-news/kushner-meets-hamas-chief-gaza)
 
 The Vanity Fair piece in the source screenshots (Bess Levin, July 29, 2022) covers the Saudi side: Kushner's memoir and the $2 billion PIF investment after the killing of Jamal Khashoggi. It is commentary, not straight news. Reporting also says Kushner sought $5 billion more from Gulf governments while serving as envoy; the exact terms weren't verified here. [Yahoo](https://www.yahoo.com/news/articles/jared-kushner-reportedly-seeks-5b-005742323.html)
@@ -135,4 +137,63 @@ Arrows show who acted toward whom in the documented record; the double arrow bet
 
 ## How this was sourced
 
+*This note covers the original 9 December material. The 28 December update cites the filings, correspondence and reporting next to each finding.*
+
 Four pages were read in full: Israel National News on the NYT report, two Wikipedia articles (the Israeli and European Qatargate cases) and the Jewish Virtual Library's Qatargate page. Every other item comes from search excerpts of the linked articles, so check the originals before quoting. Wikipedia is a starting point, not a primary source. Sources span Israeli, Qatari-funded, U.S. and Gulf outlets; where a claim comes from a government or a party to the conflict, the text says so.
+
+---
+
+## Qatar investigation update
+
+**28 December 2026** · [Property](#666-fifth-avenue) · [World Cup](#the-world-cup-proposal) · [Phoenix](#affinity-phoenix-and-elbit) · [Goldman Sachs](#goldman-sachs-and-qatar) · [Doha Forum](#doha-forum-and-earlier-contacts)
+
+**What connects these records?** Former Qatari prime minister Hamad bin Jassim bin Jaber Al Thani (HBJ) appears in two sets of talks. The Kushner family sought financing from him for a Manhattan building. Later, he met Ehud Barak in London. Jabor Al Thani arranged that meeting and followed up about a security company. The records below show where each discussion went. They establish no common funding arrangement and no link between these transactions and the diversion of Gaza aid.
+
+**Keep the names separate.** Jabor was Barak’s contact in the World Cup correspondence. HBJ was the former prime minister. The Qatar Investment Authority (QIA) is the sovereign wealth fund. A personal investment by HBJ cannot be attributed to QIA without additional evidence.
+
+### 666 Fifth Avenue
+
+- **2015–2016.** A [congressional inquiry](https://www.finance.senate.gov/ranking-members-news/wyden-castro-launch-investigation-into-kushner-conflicts-of-interest-influence-on-us-foreign-policy/) describes Jared Kushner’s direct negotiations with HBJ over a conditional investment of about $500 million. Other financing was required. In July 2017 a Kushner Companies spokesman [confirmed that talks had ended](https://www.business-standard.com/article/reuters/kushners-seek-new-plan-for-flagship-ny-office-after-failed-qatar-deal-117071200084_1.html). The proposal fell through.
+- **5–11 June 2017.** The blockade of Qatar began on 5 June. [Trump publicly singled out Qatar on 6 June](https://www.presidency.ucsb.edu/documents/tweets-june-6-2017). On 11 June [Jeffrey Epstein asked Kathryn Ruemmler](https://media-cdn.rollcall.com/epstein-files/House_Oversight_033008-033009.pdf) about representing HBJ or suggesting counsel on international law and sanctions. [Her reply](https://www.ithildin.app/sources/efta02394597/) expressed reluctance. The exchange shows no retainer and says nothing about the building. Ruemmler was at Latham & Watkins and [joined Goldman in April 2020](https://www.goldmansachs.com/pressroom/press-releases/2020/kathryn-ruemmler-and-michael-richman-announcement).
+- **3 August 2018.** Brookfield entered a separate [99-year lease for $1.28 billion](https://www.finance.senate.gov/wp-content/uploads/media/doc/120920%20Wyden%20Castro%20Flatt%20letter.pdf). QIA had invested in Brookfield Property Partners. [QIA denied involvement in the lease](https://www.investing.com/news/economy-news/qatar-revamps-investment-strategy-after-kushner-building-bailout-1775442). The congressional request for records raised conflict-of-interest questions without resolving them.
+
+### The World Cup proposal
+
+**The emails establish contact with Lysys. Barak’s lawyer says Carbyne stopped before bidding.** No award, subcontract, payment or deployment record for Carbyne was identified in this review.
+
+- **20–22 December 2018.** After the London meeting, Barak asked Jabor to thank HBJ. Jabor confirmed arranging it and requested details about the security company discussed. Epstein forwarded the exchange. [EFTA02610104, pp. 1–3](https://media-cdn.rollcall.com/epstein-files/EFTA02610104.pdf)
+- **1 January–4 February 2019.** Barak pitched Carbyne for Qatar’s 2022 World Cup and suggested using a European company to reduce the visibility of Israeli involvement. Jabor named the country manager of Lysys WLL as the contact. Carbyne CEO Amir Elichai confirmed the manager had already reached him. Epstein and Barak were copied. The emails do not establish that Lysys agreed to act as an intermediary. [EFTA02628761](https://media-cdn.rollcall.com/epstein-files/EFTA02628761.pdf)
+- **8 April 2026.** [The Miami Herald](https://www.miamiherald.com/news/nation-world/national/article315250480.html) reported that at least $1 million of Barak’s investment in Carbyne came from Epstein’s Southern Trust Company. Barak’s attorney Bruce Goodman said the company found the assignment unsuitable and did not pursue a bid. The paper received no response from Qatar’s embassy or International Media Office.
+
+Project Lighthouse, discussed above, concerned public relations around the same tournament. No shared contract or supplier with the Carbyne proposal was identified. A dated tender, award notice, subcontract or acceptance record naming the supplier and scope would help resolve the remaining procurement question.
+
+### Affinity, Phoenix and Elbit
+
+A social media post about Kushner and Elbit combines two purchases into one and describes portfolio holdings as control of nine companies. The filings give a more precise timeline.
+
+- **15 July 2024.** Affinity’s AP Investments III agreed to buy the first block of Phoenix Financial shares and entered a forward agreement for a second block. [The buyer’s notice, paragraphs 3–5](https://mayafiles.tase.co.il/rpdf/1640001-1641000/P1640830-00.pdf) says it already held 12,447,675 shares before the second purchase.
+- **15 January 2025.** The regulator granted a holding permit. The notice says closing was still pending. The permit allowed an indirect holding of up to 10% and restricted voting at shareholder meetings.
+- **17 January 2025.** [Phoenix’s exchange filing, submitted 20 January, sections 2–5 (Hebrew)](https://mayafiles.tase.co.il/rhtm/1641001-1642000/H1641338.htm) records the second purchase of 12,418,930 shares at NIS 36.43 each, approximately NIS 452.4 million. AP then held 24,866,605 shares, or 9.91%. The filing separately notes the 5% limit on exercising voting rights.
+- **July 2026.** [Calcalist](https://www.calcalistech.com/ctechnews/article/8bfpzjpha) described roughly $300 million across both purchases and reported a partial sale that would reduce Affinity’s stake to about 7.4%. Dollar equivalents vary with exchange rates.
+
+[Reporting on Phoenix’s portfolio](https://www.jpost.com/international/article-910380) identified investments in nine companies connected to military activity, including Elbit Systems. Kushner’s lawyer said Kushner had no role in those investment decisions. [Elbit’s 2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/1027664/000102766426000005/eslt-20251231.htm) identifies Federmann Enterprises as holding about 41.5% on 5 March 2026. The evidence does not establish that Affinity controlled Phoenix or that Phoenix controlled the nine companies.
+
+[Reuters reports](https://www.investing.com/news/stock-market-news/kushners-affinitys-assets-jump-to-48-billion-after-gulf-cash-injection-3955097) that QIA and Lunate together supplied $1.5 billion in additional capital to Affinity in 2024. The records reviewed do not trace either investor’s dollars to a specific Phoenix or Elbit purchase.
+
+### Goldman Sachs and Qatar
+
+The [bank research register](../LEAK/README.md#bank-overlaps) distinguishes investors, underwriters and advisers. Those roles matter here.
+
+- **2014 · Deutsche Bank.** [The prospectus](https://www.sec.gov/Archives/edgar/data/1159508/000119312514227117/d737519d424b2.htm) identifies HBJ as the beneficial owner of Paramount Services Holdings, which took 59,931,506 new shares at €29.20 each. Goldman Sachs International committed to underwrite 8.7% of a separate rights offering. The prospectus places the HBJ transaction before that offering. It does not identify Goldman as HBJ’s adviser.
+- **2017–2018 · Gigamon.** Elliott and QIA [acquired Gigamon for about $1.6 billion](https://www.sec.gov/Archives/edgar/data/1484504/000119312517379621/d464998dex991.htm). That figure covers the whole acquisition. Gigamon hired Goldman as its adviser and [estimated its fee at $19 million](https://www.sec.gov/Archives/edgar/data/1484504/000119312517351045/d472594ddefm14a.htm). A [2018 lobbying amendment](https://legilist.com/lda/filing/dabece64-45fb-440e-bd0e-271c4fea55f5/) listed QIA TMT Holding LLC at 30% ownership. That is a historical disclosure.
+- **February 2024 · Gigamon.** A [later SEC filing](https://www.sec.gov/Archives/edgar/data/1274173/000110465926026145/tm2534023-15_defm14a.htm) identifies Gigamon as a QIA affiliate and Goldman as Gigamon’s adviser on a minority stake sale. The same filing reports approximately **$25 million** in advisory and underwriting compensation across QIA, its affiliates and portfolio companies over the two years ending 21 December 2025. It does not break out the Gigamon fee. Search the filing for “Gigamon”.
+- **31 July 2025 · Carbyne.** [Carbyne disclosed](https://carbyne.com/resources/press/carbyne-raises-100-million-in-funding-to-accelerate-ai-powered-emergency-response-and-intelligence/) that it consulted Goldman during a $100 million financing. The announcement lists participating investors separately. It provides no evidence that Goldman participated in the 2019 Qatar pitch.
+- **20 January 2026 · QIA.** [Goldman Sachs Asset Management and QIA](https://www.goldmansachs.com/pressroom/press-releases/2026/qatar-investment-authority-and-goldman-sachs-sign-mou) announced a $25 billion target covering managed funds and co-investments. The announcement does not establish how much QIA has deployed or identify Carbyne as a recipient.
+
+### Doha Forum and earlier contacts
+
+- **25–30 July 2012.** In [State Department record C05791561](https://wikileaks.org/clinton-emails/Clinton_Email_November_Release/C05791561.pdf), Google Ideas director Jared Cohen described a partnership with Al Jazeera to map Syrian government defections. He said the project aimed to encourage further defections. [Al Jazeera published a tracker](https://www.aljazeera.com/news/2012/7/30/interactive-tracking-syrias-defections) five days later. The email documents a briefing to officials and does not establish that Hillary Clinton commissioned the work.
+- **25 February 2018.** [House Oversight 026270](https://media-cdn.rollcall.com/epstein-files/House_Oversight_026270-026270.pdf) records Epstein asking Ruemmler whether Bill Clinton might join an off-the-record gathering with “ehud and steve”. The thread names Steve Bannon and gives only Ehud’s first name. It establishes neither an invitation delivered to Clinton nor his attendance. It does not mention the Doha Forum.
+- **7 December 2025.** [Doha Forum’s biography](https://dohaforum.org/2025/speakers/jared-cohen-01) records Cohen’s previous work advising Hillary Clinton and his move to Goldman in 2022. [Panel coverage](https://thepeninsulaqatar.com/article/08/12/2025/doha-forum-session-spotlights-shift-to-strategic-state-investment) places him with Børge Brende and Deemah AlYahya discussing how governments use investment for economic returns and strategic influence. The coverage supplies no evidence of a discussion about Carbyne or the World Cup proposal.
+
+**Evidence limits.** The correspondence records what participants wrote. The exchange filings document share transactions. The remaining gaps are a procurement record for the proposed World Cup work, a breakdown of Phoenix’s own investments versus assets managed for clients, and records tracing individual fund commitments to specific purchases. The [separate Epstein records review](epstein-financial-evidence-gaps-2026-11-20.md) identifies gaps in published check images. Those gaps cannot be assigned to any transaction here.
