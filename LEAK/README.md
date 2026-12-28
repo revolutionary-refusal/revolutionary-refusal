@@ -30,6 +30,7 @@ Updated 28 December 2026. Source-linked research, not allegations of proven crim
 
 ## Public records / media leakage
 - **28 December 2026** · [Enhanced Education and the 2012 St. Thomas announcement](../investigations/epstein-enhanced-education-2012.md) traces the $2,449 reputation-management invoice, the foundation’s bank authorization and the press release. The gift amount and payment remain unverified.
+- **28 December 2026** · [The New York Post article in Epstein’s search results](../investigations/epstein-enhanced-education-2012.md#the-new-york-post-article-in-the-search-results) links Amber Sutherland’s 2011 article to two 2014 emails and Tyler Shears’s plan to move the Post and Forbes results to page two.
 - Epstein FBI Vault: 22-part public index and separate review-of-investigative-holdings collection; public index ≠ complete inventory. [FBI Vault](https://vault.fbi.gov/jeffrey-epstein)
 - CBS reported 66 gaps in a sequence of ~4,500 check images; individual Bates identifiers and alternative releases still need verification. [CBS](https://www.cbsnews.com/news/epstein-files-classified-material-missing-documents-suggest/)
 - Check FBI serials 293, 402, 407, 411, 538, 684; EFTA01731021; 50D-NY-3027571 and 31E-MM-108062. Keep serials, Bates pages, filenames and hashes separate.

@@ -4,6 +4,8 @@
 
 **What can be verified?** The Jeffrey Epstein Foundation publicized a contribution to the Hebrew Congregation of St. Thomas on 15 April 2012. A same-day email describes distributing an article on that subject. The **$2,449** found in the records was the price of an online reputation-management package. The amount, payer and date of the claimed gift remain unverified.
 
+[How the 2011 New York Post article became a target of the search campaign](#the-new-york-post-article-in-the-search-results)
+
 ## Who did what
 
 - **Christina Galbraith** sent Epstein a written publicity strategy. The press release lists her as the foundation’s contact.
@@ -30,6 +32,22 @@ On the same day, a sender thanked Yueling for distributing an article about Epst
 - Invoice and payment message — EFTA00301933 and EFTA02175361.
 - Headline request and synagogue article — EFTA02005255 and EFTA01874496.
 - Proposed deductions — EFTA00709668 and EFTA02698102.
+
+## The New York Post article in the search results
+
+**Epstein’s team explicitly targeted a specific 2011 New York Post article for lower placement in Google results.** Two emails preserve the headline and its position in searches Epstein sent to Tyler Shears. The second exchange explains what Shears wanted to change.
+
+**25 February 2011.** Amber Sutherland’s [New York Post article](https://nypost.com/2011/02/25/billionaire-jeffrey-epstein-im-a-sex-offender-not-a-predator/) reported Epstein’s remarks about his sex-offender classification. A [copy attached to a Florida court filing on 2 February 2018, PDF pp. 16–18](https://media-cdn.rollcall.com/epstein-files/epstein-v-rothstein-50-2009-ca-040800-mb-fl-15th-cir-2009-1179.pdf#page=16), preserves the byline, date, text and original URL. Bradley Edwards proposed the article as trial exhibit 132. Epstein’s lawyers attached it as Exhibit A to their response opposing admission.
+
+**24 January 2014.** Epstein sent Shears a list of Google results showing the Post article in **seventh place**. Shears cautioned that browser history could affect what each person saw. [House Oversight 031350–031352, PDF pp. 1–3](https://media-cdn.rollcall.com/epstein-files/House_Oversight_031350-031352.pdf).
+
+**7–8 February 2014.** Epstein sent another list, this time from a different computer. The same article appeared **fifth**. These two snapshots cannot establish a general change in ranking.
+
+In the [“boosting strategy” email chain, House Oversight 029549–029552](https://www.epstein.media/files/house_oversight_029549/), Christina Galbraith questioned why Shears was promoting outside sites while the foundation’s pages lost visibility. Shears explained that promoting other sites could push the Post and Forbes results onto page two. He said Epstein had authorized him to promote any URL that would help achieve that goal.
+
+Galbraith copied Jeffrey Epstein and Richard Kahn on her 8 February reply promising new material and a press release. Kahn also appears in the [2012 Columbia payment correspondence](#foundation-and-bank-records). The copy line alone establishes no role for Kahn in directing the search strategy.
+
+**What remains open.** Galbraith’s December 2011 proposal and the April 2012 synagogue announcement document her earlier publicity work. The 2014 messages do not identify that announcement as material commissioned to displace the Post article. They also leave the eventual search ranking unresolved.
 
 ## Foundation and bank records
 
