@@ -300,3 +300,21 @@ Sources:
 - https://www.fec.gov/data/committee/C00797670/
 - https://www.fec.gov/data/committee/C00853861/
 - https://www.fec.gov/help-candidates-and-committees/dates-and-deadlines/2026-reporting-dates/2026-monthly-filers/
+
+
+## 2026-12-27 — Chain Bridge Bancorp election-cycle credit and deposit infrastructure
+
+PROVEN as company-reported: newly retrieved Chain Bridge Bancorp, Inc. (CIK 1392272), Form 10-Q for 2026-09-30, filed Nov 10, 2026. The bank holding company is distinct from Chain Bridge Bank, N.A., the bank named in prior UDP Schedule A investment-income receipt. Commercial loan portfolio increased $26.7m (589.8%) from Dec 31 2025 to Sep 30 2026, primarily due to political-organization credit-line drawdowns. Unfunded line commitments increased from $21.390m to $54.916m (+$33.526m, 156.7%), primarily political-cycle activity; not actual disbursements and not additive to funded loans. Company-wide on-balance-sheet deposits approximately $2.1bn Sep 30 and $1.5bn Nov 9; off-balance-sheet ICS One-Way Sell placements $498.5m and $170.7m respectively (decline $327.8m). Sep 30 $26m reciprocal ICS deposits already included on balance sheet. Deposit placement service income increased $5.2m year-over-year for nine months ended Sep 30; not a payment from UDP. Bank estimates 83.7% of deposits uninsured at Sep 30. Bank describes political-cycle seasonality, and explicitly excludes 501(c)(4) social welfare clients from its political-organization definition. No identification of UDP as a borrower, no inference of bank-directed political activity, specific deposit or credit balance or CUFI banking relationship. UDP's FEC summary through Nov 23 reports zero debts/loans owed by committee; historical March receipt is investment income, not donation. No new individual receipt verified. Track next bank filing for post-election liquidity and credit repayments, not presumed misconduct.
+
+CUFI Q3 LD-2 and official registration search rechecked; no new amendment retrieved. FY2025 full tax-return link inaccessible; preserve prior $106,807 difference and liability composition, Shillman recipient EIN and Christian Healthcare Ministries lead. Gateway Act enrolled version remains latest retrieved; congressional sponsor Dec 22 release says awaiting signature, no presidential approval verified. GlobalFoundries DOD delivery order rechecked: $965,124 obligated, $0 reported outlays unchanged; USAspending identifies recipient UEI RUSME6Z46ML6 and parent recipient Mubadala Investment Company PJSC (UEI S7T9SYTZ1PP5), as agency-reported award metadata, not proof of a transfer to the parent. No new CUFI award verified. UDP/AIPAC PAC/GLCF official aggregate balances unchanged at $43,463,289.86 / $1,949,159.44 / $254,528.88 through Nov 23; itemized filing tabs do not yield original Oct/Nov notices or post-general report. December 3 checkpoint, opening cash and amendment/reversal reconciliation, GLCF $12m lead, RFAI response and individual-giving attribution remain open. Current reporting search returned October strategy reporting, no new implementation evidence. SUSPECTED: no additional wrongdoing inferred. UNVERIFIED: named borrower exposures, underlying bank receipts, original tax schedules, recipient-specific transfers and report reconciliation. No complaints or inquiries submitted.
+
+Sources:
+- https://www.sec.gov/Archives/edgar/data/1392272/000162828026072729/chnbrdg-20260930.htm
+- https://www.sec.gov/Archives/edgar/data/1392272/000162828026067895/cbna-earningsreleasexex991.htm
+- https://www.fec.gov/data/committee/C00799031/
+- https://www.fec.gov/data/committee/C00799031/?tab=filings
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
+- https://lda.gov/filings/public/filing/94e64ae1-c531-461d-846b-983edead7264/print/
+- https://www.govinfo.gov/app/details/BILLS-119hr3307enr
+- https://www.usaspending.gov/award/CONT_AWD_HQ072726FE058_9700_HQ072723D0003_9700/
