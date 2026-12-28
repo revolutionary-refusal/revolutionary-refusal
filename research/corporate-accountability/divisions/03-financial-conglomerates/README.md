@@ -14,9 +14,9 @@
 
 SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Ares Management, Oaktree Capital Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (79)
+## Records first seen in the last 30 days (74)
 
-By kind: regulator-notice 40, regulatory-filing 17, regulator-statement 14, oversight-report 4, court-record 1, company-statement 1, complaint-database 1, government-award 1
+By kind: regulator-notice 36, regulatory-filing 16, regulator-statement 14, oversight-report 4, court-record 1, company-statement 1, complaint-database 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
@@ -85,7 +85,6 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-30 | U.S. Consumer Financial Protection Bureau, Consumer Complaint Database | [CFPB complaints received 2026-11: 616,678 total; most-named companies: Experian Information Solutions Inc. 219,011, TRANSUNION INTERMEDIATE HOLDINGS, INC. 215,900, EQUIFAX, INC. 138,743, LEXISNEXIS 2,340, BANK OF AMERICA, NATIONAL ASSOCIATION 2,006](https://www.consumerfinance.gov/data-research/consumer-complaints/search/?date_received_min=2026-11-01&date_received_max=2026-11-30&tab=Trends) | Bank of America, Citigroup, Equifax, Experian, JPMorgan Chase, TransUnion, Wells Fargo |  |
 | 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [AUGUREY VENTURES QP FUND, LLC - SERIES ANTHROPIC SP-6 D filed 2026-11-30 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/2167258/000216725826000001/0002167258-26-000001-index.htm) | Anthropic, PBC |  |
 | 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Core Scientific, Inc./tx (CORZ, CORZR, CORZW, CORZZ) 8-K filed 2026-11-30 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/0001839341-26-000033-index.htm) |  |  |
-| 2026-11-27 | U.S. Securities and Exchange Commission (EDGAR) | [CITIGROUP INC filed 8-K (Item 9.01)](https://www.sec.gov/Archives/edgar/data/831001/000119312526480258/d227861d8k.htm) | Citigroup |  |
 | 2026-11-12 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [OPENAI SPV D filed 2026-11-12 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/2155110/000215511026000001/0002155110-26-000001-index.htm) | OpenAI |  |
 | 2026-11-09 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [ANTHROPIC SPV D filed 2026-11-09 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/2154504/000215450426000001/0002154504-26-000001-index.htm) | Anthropic, PBC |  |
 | 2026-06-18 | USAspending.gov (U.S. Treasury) | [Federal contract: General Services Administration to PALANTIR TECHNOLOGIES INC., $9,655,566 (award 47QACA26F0278)](https://www.usaspending.gov/award/CONT_AWD_47QACA26F0278_4732_47QTCA24D004L_4732) | Palantir Technologies |  |
@@ -97,9 +96,5 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-14 | Federal Register (Federal Deposit Insurance Corporation) | [Rule: Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions](https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured) |  |  |
 | 2026-12-07 | Federal Register (Federal Reserve System) | [Notice: Notice of Proposals To Engage in or To Acquire Companies Engaged in Permissible Nonbanking Activities](https://www.federalregister.gov/documents/2026/12/07/2026-24791/notice-of-proposals-to-engage-in-or-to-acquire-companies-engaged-in-permissible-nonbanking) |  |  |
 | 2026-12-07 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company](https://www.federalregister.gov/documents/2026/12/07/2026-24790/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company) |  |  |
-| 2026-11-30 | Federal Register (Federal Reserve System, Consumer Financial Protection Bureau) | [Rule: Truth in Lending (Regulation Z)](https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z) |  |  |
-| 2026-11-30 | Federal Register (Treasury Department, Comptroller of the Currency, Federal Reserve System, Consumer Financial Protection Bureau) | [Rule: Appraisals for Higher-Priced Mortgage Loans Exemption Threshold](https://www.federalregister.gov/documents/2026/11/30/2026-24344/appraisals-for-higher-priced-mortgage-loans-exemption-threshold) |  |  |
-| 2026-11-30 | Federal Register (Securities and Exchange Commission) | [Notice: ETF Series Solutions and APTUS Capital Advisors LLC](https://www.federalregister.gov/documents/2026/11/30/2026-24285/etf-series-solutions-and-aptus-capital-advisors-llc) |  |  |
-| 2026-11-30 | Federal Register (Federal Deposit Insurance Corporation) | [Proposed Rule: Large-Bank Deposit Insurance Determination Modernization; Extension of Comment Period](https://www.federalregister.gov/documents/2026/11/30/2026-24242/large-bank-deposit-insurance-determination-modernization-extension-of-comment-period) |  | rulemaking |
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
