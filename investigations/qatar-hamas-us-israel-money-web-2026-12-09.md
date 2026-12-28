@@ -8,6 +8,8 @@ Every party in the December 9 argument over Gaza aid blames another for Hamas's 
 
 > **[28 December 2026 update](#qatar-investigation-update)** · The records separate the proposed investment from the completed lease at 666 Fifth Avenue, confirm contact between Lysys and Carbyne, and date Affinity’s second Phoenix purchase to 17 January 2025. The original Gaza aid analysis and graphic remain dated 9 December.
 
+> **[Jabor Al Thani and digital currency](epstein-qatar-digital-currency-and-carbyne.md)** · A 2017 email names Jabor as the referral for a blockchain discussion. He later introduced Carbyne to Lysys. The investment records trace a separate $3.6 million warrant exercise request.
+
 > **[Trump timeline, 2011–2026](#trump-timeline)** · Eight archived posts, US decisions on Palestinian aid and Qatar, the Simaisma licensing deal and the meetings with Syria’s president.
 
 ## Where this started
@@ -166,6 +168,8 @@ Four pages were read in full: Israel National News on the NYT report, two Wikipe
 - **20–22 December 2018.** After the London meeting, Barak asked Jabor to thank HBJ. Jabor confirmed arranging it and requested details about the security company discussed. Epstein forwarded the exchange. [EFTA02610104, pp. 1–3](https://media-cdn.rollcall.com/epstein-files/EFTA02610104.pdf)
 - **1 January–4 February 2019.** Barak pitched Carbyne for Qatar’s 2022 World Cup and suggested using a European company to reduce the visibility of Israeli involvement. Jabor named the country manager of Lysys WLL as the contact. Carbyne CEO Amir Elichai confirmed the manager had already reached him. Epstein and Barak were copied. The emails do not establish that Lysys agreed to act as an intermediary. [EFTA02628761](https://media-cdn.rollcall.com/epstein-files/EFTA02628761.pdf)
 - **8 April 2026.** [The Miami Herald](https://www.miamiherald.com/news/nation-world/national/article315250480.html) reported that at least $1 million of Barak’s investment in Carbyne came from Epstein’s Southern Trust Company. Barak’s attorney Bruce Goodman said the company found the assignment unsuitable and did not pursue a bid. The paper received no response from Qatar’s embassy or International Media Office.
+
+[The investment records](epstein-qatar-digital-currency-and-carbyne.md#investment-records) date the warrants to an earlier agreement. In March 2019 counsel reported that Southern Trust transferred $2.4 million and that ERGO received the combined $3.6 million from the two investors. The stated purpose was to buy shares. [The anti-drone follow-up](epstein-qatar-digital-currency-and-carbyne.md#world-cup-security) remains open.
 
 Project Lighthouse, discussed above, concerned public relations around the same tournament. No shared contract or supplier with the Carbyne proposal was identified. A dated tender, award notice, subcontract or acceptance record naming the supplier and scope would help resolve the remaining procurement question.
 

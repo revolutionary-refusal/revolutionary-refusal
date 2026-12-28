@@ -1,5 +1,5 @@
 # LEAK — Quiet News evidence register
-Updated: 2026-11-20. Source-linked research, not allegations of proven crimes.
+Updated 28 December 2026. Source-linked research, not allegations of proven crimes.
 
 ## AI finance
 - **Anthropic:** IPO underwriting syndicate includes Goldman Sachs, Morgan Stanley, JPMorgan and others. Prospectus reports roughly $900.9bn in aggregate compute purchase and lease commitments, including future leases, and ~$70.7bn due in the twelve months following Sep 30, 2026. These are contractual commitments, not cash already paid. [SEC prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)
@@ -9,6 +9,7 @@ Updated: 2026-11-20. Source-linked research, not allegations of proven crimes.
 - **SpaceX GPU financing:** Reuters reported ~$44bn Apollo/Goldman-led financing; trace tranches, collateral, actual funding, guarantees and maturities. [Reuters Nov 20](https://www.reuters.com/business/media-telecom/apollo-goldman-lead-44-billion-spacex-gpu-debt-financing-2026-11-20/)
 
 ## Bank overlaps
+- **28 December 2026** · [Epstein, Jabor Al Thani and digital currency](../investigations/epstein-qatar-digital-currency-and-carbyne.md) traces a referral to a Sharia audit executive in Doha and the later Lysys contact. The [warrant records](../investigations/epstein-qatar-digital-currency-and-carbyne.md#investment-records) distinguish Southern Trust’s $2.4 million share from the combined $3.6 million reported received by ERGO.
 
 - **28 December 2026** · [Qatar and Goldman Sachs](../investigations/qatar-hamas-us-israel-money-web-2026-12-09.md#goldman-sachs-and-qatar) covers Deutsche Bank’s rights offering, Gigamon’s adviser, Carbyne’s financing and QIA’s investment target. Goldman reported about $25 million in fees for services to QIA and related firms over two years. The $25 billion figure is a separate investment target.
 - Goldman Sachs, JPMorgan, Morgan Stanley, Deutsche Bank: distinguish underwriting, arranging, lending, advising, investing, distribution and **risk actually retained**.
@@ -28,6 +29,7 @@ Updated: 2026-11-20. Source-linked research, not allegations of proven crimes.
 - Israel Quiet News: separate verified statements, military actions, legal proceedings and policy announcements by event date and source. Do not merge unrelated events into a single allegation.
 
 ## Public records / media leakage
+- **28 December 2026** · [Enhanced Education and the 2012 St. Thomas announcement](../investigations/epstein-enhanced-education-2012.md) traces the $2,449 reputation-management invoice, the foundation’s bank authorization and the press release. The gift amount and payment remain unverified.
 - Epstein FBI Vault: 22-part public index and separate review-of-investigative-holdings collection; public index ≠ complete inventory. [FBI Vault](https://vault.fbi.gov/jeffrey-epstein)
 - CBS reported 66 gaps in a sequence of ~4,500 check images; individual Bates identifiers and alternative releases still need verification. [CBS](https://www.cbsnews.com/news/epstein-files-classified-material-missing-documents-suggest/)
 - Check FBI serials 293, 402, 407, 411, 538, 684; EFTA01731021; 50D-NY-3027571 and 31E-MM-108062. Keep serials, Bates pages, filenames and hashes separate.
