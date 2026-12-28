@@ -9,6 +9,8 @@ Updated: 2026-11-20. Source-linked research, not allegations of proven crimes.
 - **SpaceX GPU financing:** Reuters reported ~$44bn Apollo/Goldman-led financing; trace tranches, collateral, actual funding, guarantees and maturities. [Reuters Nov 20](https://www.reuters.com/business/media-telecom/apollo-goldman-lead-44-billion-spacex-gpu-debt-financing-2026-11-20/)
 
 ## Bank overlaps
+
+- **28 December 2026** · [Qatar and Goldman Sachs](../investigations/qatar-hamas-us-israel-money-web-2026-12-09.md#goldman-sachs-and-qatar) covers Deutsche Bank’s rights offering, Gigamon’s adviser, Carbyne’s financing and QIA’s investment target. Goldman reported about $25 million in fees for services to QIA and related firms over two years. The $25 billion figure is a separate investment target.
 - Goldman Sachs, JPMorgan, Morgan Stanley, Deutsche Bank: distinguish underwriting, arranging, lending, advising, investing, distribution and **risk actually retained**.
 - Examine bank quarterly filings for outstanding/undrawn balances, loan sales, collateral concentration, maturity walls, write-downs and counterparty guarantees.
 - Earlier Quiet News leads include executive turnover, lobbying and potential media leaks. Original documents and exact dates for all alerts have not been independently reconstructed.
