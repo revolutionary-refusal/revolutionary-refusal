@@ -772,3 +772,18 @@ Sources:
 - https://www.justice.gov/usao-ak/united-states-v-tan-et-al
 - https://www.gao.gov/products/gao-27-108614
 - https://www.sec.gov/enforcement-litigation/litigation-releases
+
+
+## 2026-12-27 — Commerce OIG actual grant recovery and separate unrecovered diversion
+
+D-073 — Commerce OIG investigation 26-0476, NTIA Tribal Broadband Connectivity Program. Debtor/actors and grant recipient unnamed; affected grant funds, exact recovery beneficiary and award ID UNKNOWN. Original September 2026 semiannual report (six months ended Sep 30), printed p.11 (PDF p.14) visually inspected: OIG reports $877,170 administratively recovered after diversion of vendor payment to a fraudulent account and coordination with financial institutions. Investigation closed July 20 2026; DOJ referral March 17 declined prosecution. Recovery exact date, total diverted, outstanding balance, restitution order and whether funds returned to grant recipient versus Treasury UNKNOWN. Record once as administrative recovery of federal grant funds, not confirmed Treasury receipt or court-ordered debt. Report introduction's rounded $877k is the same recovery.
+
+D-074 — Commerce OIG investigation 26-0125, EDA grant recipient unnamed; creditor/affected party federal grant program, perpetrators unidentified. Same original report, printed p.12 (PDF p.15) visually inspected: approximately $567,000 grant funds diverted and laundered; OIG reports unable to recover funds, investigation closed Aug 12 2026. DOJ referral March 17 declined prosecution. Actual recovery $0 as reported for this investigation at closure; later recovery status UNKNOWN; approximately $567k unrecovered diverted funds, not established judgment debt. Distinct case from D-073 despite shared referral date and similar fraud mechanism. No inference of grant-recipient complicity. No netting the two cases.
+
+Separate backlog: Commerce OIG 17-0127 reports approximately $10.3m administrative savings after amendment of NIST MEP cooperative agreement and termination from program; investigation closed Apr 22, three DOJ referrals initially accepted then closed. Savings not cash recovery. OIG-26-025-A audit of Ohio Department of Development reports $20,911,830 questioned costs, $5m funds for better use, $2,756,752 underreported program income; final disallowance, recoveries, overlap with prior audit and outstanding debt UNKNOWN; no addition to debt total. No substantiated connection to monitored political organizations. Current DOJ/SEC/GAO/OIG searches and prior Hernandez and Spitzer records checked; no fresh receipts or Spitzer sentencing judgment retrieved. Preserve SOH Dec 22 receipt unknown, Hernandez Dec 30, Block Jan 3 and Apr 13, Shaffer provisional Jan 21 and Spitzer judgment pending. No complaints or inquiries submitted.
+
+Sources:
+- https://www.oversight.gov/sites/default/files/documents/reports/2026-12/SAR-2026-09.pdf#page=14
+- https://www.oversight.gov/sites/default/files/documents/reports/2026-12/SAR-2026-09.pdf#page=15
+- https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26722
+- https://www.justice.gov/usao-nj/pr/real-estate-investor-admits-mortgage-fraud-covid-19-relief-program-fraud-schemes
