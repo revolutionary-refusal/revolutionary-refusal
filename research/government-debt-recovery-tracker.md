@@ -787,3 +787,22 @@ Sources:
 - https://www.oversight.gov/sites/default/files/documents/reports/2026-12/SAR-2026-09.pdf#page=15
 - https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26722
 - https://www.justice.gov/usao-nj/pr/real-estate-investor-admits-mortgage-fraud-covid-19-relief-program-fraud-schemes
+
+
+## 2026-12-28 — IRS private collection audit and contractor obligations
+
+D-075 — IRS private debt collection program, multiple unnamed taxpayer debtors, creditor United States/IRS. TIGTA report 2027-300-002 dated Dec 22, listed on agency site Dec 28; PDF pages 2, 8, 9, 10, 13 visually inspected (one-based). PROVEN as audit-reported: April 2017–Mar 31 2026 approximately $95.7bn assigned to private collection agencies, $3.9bn actual payments (4.1%), 11.5m accounts assigned, 2.4m fully paid. April 2024–Mar 2026 subset $30.8bn assigned and $1.4bn collected, not additive to cumulative figures. FY2016–Sep 2025 program revenues $3.4bn, costs $708m including over $554m commissions; different cutoff, not additive to March collections. March 2026 available IRS collection inventory $173.4bn; anticipated collection $30.7bn; $142.7bn unlikely to be assigned to a work stream (82.3% of available inventory). Not an adjudicated loss, fraud finding, or confirmed collectible balance. Do not subtract historical collections from cumulative assignments to claim outstanding debt; dispositions, credits and overlap with current inventory unknown. TIGTA found $3.2m FY2025 postage/printing expense related to earlier fiscal years; timing adjustment increased FY2025 reported ROI from $4.80 to $4.96, not additional cash. IRS disputes recommendation to prioritize eligible younger accounts, citing models already used. Three incumbent agencies renewed after five bids, award decision June 12, Contract 3 began Sep 23; no formal award challenges reported. IRS public FAQ names CBE, Coast Professional and ConServe; audit anonymizes individual performance, do not map PCA numbers to firms. Existing payment arrangements over $45m face transition no earlier than March 2027; no missed payment assumed. Current individual outstanding balances UNKNOWN. No addition to individual recovery totals.
+
+Related contractor records (distinct awards, not tax recovery): USAspending agency-reported THE CBE GROUP, INC., UEI CTYHQ6M5VHL1, Treasury BPA call 2033H626F00030 (parent 2033H625A00007), Jan 5 2026–Jan 4 2027, $12m obligated, $6,871,987.82 reported outlays; difference $5,128,012.18 is obligation less outlays, not proven unpaid invoice or debt. Separate delivery order 2043FY26F00046 (parent 47QRAA24D0062), Sep 23 2026–Sep 22 2027, potential end Sep 22 2031, $4,542,750.20 obligated, $0 reported outlays. Transaction history and outlay dates not retrieved; no assumption of distinct underlying service periods beyond award records, no addition to audit commission totals. No misconduct or political-entity link inferred.
+
+Additional backlog: USPS OIG 25-130-R27 Dec 22, official audit summary reports $1.1bn undetected underpayments and $292.8m undetected overpayments Oct 2024–Sep 2026; $6.3m paid contractor invoices questioned; no confirmed debtor, collectible balances or refunds established. Original PDF direct open failed; keep for further primary-document review, no debt entry. SEC litigation index latest visible Dec 22, Hernandez judgment rechecked, no payment receipt. DOJ Spitzer search returned Aug plea and Dec 21 scheduled sentencing, not judgment. GAO current search no new matching actual collection. Preserve SOH Dec 22 receipt unknown, Hernandez Dec 30, Block Jan 3 and Apr 13, Shaffer provisional Jan 21, Spitzer judgment pending. SUSPECTED: no additional wrongdoing inferred. No inquiries or complaints submitted.
+
+Sources:
+- https://www.tigta.gov/sites/default/files/100/2027300002fr.pdf
+- https://www.tigta.gov/reports/audit/fiscal-year-2027-biannual-independent-assessment-private-collection-agency-performance/
+- https://www.irs.gov/businesses/small-businesses-self-employed/private-debt-collection-faqs
+- https://www.usaspending.gov/award/CONT_AWD_2033H626F00030_2036_2033H625A00007_2036
+- https://www.usaspending.gov/award/CONT_AWD_2043FY26F00046_2050_47QRAA24D0062_4732/
+- https://www.uspsoig.gov/reports/audit-reports/effectiveness-package-verification-solutions
+- https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26722
+- https://www.justice.gov/usao-nj/pr/real-estate-investor-admits-mortgage-fraud-covid-19-relief-program-fraud-schemes
