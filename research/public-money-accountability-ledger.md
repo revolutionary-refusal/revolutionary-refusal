@@ -318,3 +318,16 @@ Sources:
 - https://lda.gov/filings/public/filing/94e64ae1-c531-461d-846b-983edead7264/print/
 - https://www.govinfo.gov/app/details/BILLS-119hr3307enr
 - https://www.usaspending.gov/award/CONT_AWD_HQ072726FE058_9700_HQ072723D0003_9700/
+
+
+## 2026-12-28 — quiet political-finance checkpoint
+
+No substantive new verified political-finance transaction. CUFI Q3 original LD-2 rechecked ($200,000); no newer amendment located. FY2025 original return wrapper remains inaccessible; keep $106,807 reporting difference, liability composition, Shillman recipient EIN and Christian Healthcare Ministries grant leads open. GPO enrolled H.R.3307 dated Dec 24 remains latest verified version; signature not established. CUFI-specific award search yielded no verified award; GlobalFoundries order page returned JS shell, no new transaction verified. UDP/AIPAC PAC/GLCF FEC coverage through Nov 23 unchanged, UDP $43,463,289.86 closing cash reconciles $28,802,895.10 opening cycle cash + $113,921,036.63 receipts - $99,260,641.87 disbursements. This is cycle arithmetic, not post-general period reconciliation. FEC itemized coverage remains Sep 30; direct post-general report API and filing-table rows unavailable; October/November notice search returned earlier filings instead. Preserve Dec 3 reporting checkpoint, original notices, amendments, reversals, period opening cash, GLCF $12m attribution, RFAI response, and investment-income lineage. Current AIPAC strategy search returned October reporting, not new implementation evidence. No direction inferred from donor overlap. No new wrongdoing suspected; no complaints or inquiries submitted. Separate tax recovery audit recorded in debt tracker; no political-entity connection established.
+
+Sources:
+- https://lda.gov/filings/public/filing/94e64ae1-c531-461d-846b-983edead7264/print/
+- https://www.govinfo.gov/app/details/BILLS-119hr3307enr
+- https://www.fec.gov/data/committee/C00799031/
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
+- https://www.usaspending.gov/award/CONT_AWD_HQ072726FE058_9700_HQ072723D0003_9700/
