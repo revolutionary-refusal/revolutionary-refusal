@@ -14,14 +14,26 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (932)
+## Records first seen in the last 30 days (944)
 
-By kind: court-record 646, regulatory-filing 155, company-statement 83, regulator-notice 20, government-award 13, regulator-statement 10, oversight-report 5
+By kind: court-record 656, regulatory-filing 157, company-statement 83, regulator-notice 20, government-award 13, regulator-statement 10, oversight-report 5
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-29 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [BILL Holdings, Inc. (BILL) DEFM14A filed 2026-12-29 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm) |  |  |
+| 2026-12-29 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Skye Bioscience, Inc. (SKYE) DEFM14A filed 2026-12-29 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1516551/000162828026081410/0001628280-26-081410-index.htm) |  |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. In the Matter of the Search of Information Associated With the Email Account David@MissouriHolding.com that is Stored at Premises Controlled by Microsoft Corporation](https://www.courtlistener.com/docket/75582119/united-states-v-in-the-matter-of-the-search-of-information-associated-with/) | Microsoft |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Weiss v. Microsoft Corporation](https://www.courtlistener.com/docket/75581495/weiss-v-microsoft-corporation/) | Microsoft |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Bourgoyne v. Google LLC](https://www.courtlistener.com/docket/75580330/bourgoyne-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Two Google Accounts for Investigation of 18 U.S.C. § 1832 and Other Offenses](https://www.courtlistener.com/docket/74696157/united-states-v-two-google-accounts-for-investigation-of-18-usc-1832/) | Alphabet / Google |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Clancy v. Google LLC](https://www.courtlistener.com/docket/75569612/clancy-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: P. v. Google LLC](https://www.courtlistener.com/docket/75582108/p-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: MOHAMMED v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/75579663/mohammed-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Hillside School District 93 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75582388/hillside-school-district-93-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: J.O. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75581191/jo-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: A.W. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75580326/aw-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-29 | U.S. Securities and Exchange Commission (EDGAR) | [Alphabet Inc. filed 8-K (Item 1.05)](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm) | Alphabet / Google |  |
 | 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Lamb v. Amazon.com Inc.](https://www.courtlistener.com/docket/73431177/lamb-v-amazoncom-inc/) | Amazon / AWS |  |
 | 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Pencheva v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75575172/pencheva-v-amazoncom-services-llc/) | Amazon / AWS |  |
@@ -210,19 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Anthropic PBC v. U.S. Department of War](https://www.courtlistener.com/docket/72379655/anthropic-pbc-v-us-department-of-war/) | Anthropic, PBC |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: MUSIC SALES CORPORATION, d/b/a WISE MUSIC v. Anthropic PBC](https://www.courtlistener.com/docket/75547642/music-sales-corporation-dba-wise-music-v-anthropic-pbc/) | Anthropic, PBC |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Smith v. Google LLC](https://www.courtlistener.com/docket/75547426/smith-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Randolph v. AMAZON.COM SERVICES, LLC](https://www.courtlistener.com/docket/75546768/randolph-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Herscher Community Unit School District No. 2 v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75529382/herscher-community-unit-school-district-no-2-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-18 | U.S. Government Accountability Office | [Grants.gov: HHS Can Improve the User Experience Through Better Feedback and Data Quality](https://www.gao.gov/products/gao-27-108626) |  |  |
-| 2026-12-18 | OpenAI | [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) | OpenAI |  |
-| 2026-12-18 | OpenAI | [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) | OpenAI |  |
-| 2026-12-18 | OpenAI | [Market beyond your means](https://openai.com/index/market-beyond-your-means) | OpenAI |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: St. Clair v. X.AI Holdings Corp.](https://www.courtlistener.com/docket/72148688/st-clair-v-xai-holdings-corp/) | xAI |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Beaulier v. NVIDIA Corporation](https://www.courtlistener.com/docket/73043521/beaulier-v-nvidia-corporation/) | NVIDIA |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: LearnMaster LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/74992871/learnmaster-llc-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Neural AI, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/75541683/neural-ai-llc-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Equativ SAS v. Google LLC](https://www.courtlistener.com/docket/72117542/equativ-sas-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Google LLC v. SerpApi, LLC](https://www.courtlistener.com/docket/72059948/google-llc-v-serpapi-llc/) | Alphabet / Google |  |
 
-_732 older rows omitted here; all are in `ledger/`._
+_744 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

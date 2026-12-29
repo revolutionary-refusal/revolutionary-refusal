@@ -14,14 +14,24 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Palantir Technologies, Andreessen Horowitz
 
-## Records first seen in the last 30 days (669)
+## Records first seen in the last 30 days (679)
 
-By kind: court-record 595, regulator-notice 30, regulator-statement 23, oversight-report 8, regulatory-filing 7, lobbying-disclosure 4, company-statement 1, complaint-database 1
+By kind: court-record 605, regulator-notice 30, regulator-statement 23, oversight-report 8, regulatory-filing 7, lobbying-disclosure 4, company-statement 1, complaint-database 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. In the Matter of the Search of Information Associated With the Email Account David@MissouriHolding.com that is Stored at Premises Controlled by Microsoft Corporation](https://www.courtlistener.com/docket/75582119/united-states-v-in-the-matter-of-the-search-of-information-associated-with/) | Microsoft |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Weiss v. Microsoft Corporation](https://www.courtlistener.com/docket/75581495/weiss-v-microsoft-corporation/) | Microsoft |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Bourgoyne v. Google LLC](https://www.courtlistener.com/docket/75580330/bourgoyne-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Two Google Accounts for Investigation of 18 U.S.C. § 1832 and Other Offenses](https://www.courtlistener.com/docket/74696157/united-states-v-two-google-accounts-for-investigation-of-18-usc-1832/) | Alphabet / Google |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Clancy v. Google LLC](https://www.courtlistener.com/docket/75569612/clancy-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: P. v. Google LLC](https://www.courtlistener.com/docket/75582108/p-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: MOHAMMED v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/75579663/mohammed-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Hillside School District 93 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75582388/hillside-school-district-93-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: J.O. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75581191/jo-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: A.W. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75580326/aw-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-29 | U.S. Securities and Exchange Commission (EDGAR) | [Alphabet Inc. filed 8-K (Item 1.05)](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm) | Alphabet / Google |  |
 | 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Lamb v. Amazon.com Inc.](https://www.courtlistener.com/docket/73431177/lamb-v-amazoncom-inc/) | Amazon / AWS |  |
 | 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Pencheva v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75575172/pencheva-v-amazoncom-services-llc/) | Amazon / AWS |  |
@@ -212,17 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Chandler Wilkinson LLC v. Amazon.com, Inc.](https://www.courtlistener.com/docket/75352143/chandler-wilkinson-llc-v-amazoncom-inc/) | Amazon / AWS |  |
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: French v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75535422/french-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: M. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75535134/m-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Moulton-Udell Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75535494/moulton-udell-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Township of Union Public Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75535137/township-of-union-public-schools-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Central Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533971/central-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: H. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75536223/h-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Martensdale-St Marys Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75534969/martensdale-st-marys-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Dassanayake v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74746714/dassanayake-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-17 | Federal Register (Securities and Exchange Commission) | [Proposed Rule: Short Position and Short Activity Reporting](https://www.federalregister.gov/documents/2026/12/17/2026-25756/short-position-and-short-activity-reporting) |  | rulemaking |
-| 2026-12-17 | Federal Register (Securities and Exchange Commission) | [Proposed Rule: Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets](https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security) |  | rulemaking |
-| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Corning Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533670/corning-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Harlan Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533676/harlan-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_469 older rows omitted here; all are in `ledger/`._
+_479 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
