@@ -14,14 +14,19 @@
 
 Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, Apple, IBM, Salesforce, Snowflake, Palantir Technologies, Equinix, Digital Realty, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (703)
+## Records first seen in the last 30 days (708)
 
-By kind: court-record 662, regulatory-filing 17, regulator-statement 8, government-award 5, company-statement 4, oversight-report 3, regulator-notice 3, complaint-database 1
+By kind: court-record 666, regulatory-filing 18, regulator-statement 8, government-award 5, company-statement 4, oversight-report 3, regulator-notice 3, complaint-database 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-29 | U.S. Securities and Exchange Commission (EDGAR) | [Alphabet Inc. filed 8-K (Item 1.05)](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm) | Alphabet / Google |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Lamb v. Amazon.com Inc.](https://www.courtlistener.com/docket/73431177/lamb-v-amazoncom-inc/) | Amazon / AWS |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Pencheva v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75575172/pencheva-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Primos Storage Technology LLC v. Amazon.com, Inc.](https://www.courtlistener.com/docket/72089141/primos-storage-technology-llc-v-amazoncom-inc/) | Amazon / AWS |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Tindley Summit Academy v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75569340/tindley-summit-academy-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Perceptix Technologies LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/70674831/perceptix-technologies-llc-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Penske Media Corporation v. Google LLC](https://www.courtlistener.com/docket/75062404/penske-media-corporation-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Reeves v. Google LLC](https://www.courtlistener.com/docket/74992520/reeves-v-google-llc/) | Alphabet / Google |  |
@@ -217,12 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Corning Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533670/corning-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Harlan Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75533676/harlan-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Entrepreneur Media, LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/71883091/entrepreneur-media-llc-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | U.S. Federal Trade Commission | [FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law) | Alphabet / Google | complaint-or-charge (allegation) |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: The Post and Courier, Inc. v. MICROSOFT CORPORATION](https://www.courtlistener.com/docket/75526272/4/) | Microsoft |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Hastings v. Microsoft Corporation](https://www.courtlistener.com/docket/73637071/hastings-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Vixly AS v. Microsoft Corporation](https://www.courtlistener.com/docket/74842193/vixly-as-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: PERKOWSKI v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/73307166/perkowski-v-amazoncom-services-llc/) | Amazon / AWS |  |
 
-_503 older rows omitted here; all are in `ledger/`._
+_508 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

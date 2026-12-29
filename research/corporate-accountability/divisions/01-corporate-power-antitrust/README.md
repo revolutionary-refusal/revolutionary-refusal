@@ -14,14 +14,20 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (881)
+## Records first seen in the last 30 days (887)
 
-By kind: court-record 701, regulatory-filing 87, regulator-statement 68, regulator-notice 19, oversight-report 5, lobbying-disclosure 1
+By kind: court-record 705, regulatory-filing 88, regulator-statement 69, regulator-notice 19, oversight-report 5, lobbying-disclosure 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-29 | U.S. Securities and Exchange Commission (EDGAR) | [Alphabet Inc. filed 8-K (Item 1.05)](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm) | Alphabet / Google |  |
+| 2026-12-29 | UK Competition and Markets Authority (GOV.UK) | [Competition and Markets Authority](https://www.gov.uk/government/organisations/competition-and-markets-authority) |  |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Lamb v. Amazon.com Inc.](https://www.courtlistener.com/docket/73431177/lamb-v-amazoncom-inc/) | Amazon / AWS |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Pencheva v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75575172/pencheva-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Primos Storage Technology LLC v. Amazon.com, Inc.](https://www.courtlistener.com/docket/72089141/primos-storage-technology-llc-v-amazoncom-inc/) | Amazon / AWS |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Tindley Summit Academy v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75569340/tindley-summit-academy-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-29 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Berto Acquisition Corp. (TACO, TACOU, TACOW) S-4/A filed 2026-12-29 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2033122/000182912626013871/0001829126-26-013871-index.htm) |  |  |
 | 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Perceptix Technologies LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/70674831/perceptix-technologies-llc-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-28 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [PENSKE AUTOMOTIVE GROUP, INC. (PAG) DEFM14A filed 2026-12-28 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1019849/000114036126049638/0001140361-26-049638-index.htm) |  |  |
@@ -216,13 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Yakush v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75545000/yakush-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Maple Lake Public Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75516989/maple-lake-public-schools-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Olivet Community Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75544422/olivet-community-schools-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: S. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75523284/s-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Simpson v. Apple, Inc.](https://www.courtlistener.com/docket/73526930/simpson-v-apple-inc/) | Apple |  |
-| 2026-12-18 | UK Competition and Markets Authority (GOV.UK) | [CMA Growth and Investment Council](https://www.gov.uk/government/collections/cma-growth-and-investment-council-meeting-minutes) |  |  |
-| 2026-12-18 | UK Competition and Markets Authority (GOV.UK) | [CMA Growth and Investment Council meeting notes: 10 November 2026](https://www.gov.uk/government/publications/cma-growth-and-investment-council-meeting-notes-10-november-2026) |  |  |
-| 2026-12-18 | UK Competition and Markets Authority (GOV.UK) | [CMA provisionally finds 13 businesses involved in illegal construction cartel](https://www.gov.uk/government/news/cma-provisionally-finds-13-businesses-involved-in-illegal-construction-cartel) |  |  |
-| 2026-12-18 | UK Competition and Markets Authority (GOV.UK) | [Suspected anti-competitive conduct in relation to the supply of roofing and other construction services](https://www.gov.uk/cma-cases/suspected-anti-competitive-conduct-in-relation-to-the-supply-of-roofing-and-other-construction-services) |  |  |
 
-_681 older rows omitted here; all are in `ledger/`._
+_687 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
