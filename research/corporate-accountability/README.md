@@ -9,7 +9,7 @@ An autonomous, public, timestamped investigation into corporate power. It follow
 | Path | What it is | Who writes it |
 |---|---|---|
 | [`FINDINGS.md`](FINDINGS.md) | Reviewed findings, each labelled PROVEN, ALLEGATION, HYPOTHESIS or OPEN QUESTION, with primary-source links | Curated review only |
-| [`LEADS.md`](LEADS.md) | Mechanical leads from seven written rules (R1–R7); reasons to look closer, not conclusions | Generated every run |
+| [`LEADS.md`](LEADS.md) | Index of all automated leads by rule (R1–R7), 25 per page in [leads/](leads/). Each needs review. | Generated every run |
 | [`divisions/`](divisions/) | One page per division: scope, standing questions, watched entities, records from the last 30 days | Generated every run |
 | `ledger/YYYY-MM.jsonl` | Append-only evidence ledger: one JSON line per document, first-seen time in UTC and Asia/Jerusalem | Generated, never rewritten |
 | `runs/YYYY-MM.jsonl` | One line per run: which sources succeeded, failed, how many new records | Generated |

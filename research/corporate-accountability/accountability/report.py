@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import collections
 import datetime as dt
+import re
 
 from .core import JERUSALEM, ROOT
 from .leads import RULES
@@ -55,20 +56,67 @@ def division_pages(divisions: list[dict], entities: list[dict], records: list[di
         (path / "README.md").write_text("\n".join(out))
 
 
+LEADS_PER_PAGE = 25
+LEAD_DIR = "leads"
+
+
 def leads_page(leads: list[dict], entities: list[dict], now: dt.datetime) -> None:
     names = {e["id"]: e["name"] for e in entities}
-    out = [BANNER, "# Open leads (last 30 days)\n",
-           f"Generated {now.isoformat()} UTC / {now.astimezone(JERUSALEM):%Y-%m-%d %H:%M} Asia/Jerusalem.\n",
-           "A lead is a mechanical reason to look closer. It is not an accusation and not a finding. "
-           "Rules are applied identically to every watched entity:\n"]
-    out += [f"- **{k}** {v}" for k, v in RULES.items()]
-    counts = collections.Counter(l["rule"] for l in leads)
-    out += ["", "Leads by rule: " + (", ".join(f"{k} {counts[k]}" for k in RULES if counts[k]) or "none"), "",
-            "| Score | Rule | Date | Entities | Document | Signal |", "|---|---|---|---|---|---|"]
-    for l in leads[:300]:
-        ents = ", ".join(names.get(e, e) for e in l["entities"])
-        out.append(f"| {l['score']} | {l['rule']} | {l['date']} | {_cell(ents)} | {_link(l['title'], l['url'])} | {l['signal'] or ''} |")
-    (ROOT / "LEADS.md").write_text("\n".join(out) + "\n")
+    grouped = {rule: [] for rule in RULES}
+    for lead in leads:
+        grouped[lead["rule"]].append(lead)
+
+    folder = ROOT / LEAD_DIR
+    folder.mkdir(parents=True, exist_ok=True)
+    written = set()
+    note = "These are automated leads for review. They are neither accusations nor findings.\n"
+    stamp = f"Generated {now.isoformat()} UTC / {now.astimezone(JERUSALEM):%Y-%m-%d %H:%M} Asia/Jerusalem.\n"
+    sections = []
+    displayed = 0
+    for rule, rows in grouped.items():
+        # Stable tie-breakers keep page boundaries independent of ledger order.
+        rows.sort(key=lambda r: (r["score"], r["date"], r["title"], r["url"], r["entities"],
+                                 r["signal"] or "", r.get("records", [])), reverse=True)
+        starts = range(0, len(rows), LEADS_PER_PAGE)
+        files = [f"{rule}-{i + 1:03}.md" for i in range(len(starts))]
+        sections.append(f"## {rule} · {len(rows)} leads\n")
+        sections.append(RULES[rule] + ".\n")
+        if files:
+            sections.extend(["Pages " + " · ".join(f"[{i}]({LEAD_DIR}/{name})"
+                                                for i, name in enumerate(files, 1)), ""])
+        for i, start in enumerate(starts):
+            batch = rows[start:start + LEADS_PER_PAGE]
+            nav = ["[All rules](../LEADS.md)"]
+            if i:
+                nav.append(f"[Previous]({files[i - 1]})")
+            if i + 1 < len(files):
+                nav.append(f"[Next]({files[i + 1]})")
+            links = " · ".join(nav)
+            out = [BANNER, f"# {rule} · Page {i + 1} of {len(files)}\n", links, "",
+                   f"**{start + 1}–{start + len(batch)} of {len(rows)}** · {len(batch)} displayed "
+                   f"· {len(rows) - len(batch)} on other pages\n", RULES[rule] + ".\n", note]
+            for n, lead in enumerate(batch, start + 1):
+                ents = ", ".join(names.get(e, e) for e in lead["entities"])
+                signal = f" · {_cell(lead['signal'])}" if lead["signal"] else ""
+                out += [f"**{n}. {_cell(ents)}**\\",
+                        f"{lead['date']} · Score {lead['score']}{signal}\\",
+                        _link(lead["title"], lead["url"]), ""]
+            out += [links, "", stamp]
+            path = folder / files[i]
+            path.write_text("\n".join(out))
+            written.add(path)
+            displayed += len(batch)
+
+    index = [BANNER, "# Open leads (last 30 days)\n",
+             f"**{len(leads)} total · {displayed} displayed across {len(written)} pages "
+             f"· {len(leads) - displayed} omitted**\n", stamp, note,
+             f"Up to {LEADS_PER_PAGE} leads per page, highest score first, then newest date.\n"]
+    (ROOT / "LEADS.md").write_text("\n".join(index + sections).rstrip() + "\n")
+    # Retire only our own obsolete pages when a rule shrinks or disappears.
+    for path in folder.glob("R*-*.md"):
+        if (path not in written and re.fullmatch(r"R[0-9]+-[0-9]{3,}\.md", path.name)
+                and path.is_file() and not path.is_symlink() and path.read_text().startswith(BANNER)):
+            path.unlink()
 
 
 def status_page(run: dict, health: dict) -> None:

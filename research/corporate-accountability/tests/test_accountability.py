@@ -2,6 +2,7 @@
 import datetime as dt
 import json
 import pathlib
+import re
 import sys
 import tempfile
 import unittest
@@ -140,6 +141,77 @@ class TestReportOrdering(unittest.TestCase):
         self.assertEqual(report._sort_date(past), "2026-11-20")
 
 
+class TestLeadPages(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = pathlib.Path(tmp.name)
+        self.pages = self.root / report.LEAD_DIR
+        patch = mock.patch.object(report, "ROOT", self.root)
+        patch.start()
+        self.addCleanup(patch.stop)
+
+    def render(self, rows):
+        report.leads_page(rows, ENTITIES, NOW)
+        return {p.relative_to(self.root).as_posix(): p.read_text() for p in self.root.rglob("*.md")}
+
+    @staticmethod
+    def sample(counts):
+        return [dict(rule=rule, score=2, date="2026-11-21", entities=["nvidia"], signal=None,
+                     title=f"Document {rule}-{i}.", url="" if rule == "R7" else f"https://example.org/{rule}/{i}",
+                     records=[str(i)]) for rule, count in counts.items() for i in range(count)]
+
+    def test_december_29_distribution(self):
+        counts = dict(R1=11, R2=758, R3=8, R4=46, R5=12, R6=4, R7=8)
+        rows = self.sample(counts)
+        files = self.render(rows)
+        index = files["LEADS.md"]
+        self.assertIn("847 total · 847 displayed across 38 pages · 0 omitted", index)
+        self.assertEqual(len(files), 39)
+        for rule, count in counts.items():
+            self.assertIn(f"## {rule} · {count} leads", index)
+            paths = sorted(self.pages.glob(f"{rule}-*.md"))
+            titles = []
+            for i, path in enumerate(paths):
+                self.assertIn(f"]({report.LEAD_DIR}/{path.name})", index)
+                page = path.read_text()
+                self.assertEqual(page.count("[All rules](../LEADS.md)"), 2)
+                for label, j in (("Previous", i - 1), ("Next", i + 1)):
+                    if 0 <= j < len(paths):
+                        self.assertEqual(page.count(f"[{label}]({paths[j].name})"), 2)
+                    else:
+                        self.assertNotIn(f"[{label}]", page)
+                batch = re.findall(r"Document R\d+-\d+\.", page)
+                self.assertLessEqual(len(batch), 25)
+                self.assertIn(f"{len(batch)} displayed · {count - len(batch)} on other pages", page)
+                titles.extend(batch)
+            self.assertCountEqual(titles, [r["title"] for r in rows if r["rule"] == rule])
+
+    def test_overflow_and_tie_breaks(self):
+        for size in (301, 625, 1001):
+            with self.subTest(size=size):
+                rows = self.sample({"R2": size})
+                rows[1].update(score=5, date="2026-11-15")
+                rows[2].update(date="2026-11-22")
+                files = self.render(rows)
+                self.assertEqual(files, self.render(rows[::-1]))
+                self.assertEqual(len(files) - 1, (size + 24) // 25)
+                text = "".join(files[p] for p in sorted(files) if p != "LEADS.md")
+                titles = re.findall(r"Document R2-\d+\.", text)
+                self.assertEqual(titles[:2], [rows[1]["title"], rows[2]["title"]])
+                self.assertCountEqual(titles, [r["title"] for r in rows])
+
+    def test_shrink_to_empty_preserves_unrelated_files(self):
+        self.render(self.sample({"R2": 301, "R5": 25}))
+        manual = self.pages / "R2-999.md"
+        manual.write_text("manual notes")
+        files = self.render([])
+        self.assertEqual(list(self.pages.iterdir()), [manual])
+        self.assertEqual(manual.read_text(), "manual notes")
+        self.assertIn("0 total · 0 displayed across 0 pages · 0 omitted", files["LEADS.md"])
+        self.assertNotIn("](", files["LEADS.md"])
+
+
 class TestAdaptersOffline(unittest.TestCase):
     def test_sitemap_baseline_then_new(self):
         one = (FIX / "sitemap_1.xml").read_bytes()
@@ -249,7 +321,8 @@ class TestRunEndToEnd(unittest.TestCase):
             self.assertEqual(rec["first_seen"]["jerusalem"], "2026-11-23T20:00:00+02:00")
             self.assertEqual((tmp / "FINDINGS.md").read_text(), "curated\n")
             self.assertIn("broken | failed", (tmp / "STATUS.md").read_text())
-            self.assertIn("FTC sues OpenAI", (tmp / "LEADS.md").read_text())
+            self.assertIn(f"({report.LEAD_DIR}/R1-001.md)", (tmp / "LEADS.md").read_text())
+            self.assertIn("FTC sues OpenAI", (tmp / report.LEAD_DIR / "R1-001.md").read_text())
             state = json.loads((tmp / "state" / "state.json").read_text())
             self.assertEqual(state["health"]["broken"]["consecutive_failures"], 2)
             self.assertTrue((tmp / "divisions" / "06-regulatory-capture-consumer-protection" / "README.md").exists())

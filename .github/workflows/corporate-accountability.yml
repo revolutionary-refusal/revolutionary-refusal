@@ -49,7 +49,7 @@ jobs:
         run: |
           git config user.name "accountability-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- ledger runs state divisions LEADS.md STATUS.md
+          git add -A -- ledger runs state divisions leads LEADS.md STATUS.md
           if git diff --cached --quiet; then echo "Nothing new to record."; exit 0; fi
           git commit -q -m "Evidence ledger $(date -u +%Y-%m-%dT%H:%MZ) UTC / $(TZ=Asia/Jerusalem date +'%Y-%m-%d %H:%M') Asia/Jerusalem"
           for attempt in 1 2 3 4 5; do
