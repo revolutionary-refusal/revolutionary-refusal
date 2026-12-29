@@ -14,14 +14,15 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (70)
+## Records first seen in the last 30 days (71)
 
-By kind: regulatory-filing 31, regulator-notice 15, regulator-statement 8, oversight-report 7, company-statement 4, lobbying-disclosure 3, court-record 1, government-award 1
+By kind: regulatory-filing 32, regulator-notice 15, regulator-statement 8, oversight-report 7, company-statement 4, lobbying-disclosure 3, court-record 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-28 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [TERAWULF INC. (WULF) 8-K filed 2026-12-28 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/0001628280-26-081321-index.htm) |  |  |
 | 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: MASSIVELY BROADBAND LLC v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75282414/massively-broadband-llc-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-23 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [New ERA Energy & Digital, Inc. (NUAI, NUAIW) 8-K filed 2026-12-23 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/0001193125-26-507404-index.htm) |  |  |
 | 2026-12-22 | U.S. Securities and Exchange Commission (EDGAR) | [Constellation Energy Corp filed 8-K (Item 8.01: Other events)](https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm) | Constellation Energy |  |

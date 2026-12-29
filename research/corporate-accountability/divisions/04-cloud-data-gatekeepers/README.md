@@ -14,14 +14,15 @@
 
 Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, Apple, IBM, Salesforce, Snowflake, Palantir Technologies, Equinix, Digital Realty, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (706)
+## Records first seen in the last 30 days (703)
 
-By kind: court-record 665, regulatory-filing 17, regulator-statement 8, government-award 5, company-statement 4, oversight-report 3, regulator-notice 3, complaint-database 1
+By kind: court-record 662, regulatory-filing 17, regulator-statement 8, government-award 5, company-statement 4, oversight-report 3, regulator-notice 3, complaint-database 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Perceptix Technologies LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/70674831/perceptix-technologies-llc-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Penske Media Corporation v. Google LLC](https://www.courtlistener.com/docket/75062404/penske-media-corporation-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Reeves v. Google LLC](https://www.courtlistener.com/docket/74992520/reeves-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: IPA Technologies Inc. v. Google LLC](https://www.courtlistener.com/docket/6683843/ipa-technologies-inc-v-google-llc/) | Alphabet / Google |  |
@@ -221,8 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Hastings v. Microsoft Corporation](https://www.courtlistener.com/docket/73637071/hastings-v-microsoft-corporation/) | Microsoft |  |
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Vixly AS v. Microsoft Corporation](https://www.courtlistener.com/docket/74842193/vixly-as-v-microsoft-corporation/) | Microsoft |  |
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: PERKOWSKI v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/73307166/perkowski-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wade v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73105704/wade-v-amazoncom-services-llc/) | Amazon / AWS |  |
 
-_506 older rows omitted here; all are in `ledger/`._
+_503 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

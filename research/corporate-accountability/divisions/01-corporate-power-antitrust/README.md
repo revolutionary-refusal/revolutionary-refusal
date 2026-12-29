@@ -16,12 +16,16 @@ OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft
 
 ## Records first seen in the last 30 days (881)
 
-By kind: court-record 704, regulatory-filing 84, regulator-statement 68, regulator-notice 19, oversight-report 5, lobbying-disclosure 1
+By kind: court-record 701, regulatory-filing 87, regulator-statement 68, regulator-notice 19, oversight-report 5, lobbying-disclosure 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-29 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Berto Acquisition Corp. (TACO, TACOU, TACOW) S-4/A filed 2026-12-29 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2033122/000182912626013871/0001829126-26-013871-index.htm) |  |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Perceptix Technologies LLC v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/70674831/perceptix-technologies-llc-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-28 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [PENSKE AUTOMOTIVE GROUP, INC. (PAG) DEFM14A filed 2026-12-28 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1019849/000114036126049638/0001140361-26-049638-index.htm) |  |  |
+| 2026-12-28 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [TCGX Acquisition Corp. (TCGX) S-4/A filed 2026-12-28 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2137965/000119312526510853/0001193125-26-510853-index.htm) |  |  |
 | 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: JOSHI v. OPENAI FOUNDATION](https://www.courtlistener.com/docket/73320881/joshi-v-openai-foundation/) | OpenAI |  |
 | 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Penske Media Corporation v. Google LLC](https://www.courtlistener.com/docket/75062404/penske-media-corporation-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Reeves v. Google LLC](https://www.courtlistener.com/docket/74992520/reeves-v-google-llc/) | Alphabet / Google |  |
@@ -218,10 +222,6 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-18 | UK Competition and Markets Authority (GOV.UK) | [CMA Growth and Investment Council meeting notes: 10 November 2026](https://www.gov.uk/government/publications/cma-growth-and-investment-council-meeting-notes-10-november-2026) |  |  |
 | 2026-12-18 | UK Competition and Markets Authority (GOV.UK) | [CMA provisionally finds 13 businesses involved in illegal construction cartel](https://www.gov.uk/government/news/cma-provisionally-finds-13-businesses-involved-in-illegal-construction-cartel) |  |  |
 | 2026-12-18 | UK Competition and Markets Authority (GOV.UK) | [Suspected anti-competitive conduct in relation to the supply of roofing and other construction services](https://www.gov.uk/cma-cases/suspected-anti-competitive-conduct-in-relation-to-the-supply-of-roofing-and-other-construction-services) |  |  |
-| 2026-12-17 | European Commission | [Commission approves Boston Scientific's acquisition of Penumbra, subject to conditions](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2863) |  |  |
-| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Gharavi v. Google LLC](https://www.courtlistener.com/docket/73373509/gharavi-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: ARMSTRONG v. AMAZON.COM SERVICES, LLC](https://www.courtlistener.com/docket/73597608/armstrong-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Tri-Center Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75541773/tri-center-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 
 _681 older rows omitted here; all are in `ledger/`._
 
