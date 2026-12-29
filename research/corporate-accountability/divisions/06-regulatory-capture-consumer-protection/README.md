@@ -14,14 +14,25 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Palantir Technologies, Andreessen Horowitz
 
-## Records first seen in the last 30 days (657)
+## Records first seen in the last 30 days (667)
 
-By kind: court-record 584, regulator-notice 30, regulator-statement 23, oversight-report 8, regulatory-filing 6, lobbying-disclosure 4, company-statement 1, complaint-database 1
+By kind: court-record 594, regulator-notice 30, regulator-statement 23, oversight-report 8, regulatory-filing 6, lobbying-disclosure 4, company-statement 1, complaint-database 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: JOSHI v. OPENAI FOUNDATION](https://www.courtlistener.com/docket/73320881/joshi-v-openai-foundation/) | OpenAI |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Penske Media Corporation v. Google LLC](https://www.courtlistener.com/docket/75062404/penske-media-corporation-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Reeves v. Google LLC](https://www.courtlistener.com/docket/74992520/reeves-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: IPA Technologies Inc. v. Google LLC](https://www.courtlistener.com/docket/6683843/ipa-technologies-inc-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Fielding v. Amazon.com Inc. et, al.](https://www.courtlistener.com/docket/74794012/fielding-v-amazoncom-inc-et-al/) | Amazon / AWS |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Acceleration Bay, LLC v. Amazon Web Services, Inc.](https://www.courtlistener.com/docket/63574195/acceleration-bay-llc-v-amazon-web-services-inc/) | Amazon / AWS |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mendoza v. Amazon.com Services LLC](https://www.courtlistener.com/docket/69342027/mendoza-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Hibbing Public Schools, Independent School District 701 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75575920/hibbing-public-schools-independent-school-district-701-v-meta-platforms/) | Meta Platforms |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Warroad Public Schools, Independent School District No. 690 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75576824/warroad-public-schools-independent-school-district-no-690-v-meta/) | Meta Platforms |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: S. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75577218/s-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Bloomington Public Schools, a/k/a Independent School District No. 271 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75561899/bloomington-public-schools-aka-independent-school-district-no-271-v/) | Meta Platforms |  |
 | 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Secure Communication Technologies, LLC v. Google LLC](https://www.courtlistener.com/docket/73659802/secure-communication-technologies-llc-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Cool v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/75569799/cool-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: American Select Insurance Company v. Amazon.com, Inc.](https://www.courtlistener.com/docket/73374603/american-select-insurance-company-v-amazoncom-inc/) | Amazon / AWS |  |
@@ -211,18 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-16 | U.S. Federal Trade Commission | [Statements on the Closing of the FTC’s Investigation of Sysco’s Proposed Acquisition of Restaurant Depot](https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot) |  |  |
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: The Post and Courier, Inc. v. MICROSOFT CORPORATION](https://www.courtlistener.com/docket/75526272/4/) | Microsoft |  |
 | 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Hastings v. Microsoft Corporation](https://www.courtlistener.com/docket/73637071/hastings-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Vixly AS v. Microsoft Corporation](https://www.courtlistener.com/docket/74842193/vixly-as-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: PERKOWSKI v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/73307166/perkowski-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Wade v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73105704/wade-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Amazon.com Services LLC](https://www.courtlistener.com/docket/73431049/united-states-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: TUNCASLAN v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/75522141/tuncaslan-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75525134/c-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: South Point Local School District Board of Education v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75523081/south-point-local-school-district-board-of-education-v-meta-platforms/) | Meta Platforms |  |
-| 2026-12-16 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Aptakisic-Tripp School District 102 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75525129/aptakisic-tripp-school-district-102-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-16 | U.S. Lobbying Disclosure Act filings (LDA.gov) | [Lobbying: ORACLE CORPORATION — 4th Quarter - Amendment 2022, registrant ORACLE CORPORATION, reported $2,620,000](https://lda.gov/filings/public/filing/1967876d-f989-419d-8d52-8cf214e6c616/print/) | Oracle |  |
-| 2026-12-16 | U.S. Lobbying Disclosure Act filings (LDA.gov) | [Lobbying: ORACLE CORPORATION — 2nd Quarter - Amendment 2026, registrant ORACLE CORPORATION, reported $2,000,000](https://lda.gov/filings/public/filing/4681ca24-21ad-483c-9501-161518330b60/print/) | Oracle |  |
-| 2026-12-16 | Federal Register (Securities and Exchange Commission) | [Proposed Rule: Reporting of Securities Loans](https://www.federalregister.gov/documents/2026/12/16/2026-25606/reporting-of-securities-loans) |  | rulemaking |
 
-_457 older rows omitted here; all are in `ledger/`._
+_467 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

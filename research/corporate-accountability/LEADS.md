@@ -2,7 +2,7 @@
 
 # Open leads (last 30 days)
 
-Generated 2026-12-28T16:43:32+00:00 UTC / 2026-12-28 18:43 Asia/Jerusalem.
+Generated 2026-12-29T02:01:01+00:00 UTC / 2026-12-29 04:01 Asia/Jerusalem.
 
 A lead is a mechanical reason to look closer. It is not an accusation and not a finding. Rules are applied identically to every watched entity:
 
@@ -14,7 +14,7 @@ A lead is a mechanical reason to look closer. It is not an accusation and not a 
 - **R6** A watched entity registered a new lobbying relationship or reported $500k+ in a quarter
 - **R7** The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often)
 
-Leads by rule: R1 11, R2 745, R3 8, R4 46, R5 12, R6 4, R7 8
+Leads by rule: R1 11, R2 758, R3 8, R4 46, R5 12, R6 4, R7 8
 
 | Score | Rule | Date | Entities | Document | Signal |
 |---|---|---|---|---|---|
@@ -66,6 +66,20 @@ Leads by rule: R1 11, R2 745, R3 8, R4 46, R5 12, R6 4, R7 8
 | 2 | R2 | 2026-12-28 | Meta Platforms | [Federal case: Carr v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75552225/carr-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-28 | Meta Platforms | [Federal case: The Nature School of Central Indiana v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75568228/the-nature-school-of-central-indiana-v-meta-platforms-inc/) |  |
 | 2 | R2 | 2026-12-28 | Meta Platforms | [Federal case: IKM-Manning Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75539658/ikm-manning-community-school-district-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-28 | OpenAI | [Federal case: JOSHI v. OPENAI FOUNDATION](https://www.courtlistener.com/docket/73320881/joshi-v-openai-foundation/) |  |
+| 2 | R2 | 2026-12-28 | Alphabet / Google | [Federal case: Penske Media Corporation v. Google LLC](https://www.courtlistener.com/docket/75062404/penske-media-corporation-v-google-llc/) |  |
+| 2 | R2 | 2026-12-28 | Alphabet / Google | [Federal case: Reeves v. Google LLC](https://www.courtlistener.com/docket/74992520/reeves-v-google-llc/) |  |
+| 2 | R2 | 2026-12-28 | Alphabet / Google | [Federal case: IPA Technologies Inc. v. Google LLC](https://www.courtlistener.com/docket/6683843/ipa-technologies-inc-v-google-llc/) |  |
+| 2 | R2 | 2026-12-28 | Amazon / AWS | [Federal case: Fielding v. Amazon.com Inc. et, al.](https://www.courtlistener.com/docket/74794012/fielding-v-amazoncom-inc-et-al/) |  |
+| 2 | R2 | 2026-12-28 | Amazon / AWS | [Federal case: Acceleration Bay, LLC v. Amazon Web Services, Inc.](https://www.courtlistener.com/docket/63574195/acceleration-bay-llc-v-amazon-web-services-inc/) |  |
+| 2 | R2 | 2026-12-28 | Amazon / AWS | [Federal case: Mendoza v. Amazon.com Services LLC](https://www.courtlistener.com/docket/69342027/mendoza-v-amazoncom-services-llc/) |  |
+| 2 | R2 | 2026-12-28 | Meta Platforms | [Federal case: Hibbing Public Schools, Independent School District 701 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75575920/hibbing-public-schools-independent-school-district-701-v-meta-platforms/) |  |
+| 2 | R2 | 2026-12-28 | Meta Platforms | [Federal case: Warroad Public Schools, Independent School District No. 690 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75576824/warroad-public-schools-independent-school-district-no-690-v-meta/) |  |
+| 2 | R2 | 2026-12-28 | Meta Platforms | [Federal case: S. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75577218/s-v-meta-platforms-inc/) |  |
+| 2 | R2 | 2026-12-28 | Meta Platforms | [Federal case: Bloomington Public Schools, a/k/a Independent School District No. 271 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75561899/bloomington-public-schools-aka-independent-school-district-no-271-v/) |  |
+| 2 | R2 | 2026-12-28 | Apple | [Federal case: Margolis v. Apple Inc.](https://www.courtlistener.com/docket/67660532/margolis-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-28 | Apple | [Federal case: Jane Doe GS-0002 v. Apple Inc.](https://www.courtlistener.com/docket/74985588/jane-doe-gs-0002-v-apple-inc/) |  |
+| 2 | R2 | 2026-12-28 | Apple | [Federal case: REINCUBATE, LTD. v. APPLE, INC.](https://www.courtlistener.com/docket/72191613/reincubate-ltd-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-27 | Apple | [Federal case: Wexler v. Apple Inc.](https://www.courtlistener.com/docket/75573269/wexler-v-apple-inc/) |  |
 | 2 | R2 | 2026-12-26 | Microsoft | [Federal case: Avatier IP, LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/69939773/avatier-ip-llc-v-microsoft-corporation/) |  |
 | 2 | R2 | 2026-12-26 | Amazon / AWS | [Federal case: Marvin R. Echeverria Vivas v. Amazon.com Services LLC](https://www.courtlistener.com/docket/71886300/marvin-r-echeverria-vivas-v-amazoncom-services-llc/) |  |
@@ -304,17 +318,3 @@ Leads by rule: R1 11, R2 745, R3 8, R4 46, R5 12, R6 4, R7 8
 | 2 | R2 | 2026-12-15 | xAI | [Federal case: Doe 8 v. X. AI Corp.](https://www.courtlistener.com/docket/75517841/doe-8-v-x-ai-corp/) |  |
 | 2 | R2 | 2026-12-15 | xAI | [Federal case: X.AI Corp. v. Li](https://www.courtlistener.com/docket/71226330/xai-corp-v-li/) |  |
 | 2 | R2 | 2026-12-15 | NVIDIA | [Federal case: Rivera v. Nvidia Corporation](https://www.courtlistener.com/docket/75000087/rivera-v-nvidia-corporation/) |  |
-| 2 | R2 | 2026-12-15 | NVIDIA | [Federal case: ARRAY CACHE TECHNOLOGIES LLC v. NVIDIA CORPORATION](https://www.courtlistener.com/docket/71963788/array-cache-technologies-llc-v-nvidia-corporation/) |  |
-| 2 | R2 | 2026-12-15 | NVIDIA | [Federal case: Redstone Logics LLC v. NVIDIA Corporation](https://www.courtlistener.com/docket/69914916/redstone-logics-llc-v-nvidia-corporation/) |  |
-| 2 | R2 | 2026-12-15 | Microsoft | [Federal case: Espinoza v. Microsoft Corporation](https://www.courtlistener.com/docket/73537021/espinoza-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-12-15 | Microsoft | [Federal case: Joel Michael Fricker v. Microsoft Corporation](https://www.courtlistener.com/docket/75074049/joel-michael-fricker-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-12-15 | Microsoft | [Federal case: VirtaMove, Corp. v. Microsoft Corporation](https://www.courtlistener.com/docket/69489791/virtamove-corp-v-microsoft-corporation/) |  |
-| 2 | R2 | 2026-12-15 | Alphabet / Google | [Federal case: Dean v. Google LLC](https://www.courtlistener.com/docket/75520029/dean-v-google-llc/) |  |
-| 2 | R2 | 2026-12-15 | Amazon / AWS | [Federal case: Avalos v. Amazon.com Services LLC.](https://www.courtlistener.com/docket/74969862/avalos-v-amazoncom-services-llc/) |  |
-| 2 | R2 | 2026-12-15 | Amazon / AWS | [Federal case: Williams v. Amazon.com, Inc.](https://www.courtlistener.com/docket/75518450/williams-v-amazoncom-inc/) |  |
-| 2 | R2 | 2026-12-15 | Amazon / AWS | [Federal case: Gambale v. Amazon.com, Inc.](https://www.courtlistener.com/docket/69137482/gambale-v-amazoncom-inc/) |  |
-| 2 | R2 | 2026-12-15 | Amazon / AWS | [Federal case: Marks v. Amazon.com, Inc.](https://www.courtlistener.com/docket/75150028/marks-v-amazoncom-inc/) |  |
-| 2 | R2 | 2026-12-15 | Meta Platforms | [Federal case: Elwood v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75516814/elwood-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-15 | Meta Platforms | [Federal case: Barkley v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75509164/barkley-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-15 | Meta Platforms | [Federal case: Northwest Allen County Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75116992/northwest-allen-county-schools-v-meta-platforms-inc/) |  |
-| 2 | R2 | 2026-12-15 | Meta Platforms | [Federal case: Wahluke School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75519917/wahluke-school-district-v-meta-platforms-inc/) |  |

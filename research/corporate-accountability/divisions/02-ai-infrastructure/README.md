@@ -14,14 +14,25 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (914)
+## Records first seen in the last 30 days (924)
 
-By kind: court-record 635, regulatory-filing 148, company-statement 83, regulator-notice 20, government-award 13, regulator-statement 10, oversight-report 5
+By kind: court-record 645, regulatory-filing 148, company-statement 83, regulator-notice 20, government-award 13, regulator-statement 10, oversight-report 5
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: JOSHI v. OPENAI FOUNDATION](https://www.courtlistener.com/docket/73320881/joshi-v-openai-foundation/) | OpenAI |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Penske Media Corporation v. Google LLC](https://www.courtlistener.com/docket/75062404/penske-media-corporation-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Reeves v. Google LLC](https://www.courtlistener.com/docket/74992520/reeves-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: IPA Technologies Inc. v. Google LLC](https://www.courtlistener.com/docket/6683843/ipa-technologies-inc-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Fielding v. Amazon.com Inc. et, al.](https://www.courtlistener.com/docket/74794012/fielding-v-amazoncom-inc-et-al/) | Amazon / AWS |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Acceleration Bay, LLC v. Amazon Web Services, Inc.](https://www.courtlistener.com/docket/63574195/acceleration-bay-llc-v-amazon-web-services-inc/) | Amazon / AWS |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Mendoza v. Amazon.com Services LLC](https://www.courtlistener.com/docket/69342027/mendoza-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Hibbing Public Schools, Independent School District 701 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75575920/hibbing-public-schools-independent-school-district-701-v-meta-platforms/) | Meta Platforms |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Warroad Public Schools, Independent School District No. 690 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75576824/warroad-public-schools-independent-school-district-no-690-v-meta/) | Meta Platforms |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: S. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75577218/s-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-28 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Bloomington Public Schools, a/k/a Independent School District No. 271 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75561899/bloomington-public-schools-aka-independent-school-district-no-271-v/) | Meta Platforms |  |
 | 2026-12-28 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [SPACSphere Acquisition Corp. (SSAC, SSACR, SSACU, SSACW) S-4/A filed 2026-12-28 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2081300/000119312526509292/0001193125-26-509292-index.htm) |  |  |
 | 2026-12-28 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Silver Pegasus Acquisition Corp. (SPEG, SPEGR, SPEGU) 8-K filed 2026-12-28 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2028735/000121390026132810/0001213900-26-132810-index.htm) |  |  |
 | 2026-12-28 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [McKinley Acquisition Corp (MKLY, MKLYR, MKLYU) S-4/A filed 2026-12-28 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2067592/000121390026132693/0001213900-26-132693-index.htm) |  |  |
@@ -211,18 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Yakush v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75545000/yakush-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Maple Lake Public Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75516989/maple-lake-public-schools-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Olivet Community Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75544422/olivet-community-schools-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: S. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75523284/s-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-18 | U.S. Securities and Exchange Commission (EDGAR) | [MICRON TECHNOLOGY INC filed 10-Q](https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm) | Micron Technology |  |
-| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Gharavi v. Google LLC](https://www.courtlistener.com/docket/73373509/gharavi-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: ARMSTRONG v. AMAZON.COM SERVICES, LLC](https://www.courtlistener.com/docket/73597608/armstrong-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Tri-Center Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75541773/tri-center-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR) | [MICRON TECHNOLOGY INC filed 8-K (Item 2.02; Item 9.01)](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm) | Micron Technology |  |
-| 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Soluna Holdings, Inc (SLNH, SLNHP) 8-K filed 2026-12-17 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/64463/000149315226057244/0001493152-26-057244-index.htm) |  |  |
-| 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Marvell Technology, Inc. (MRVL) S-4/A filed 2026-12-17 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1835632/000110465926138474/0001104659-26-138474-index.htm) |  |  |
-| 2026-12-17 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [MCCORMICK & CO INC (MKC, MKC-V) S-4 filed 2026-12-17 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/63754/000162828026080064/0001628280-26-080064-index.htm) |  |  |
-| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: TradeSun, Inc. v. OpenAI OpCo, LLC](https://www.courtlistener.com/docket/74916072/tradesun-inc-v-openai-opco-llc/) | OpenAI |  |
-| 2026-12-17 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Google LLC v. Boomcloud 360, Inc.](https://www.courtlistener.com/docket/74667319/google-llc-v-boomcloud-360-inc/) | Alphabet / Google |  |
 
-_714 older rows omitted here; all are in `ledger/`._
+_724 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
