@@ -2,9 +2,9 @@
 
 # Open leads (last 30 days)
 
-**859 total · 859 displayed across 38 pages · 0 omitted**
+**867 total · 867 displayed across 39 pages · 0 omitted**
 
-Generated 2026-12-29T21:50:41+00:00 UTC / 2026-12-29 23:50 Asia/Jerusalem.
+Generated 2026-12-30T14:22:52+00:00 UTC / 2026-12-30 16:22 Asia/Jerusalem.
 
 These are automated leads for review. They are neither accusations nor findings.
 
@@ -16,11 +16,11 @@ A regulator or oversight body published something naming a watched entity.
 
 Pages [1](leads/R1-001.md)
 
-## R2 · 770 leads
+## R2 · 777 leads
 
 A federal court case naming a watched entity as a party was first observed.
 
-Pages [1](leads/R2-001.md) · [2](leads/R2-002.md) · [3](leads/R2-003.md) · [4](leads/R2-004.md) · [5](leads/R2-005.md) · [6](leads/R2-006.md) · [7](leads/R2-007.md) · [8](leads/R2-008.md) · [9](leads/R2-009.md) · [10](leads/R2-010.md) · [11](leads/R2-011.md) · [12](leads/R2-012.md) · [13](leads/R2-013.md) · [14](leads/R2-014.md) · [15](leads/R2-015.md) · [16](leads/R2-016.md) · [17](leads/R2-017.md) · [18](leads/R2-018.md) · [19](leads/R2-019.md) · [20](leads/R2-020.md) · [21](leads/R2-021.md) · [22](leads/R2-022.md) · [23](leads/R2-023.md) · [24](leads/R2-024.md) · [25](leads/R2-025.md) · [26](leads/R2-026.md) · [27](leads/R2-027.md) · [28](leads/R2-028.md) · [29](leads/R2-029.md) · [30](leads/R2-030.md) · [31](leads/R2-031.md)
+Pages [1](leads/R2-001.md) · [2](leads/R2-002.md) · [3](leads/R2-003.md) · [4](leads/R2-004.md) · [5](leads/R2-005.md) · [6](leads/R2-006.md) · [7](leads/R2-007.md) · [8](leads/R2-008.md) · [9](leads/R2-009.md) · [10](leads/R2-010.md) · [11](leads/R2-011.md) · [12](leads/R2-012.md) · [13](leads/R2-013.md) · [14](leads/R2-014.md) · [15](leads/R2-015.md) · [16](leads/R2-016.md) · [17](leads/R2-017.md) · [18](leads/R2-018.md) · [19](leads/R2-019.md) · [20](leads/R2-020.md) · [21](leads/R2-021.md) · [22](leads/R2-022.md) · [23](leads/R2-023.md) · [24](leads/R2-024.md) · [25](leads/R2-025.md) · [26](leads/R2-026.md) · [27](leads/R2-027.md) · [28](leads/R2-028.md) · [29](leads/R2-029.md) · [30](leads/R2-030.md) · [31](leads/R2-031.md) · [32](leads/R2-032.md)
 
 ## R3 · 8 leads
 
@@ -34,7 +34,7 @@ A watched entity was named in another company's SEC filing (dependency or invest
 
 Pages [1](leads/R4-001.md) · [2](leads/R4-002.md)
 
-## R5 · 12 leads
+## R5 · 13 leads
 
 A federal contract of $1M or more to a watched entity was first observed.
 

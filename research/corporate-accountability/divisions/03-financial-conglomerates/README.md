@@ -14,14 +14,16 @@
 
 SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman Sachs, Bank of America, Citigroup, Wells Fargo, Morgan Stanley, Berkshire Hathaway, Blackstone, KKR, Apollo Global Management, Ares Management, Oaktree Capital Management, Visa, Mastercard, Thrive Capital, Andreessen Horowitz, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (72)
+## Records first seen in the last 30 days (74)
 
-By kind: regulator-notice 36, regulatory-filing 14, regulator-statement 14, oversight-report 4, court-record 1, company-statement 1, complaint-database 1, government-award 1
+By kind: regulator-notice 38, regulatory-filing 14, regulator-statement 14, oversight-report 4, court-record 1, company-statement 1, complaint-database 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-29 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company](https://www.federalregister.gov/documents/2026/12/29/2026-26471/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company) |  |  |
+| 2026-12-29 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/29/2026-26470/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |
 | 2026-12-23 | Federal Register (Treasury Department, Financial Crimes Enforcement Network) | [Rule: Whistleblower Incentives and Protections](https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections) |  |  |
 | 2026-12-23 | Federal Register (Securities and Exchange Commission) | [Rule: The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS](https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms) |  |  |
 | 2026-12-23 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company](https://www.federalregister.gov/documents/2026/12/23/2026-26174/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company) |  |  |

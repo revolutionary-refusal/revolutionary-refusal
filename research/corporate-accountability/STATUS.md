@@ -2,20 +2,20 @@
 
 # Collector status
 
-Last run: 2026-12-29T21:50:41+00:00 UTC · 2026-12-29T23:50:41+02:00 (Asia/Jerusalem) · trigger `schedule` · 13 new records · ledger total 2389.
+Last run: 2026-12-30T14:22:52+00:00 UTC · 2026-12-30T16:22:52+02:00 (Asia/Jerusalem) · trigger `schedule` · 17 new records · ledger total 2406.
 
 | Source | Last result | New this run | Consecutive failures | Last success (UTC) | Error |
 |---|---|---|---|---|---|
-| cfpb-complaints | ok | 0 | 0 | 2026-12-29T21:50:41+00:00 |  |
-| company-sitemaps | ok | 0 | 0 | 2026-12-29T21:50:41+00:00 |  |
-| courtlistener-recap | ok | 11 | 0 | 2026-12-29T21:50:41+00:00 |  |
-| doj-press | ok | 0 | 0 | 2026-12-29T21:50:41+00:00 |  |
-| federal-register | ok | 0 | 0 | 2026-12-29T21:50:41+00:00 |  |
-| lda-lobbying | ok | 0 | 0 | 2026-12-29T21:50:41+00:00 |  |
-| rss-feeds | ok | 0 | 0 | 2026-12-29T21:50:41+00:00 |  |
-| sec-edgar-filings | ok | 0 | 0 | 2026-12-29T21:50:41+00:00 |  |
-| sec-edgar-fulltext | ok | 2 | 0 | 2026-12-29T21:50:41+00:00 |  |
-| uk-cma | ok | 0 | 0 | 2026-12-29T21:50:41+00:00 |  |
-| usaspending-awards | ok | 0 | 0 | 2026-12-29T21:50:41+00:00 |  |
+| cfpb-complaints | ok | 0 | 0 | 2026-12-30T14:22:52+00:00 |  |
+| company-sitemaps | ok | 0 | 0 | 2026-12-30T14:22:52+00:00 |  |
+| courtlistener-recap | ok | 9 | 0 | 2026-12-30T14:22:52+00:00 |  |
+| doj-press | ok | 0 | 0 | 2026-12-30T14:22:52+00:00 |  |
+| federal-register | ok | 5 | 0 | 2026-12-30T14:22:52+00:00 |  |
+| lda-lobbying | ok | 0 | 0 | 2026-12-30T14:22:52+00:00 |  |
+| rss-feeds | ok | 0 | 0 | 2026-12-30T14:22:52+00:00 |  |
+| sec-edgar-filings | ok | 0 | 0 | 2026-12-30T14:22:52+00:00 |  |
+| sec-edgar-fulltext | ok | 2 | 0 | 2026-12-30T14:22:52+00:00 |  |
+| uk-cma | ok | 0 | 0 | 2026-12-30T14:22:52+00:00 |  |
+| usaspending-awards | ok | 1 | 0 | 2026-12-30T14:22:52+00:00 |  |
 
 A source failing three runs in a row is flagged in the run log and should be repaired or replaced.

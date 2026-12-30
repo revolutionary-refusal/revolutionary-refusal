@@ -14,14 +14,25 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (944)
+## Records first seen in the last 30 days (954)
 
-By kind: court-record 656, regulatory-filing 157, company-statement 83, regulator-notice 20, government-award 13, regulator-statement 10, oversight-report 5
+By kind: court-record 662, regulatory-filing 159, company-statement 83, regulator-notice 21, government-award 14, regulator-statement 10, oversight-report 5
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [NRG ENERGY, INC. (NRG) 8-K filed 2026-12-30 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/0001104659-26-141492-index.htm) |  |  |
+| 2026-12-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [American Drive Acquisition Co (ADAC, ADACU, ADACW) S-4 filed 2026-12-30 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2083002/000162828026081457/0001628280-26-081457-index.htm) |  |  |
+| 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Options Schools, Inc. v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75584836/options-schools-inc-v-meta-platforms-inc-formerly-known-as-facebook/) | Meta Platforms |  |
+| 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Old Saybrook Public Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75584863/old-saybrook-public-schools-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Regional School District 13 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75584848/regional-school-district-13-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Steel City Academy v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75584812/steel-city-academy-v-meta-platforms-inc-formerly-known-as-facebook/) | Meta Platforms |  |
+| 2026-12-29 | Federal Register (Labor Department) | [Rule: Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act](https://www.federalregister.gov/documents/2026/12/29/2026-26468/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant) |  |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Couture v. Openai Global, LLC](https://www.courtlistener.com/docket/73339156/couture-v-openai-global-llc/) | OpenAI |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: DENIAL v. OpenAI, Inc.](https://www.courtlistener.com/docket/70970233/denial-v-openai-inc/) | OpenAI |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: wikiHow, Inc. v. OpenAI, Inc.](https://www.courtlistener.com/docket/74687027/wikihow-inc-v-openai-inc/) | OpenAI |  |
+| 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Aaliyah Thomas v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/75015869/aaliyah-thomas-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-29 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [BILL Holdings, Inc. (BILL) DEFM14A filed 2026-12-29 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm) |  |  |
 | 2026-12-29 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Skye Bioscience, Inc. (SKYE) DEFM14A filed 2026-12-29 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1516551/000162828026081410/0001628280-26-081410-index.htm) |  |  |
 | 2026-12-29 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. In the Matter of the Search of Information Associated With the Email Account David@MissouriHolding.com that is Stored at Premises Controlled by Microsoft Corporation](https://www.courtlistener.com/docket/75582119/united-states-v-in-the-matter-of-the-search-of-information-associated-with/) | Microsoft |  |
@@ -211,18 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-18 | USAspending.gov (U.S. Treasury) | [Federal contract: Office of Personnel Management to ORACLE AMERICA, INC, $2,952,370 (award 24322627F0004)](https://www.usaspending.gov/award/CONT_AWD_24322627F0004_2400_24322626D0001_2400) | Oracle |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: X. AI LLC v. Weiser](https://www.courtlistener.com/docket/73171074/x-ai-llc-v-weiser/) | xAI |  |
 | 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Google LLC Account elizabethsamora26@gmail.com (the Subject Account)](https://www.courtlistener.com/docket/75546713/united-states-v-google-llc-account-elizabethsamora26gmailcom-the/) | Alphabet / Google |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: David Panian v. Amazon.com Services LLC](https://www.courtlistener.com/docket/68280013/david-panian-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-18 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Neksai Inc. S-1 filed 2026-12-18 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/0001829126-26-013617-index.htm) | OpenAI |  |
-| 2026-12-18 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Neksai Inc. S-1 filed 2026-12-18 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/0001829126-26-013617-index.htm) | Anthropic, PBC |  |
-| 2026-12-18 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Neksai Inc. S-1 filed 2026-12-18 contains "xAI"](https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/0001829126-26-013617-index.htm) | xAI |  |
-| 2026-12-18 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Hyperscale Data, Inc. (GPUS, GPUS-PD) 8-K filed 2026-12-18 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/896493/000121465926015641/0001214659-26-015641-index.htm) |  |  |
-| 2026-12-18 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Newbridge Acquisition Ltd (NBRG, NBRGR, NBRGU) S-4 filed 2026-12-18 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/1918414/000121390026130887/0001213900-26-130887-index.htm) |  |  |
-| 2026-12-18 | OpenAI | [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) | OpenAI |  |
-| 2026-12-18 | OpenAI | [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched) | OpenAI |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Anthropic PBC v. U.S. Department of War](https://www.courtlistener.com/docket/72379655/anthropic-pbc-v-us-department-of-war/) | Anthropic, PBC |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: MUSIC SALES CORPORATION, d/b/a WISE MUSIC v. Anthropic PBC](https://www.courtlistener.com/docket/75547642/music-sales-corporation-dba-wise-music-v-anthropic-pbc/) | Anthropic, PBC |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Smith v. Google LLC](https://www.courtlistener.com/docket/75547426/smith-v-google-llc/) | Alphabet / Google |  |
 
-_744 older rows omitted here; all are in `ledger/`._
+_754 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
