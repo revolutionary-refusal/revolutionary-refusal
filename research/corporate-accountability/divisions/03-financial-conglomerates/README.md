@@ -16,12 +16,14 @@ SoftBank Group, BlackRock, Vanguard Group, State Street, JPMorgan Chase, Goldman
 
 ## Records first seen in the last 30 days (74)
 
-By kind: regulator-notice 38, regulatory-filing 14, regulator-statement 14, oversight-report 4, court-record 1, company-statement 1, complaint-database 1, government-award 1
+By kind: regulator-notice 39, regulator-statement 14, regulatory-filing 12, oversight-report 4, lobbying-disclosure 1, court-record 1, company-statement 1, complaint-database 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-30 | Federal Register (Treasury Department, Comptroller of the Currency) | [Rule: Bank Appeals Process](https://www.federalregister.gov/documents/2026/12/30/2026-26516/bank-appeals-process) |  |  |
+| 2026-12-30 | U.S. Lobbying Disclosure Act filings (LDA.gov) | [Lobbying: BLACKROCK FUND SERVICES GROUP, LLC — 4th Quarter - Termination 2026, registrant THE PETRIZZO GROUP, INC., reported $45,000](https://lda.gov/filings/public/filing/3ad615ee-9aff-40c5-bf0c-74af19782df1/print/) | BlackRock |  |
 | 2026-12-29 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company](https://www.federalregister.gov/documents/2026/12/29/2026-26471/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company) |  |  |
 | 2026-12-29 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/29/2026-26470/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |
 | 2026-12-23 | Federal Register (Treasury Department, Financial Crimes Enforcement Network) | [Rule: Whistleblower Incentives and Protections](https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections) |  |  |
@@ -85,8 +87,6 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-01 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company](https://www.federalregister.gov/documents/2026/12/01/2026-24363/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company) |  |  |
 | 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [ONE Nuclear Energy Inc. (ONEN) 8-K filed 2026-11-30 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/1846416/000149315226054663/0001493152-26-054663-index.htm) |  |  |
 | 2026-11-30 | U.S. Consumer Financial Protection Bureau, Consumer Complaint Database | [CFPB complaints received 2026-11: 616,678 total; most-named companies: Experian Information Solutions Inc. 219,011, TRANSUNION INTERMEDIATE HOLDINGS, INC. 215,900, EQUIFAX, INC. 138,743, LEXISNEXIS 2,340, BANK OF AMERICA, NATIONAL ASSOCIATION 2,006](https://www.consumerfinance.gov/data-research/consumer-complaints/search/?date_received_min=2026-11-01&date_received_max=2026-11-30&tab=Trends) | Bank of America, Citigroup, Equifax, Experian, JPMorgan Chase, TransUnion, Wells Fargo |  |
-| 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [AUGUREY VENTURES QP FUND, LLC - SERIES ANTHROPIC SP-6 D filed 2026-11-30 contains "Anthropic"](https://www.sec.gov/Archives/edgar/data/2167258/000216725826000001/0002167258-26-000001-index.htm) | Anthropic, PBC |  |
-| 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Core Scientific, Inc./tx (CORZ, CORZR, CORZW, CORZZ) 8-K filed 2026-11-30 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/0001839341-26-000033-index.htm) |  |  |
 | 2026-06-18 | USAspending.gov (U.S. Treasury) | [Federal contract: General Services Administration to PALANTIR TECHNOLOGIES INC., $9,655,566 (award 47QACA26F0278)](https://www.usaspending.gov/award/CONT_AWD_47QACA26F0278_4732_47QTCA24D004L_4732) | Palantir Technologies |  |
 | 2026-12-21 | Federal Register (Federal Reserve System) | [Notice: Formations of, Acquisitions by, and Mergers of Bank Holding Companies](https://www.federalregister.gov/documents/2026/12/21/2026-25939/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies) |  |  |
 | 2026-12-21 | Federal Register (Federal Reserve System) | [Notice: Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company](https://www.federalregister.gov/documents/2026/12/21/2026-25938/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company) |  |  |

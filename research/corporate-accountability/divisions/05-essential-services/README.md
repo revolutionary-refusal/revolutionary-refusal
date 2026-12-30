@@ -14,9 +14,9 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (74)
+## Records first seen in the last 30 days (73)
 
-By kind: regulatory-filing 33, regulator-notice 17, regulator-statement 8, oversight-report 7, company-statement 4, lobbying-disclosure 3, court-record 1, government-award 1
+By kind: regulatory-filing 33, regulator-notice 17, regulator-statement 8, oversight-report 6, company-statement 4, lobbying-disclosure 3, court-record 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
@@ -85,7 +85,6 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR) | [Duke Energy CORP filed 8-K (Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/1326160/000110465926132820/tm2630694d1_8k.htm) | Duke Energy |  |
 | 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [ONE Nuclear Energy Inc. (ONEN) 8-K filed 2026-11-30 contains "data center" "private credit"](https://www.sec.gov/Archives/edgar/data/1846416/000149315226054663/0001493152-26-054663-index.htm) |  |  |
 | 2026-11-30 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [ONE Nuclear Energy Inc. (ONEN) 8-K filed 2026-11-30 contains "data center" "power purchase agreement"](https://www.sec.gov/Archives/edgar/data/1846416/000149315226054663/0001493152-26-054663-index.htm) |  |  |
-| 2026-11-30 | U.S. Government Accountability Office | [DOE Workforce: Deferred Resignation Program Accounted for At Least $235 Million in Administrative Leave in 2025](https://www.gao.gov/products/gao-27-109239) |  |  |
 | 2026-06-18 | USAspending.gov (U.S. Treasury) | [Federal contract: Department of State to PALANTIR TECHNOLOGIES INC., $2,290,608 (award 19AQMM26F0792)](https://www.usaspending.gov/award/CONT_AWD_19AQMM26F0792_1900_47QTCA24D004L_4732) | Palantir Technologies |  |
 | 2026-12-28 | Federal Register (Federal Communications Commission) | [Proposed Rule: Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities](https://www.federalregister.gov/documents/2026/12/28/2026-26380/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional) |  | rulemaking |
 | 2026-12-28 | Federal Register (Federal Communications Commission) | [Notice: Information Collection Being Reviewed by the Federal Communications Commission Under Delegated Authority](https://www.federalregister.gov/documents/2026/12/28/2026-26318/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated) |  |  |
