@@ -331,3 +331,19 @@ Sources:
 - https://www.fec.gov/data/committee/C00797670/
 - https://www.fec.gov/data/committee/C00853861/
 - https://www.usaspending.gov/award/CONT_AWD_HQ072726FE058_9700_HQ072723D0003_9700/
+
+
+## 2026-12-29 — quiet political-finance checkpoint; Gateway Act presentment confirmed
+
+PROVEN: House calendar published Dec 28 records H.R.3307 presented to President Dec 22, after Dec 20 Senate passage and before Dec 24 GPO enrolled version publication. This establishes presentment date, not enactment or a new funding obligation. No signature/public law or new award verified. CUFI Q3 original LD-2 remains $200,000; LDA search yielded no newer amendment. IRS TEOS public search page lists Oct 29 as latest 990-series posting; official bulk XML downloads exist but specific FY2025 original schedules for EIN 46-1868892 not obtained, ProPublica full-return URL again inaccessible. Preserve $106,807 difference, liability composition, Shillman recipient EIN, Christian Healthcare Ministries lead. No CUFI-specific federal award retrieved; GlobalFoundries award page again returned only JS shell. UDP/AIPAC PAC/GLCF FEC cash balances and Nov 23 cutoff unchanged; itemized coverage Sep 30 and original post-general report/late IE notices not retrieved (API inaccessible). Preserve Dec 3 checkpoint, period opening cash, amendment/reversal/dedup reconciliation, GLCF $12m attribution, RFAI response, investment-income lineage and year-end reporting deadline Jan 31 2027. AIPAC strategy search returned October commentary, not new implementation evidence; no direction inferred from overlap. No substantive new verified political-finance transfer; SUSPECTED: no additional wrongdoing inferred. Separate D-076 government debt case has no established political-entity link. No other tasks changed or complaints/inquiries submitted.
+
+Sources:
+- https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-28/html/CCAL-119hcal-2026-12-28-pt9.htm
+- https://lda.gov/filings/public/filing/94e64ae1-c531-461d-846b-983edead7264/print/
+- https://www.irs.gov/charities-non-profits/search-for-tax-exempt-organizations
+- https://www.irs.gov/charities-non-profits/form-990-series-downloads
+- https://www.fec.gov/data/committee/C00799031/?tab=filings
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
+- https://aipac.org/editorials/evolution-empowers-us
+- https://www.usaspending.gov/award/CONT_AWD_HQ072726FE058_9700_HQ072723D0003_9700/
