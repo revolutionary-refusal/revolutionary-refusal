@@ -806,3 +806,23 @@ Sources:
 - https://www.uspsoig.gov/reports/audit-reports/effectiveness-package-verification-solutions
 - https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26722
 - https://www.justice.gov/usao-nj/pr/real-estate-investor-admits-mortgage-fraud-covid-19-relief-program-fraud-schemes
+
+
+## 2026-12-29 — D-076 Blueacorn PPP restitution; separate garnishment stay and recovery uncertainty
+
+D-076 — Nathan Reis and Stephanie Hockridge, with other jointly liable defendants; creditor principally United States/SBA, precise victim allocations await original judgments. N.D. Tex. 4:24-cr-00287-O. Fifth Circuit affirmed Reis's sentence Dec 18 (25-11394, p.6) and Hockridge's judgment Dec 24 (25-11332, pp.4,18); DOJ release Dec 29. PROVEN: Reis ordered $66,038,049.27 Dec 18 2025, of which $63,952,063.64 jointly/severally owed with Hockridge and others; Hockridge's Nov 21 2025 judgment $63,952,063.64, confirmed by district court ECF 472 p.1. Do not add the shared liability twice. Difference $2,085,985.63 is the portion of Reis's order outside that specified shared tranche, not necessarily a unique government-only obligation. Reis's sentencing loss $65,682,792.12 is not restitution or collections. Hockridge convicted of conspiracy, acquitted of four substantive wire fraud counts, which were excluded from PSR loss; appeal rejected challenges including claimed repayment credits. No inference that all Blueacorn-originated loans were fraudulent.
+
+Recovery counterevidence: DOJ May 19 and Dec 29 release body describe approximately $30m expected through trust garnishment, despite Dec 29 subtitle suggesting recovery underway. District court ECF 472 (June 8 2026, archived copy of original filing, pp.1,3,4 visually inspected) confirms final garnishment order ECF 456 stayed, subject to exceptions, pending separate garnishment appeals filed May 1 and final mandate. Balentine LLC and SEI Private Trust Company are garnishees, not adjudicated fraud debtors. SEI ordered to remit liquidated individual-account balances to clerk within five days of receipt; historical answer values total $1,228,430.85, not proof of receipt or final liquidation amounts. Trust assets subject to preservation arrangements; moving money into money-market funds is not SBA collection. Secondary docket index identifies separate appeals 26-10440, 26-10441, 26-10442; no final mandate or payment receipt retrieved. December criminal appeals do not themselves resolve those separate garnishment appeals. Actual recovered amount, distribution to SBA, current outstanding balance UNKNOWN as of Dec 29. No $30m counted as collected; no subtraction from judgment or double counting. Track separate garnishment docket, clerk receipts, credit allocations and SBA distributions. SUSPECTED: no additional wrongdoing inferred beyond adjudicated findings. UNVERIFIED: completion of garnishment, current stay status, exact victim split, net balances. No connection established to CUFI/UDP.
+
+SEC litigation index, GAO/OIG recovery searches, CBE USAspending award and Spitzer/Hernandez sources checked; no new payment confirmation for existing deadline cases. Preserve SOH Dec 22 receipt unknown, Hernandez Dec 30, Block Jan 3 and Apr 13, Shaffer provisional Jan 21, Spitzer sentencing judgment pending. No complaints/inquiries submitted.
+
+Sources:
+- https://www.ca5.uscourts.gov/opinions/unpub/25/25-11394.0.pdf
+- https://www.ca5.uscourts.gov/opinions/pub/25/25-11332-CR0.pdf
+- https://www.justice.gov/usao-ndtx/pr/appeals-rejected-former-tv-news-anchor-stephanie-hockridge-and-husband-nathan-reis
+- https://www.justice.gov/usao-ndtx/pr/nevada-trusts-ordered-return-approximately-30-million-transferred-convicted-fraudsters
+- https://originals.pandemicdarlings.com/source-documents/united-states-v-reis-and-hockridge-n-d-tex-no-4-24-cr-00287-o-doc-472-2560f6298e/472-stipulation-and-order-staying-the-final-garnishment-order-pe.pdf (archived original district court filing)
+- https://dockets.justia.com/docket/circuit-courts/ca5/26-10441 (secondary docket index)
+- https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26722
+- https://www.justice.gov/usao-nj/pr/real-estate-investor-admits-mortgage-fraud-covid-19-relief-program-fraud-schemes
+- https://www.usaspending.gov/award/CONT_AWD_2033H626F00030_2036_2033H625A00007_2036
