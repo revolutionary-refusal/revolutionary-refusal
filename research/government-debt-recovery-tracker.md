@@ -826,3 +826,14 @@ Sources:
 - https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26722
 - https://www.justice.gov/usao-nj/pr/real-estate-investor-admits-mortgage-fraud-covid-19-relief-program-fraud-schemes
 - https://www.usaspending.gov/award/CONT_AWD_2033H626F00030_2036_2033H625A00007_2036
+
+
+## 2026-12-30 — quiet recovery checkpoint; Hernandez nominal due date
+
+D-059 Hans K. Hernandez: Dec 30 nominal payment deadline (30 days after Nov 30 judgment). SEC LR-26722 rechecked; $2,229,434 previously recorded judgment unchanged. No actual receipt, extension, distribution or default evidence retrieved. Outstanding balance UNKNOWN; deadline alone not evidence of nonpayment. No duplicate obligation added. Current DOJ restitution, GAO and OIG recovery searches found no additional verified collection suitable for entry; Spitzer search returned earlier plea announcement, not final sentencing order. D-076 Dec 29 announcement previously recorded; no newly established actual payment. Retain SOH Dec 22 receipt unknown, Block Jan 3 and Apr 13, Shaffer provisional Jan 21, Spitzer final judgment backlog and all prior deadlines. Separate Texas sovereign-bond early repurchase request recorded in political-finance ledger: approximately $215m performing investment portfolio, not verified overdue debt or fraud recovery; no addition to this ledger's monetary totals. No complaints, inquiries or requests submitted.
+
+Sources:
+- https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26722
+- https://www.justice.gov/usao-nj/pr/real-estate-investor-admits-mortgage-fraud-covid-19-relief-program-fraud-schemes
+- https://www.justice.gov/usao-ndtx/pr/appeals-rejected-former-tv-news-anchor-stephanie-hockridge-and-husband-nathan-reis
+- https://comptroller.texas.gov/about/media-center/news/20261228-texas-comptroller-huffines-asks-israel-to-buy-its-bonds-back-1798489019203
