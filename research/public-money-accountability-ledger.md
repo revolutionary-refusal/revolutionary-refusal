@@ -347,3 +347,28 @@ Sources:
 - https://www.fec.gov/data/committee/C00853861/
 - https://aipac.org/editorials/evolution-empowers-us
 - https://www.usaspending.gov/award/CONT_AWD_HQ072726FE058_9700_HQ072723D0003_9700/
+
+
+## 2026-12-30 — Texas sovereign-bond portfolio early repurchase request; CUFI public response
+
+PROVEN as primary-source statements: Feb 12 2026 acting comptroller Kelly Hancock announced planned doubling of Texas Israel bonds from approximately $140m to $280m, citing diversification, historical payment performance and solidarity/economic partnership. Dec 28 comptroller release reports approximately $215m current portfolio, directs Texas Treasury Safekeeping Trust Company to cease new purchases, and publishes signed Nov 30 letter to Israel Bonds regional representative requesting repurchase at par plus accrued interest, decision by Nov 30 and settlement first business day of December or as soon thereafter as possible. All three letter pages visually reviewed. Letter acknowledges prior correspondence and special-circumstances early repurchase process. Ministry decision not received as of Dec 28 per comptroller. No later decision or actual repurchase verified as of Dec 30. The $65m difference between February announced target and December portfolio is NOT proven redemption, loss, sale, or missing money; transaction dates, maturity, valuation basis, executed February purchases and cash receipts unknown. Creditor/investor Texas Treasury Pool via Texas Treasury Safekeeping Trust Company; sovereign issuer State of Israel. Development Corporation for Israel is US marketer/underwriter per Israel Bonds; exact Texas intermediary fees and transaction-level involvement unknown. SEC-filed Dec 15–31 2026 free writing prospectus confirms general restrictions on transfers/sales/pledges with limited exceptions, not the Texas lot-specific terms. Do not confuse separate marketable $6bn January sovereign bond offering with these securities. Ordinary performing sovereign debt, not a subsidy, delinquent debt, fraud recovery or immediately payable $215m claim; no addition to debt-recovery totals.
+
+Dec 29 CUFI Action Fund published criticism of the buyback request and cited prior payment record; direct link is documented advocacy, not evidence of CUFI directing purchases or receiving proceeds. Counterevidence: February comptroller cited financial performance and diversification as well as political solidarity; November letter itself states Trust Company's current investment approach aligns with fiduciary obligations and proposes local alternatives subject to safety/liquidity/yield. Huffines's political-motivation claim is attributed opinion, not audited finding. SUSPECTED: no additional wrongdoing inferred. UNVERIFIED: lot-level cost/face/fair value, maturities/coupons, realized interest, $65m bridge, decision/settlement, dealer commissions and any lobbying payments tied to the portfolio. Prioritize published Trust Company schedules, portfolio duration/liquidity comparisons and cash settlement evidence.
+
+CUFI LD-2 registration search still shows Q3 2026 $200k; no newer amendment identified. FY2025 return wrapper inaccessible; retain $106,807 discrepancy, liability composition and earlier donor/grant leads. Gateway Act enrolled version remains latest retrieved, no enactment confirmation. GlobalFoundries USAspending page still JS shell; no new award transaction verified. UDP/AIPAC PAC/GLCF FEC closing cash through Nov 23 unchanged ($43,463,289.86 / $1,949,159.44 / $254,528.88); filing tables blank and itemized coverage Sep 30. Dec 3 checkpoint reconciliation remains open, including period opening cash, notices, amendments, reversals, GLCF attribution, RFAI response and investment income. Dec 30 Ynet strategy coverage describes cessation of direct and earmarked giving, continuation of UDP and greater individual giving; no original new dated leadership letter or transaction-level implementation retrieved, so not treated as distinct change from earlier strategy announcement. No direction inferred from donor overlap. Preserve Jan 31 2027 year-end reporting checkpoint. No complaints, requests or inquiries submitted; no other tasks modified.
+
+Sources:
+- https://comptroller.texas.gov/about/media-center/news/20260212-acting-comptroller-kelly-hancock-doubles-texas-investment-in-israel-bonds-marking-largest-purchase-in-state-history-1770753243996
+- https://comptroller.texas.gov/about/media-center/news/20261228-texas-comptroller-huffines-asks-israel-to-buy-its-bonds-back-1798489019203
+- https://assets.comptroller.texas.gov/press-release/12/12-28-26%20Huffines_Letter_to_Israel_Bonds_TrustCo.pdf
+- https://cufiactionfund.org/updates/the-action-update-huffines-ends-political-career/
+- https://www.sec.gov/Archives/edgar/data/52749/000110465926136828/tm2631768d1_fwp.htm
+- https://israelbonds.com/knowledge-base/about-israel-bonds/
+- https://www.sec.gov/Archives/edgar/data/52749/000110465926002020/tm2534616-3_424b5.htm
+- https://lda.gov/filings/public/filing/94e64ae1-c531-461d-846b-983edead7264/print/
+- https://www.fec.gov/data/committee/C00799031/?tab=filings
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
+- https://www.ynetnews.com/article/rk1wlsi2fe (secondary)
+- https://www.govinfo.gov/app/details/BILLS-119hr3307enr
+- https://www.usaspending.gov/award/CONT_AWD_HQ072726FE058_9700_HQ072723D0003_9700/
