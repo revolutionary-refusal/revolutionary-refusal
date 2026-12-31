@@ -14,14 +14,36 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Palantir Technologies, Andreessen Horowitz
 
-## Records first seen in the last 30 days (665)
+## Records first seen in the last 30 days (687)
 
-By kind: court-record 587, regulator-notice 34, regulator-statement 23, oversight-report 8, regulatory-filing 7, lobbying-disclosure 5, company-statement 1
+By kind: court-record 609, regulator-notice 34, regulator-statement 23, oversight-report 8, regulatory-filing 7, lobbying-disclosure 5, company-statement 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Bass v. OpenAI, LLC](https://www.courtlistener.com/docket/74863260/bass-v-openai-llc/) | OpenAI |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: University of Southern California v. Google LLC](https://www.courtlistener.com/docket/74967757/university-of-southern-california-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Kapach v. Google LLC](https://www.courtlistener.com/docket/74692111/kapach-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Chatman v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75594925/chatman-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Correa Restrepo v. Amazon.Com Services LLC](https://www.courtlistener.com/docket/69558389/correa-restrepo-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Amazon.com Inc v. Hui](https://www.courtlistener.com/docket/72377367/amazoncom-inc-v-hui/) | Amazon / AWS |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Federal Trade Commission v. Amazon.com Inc](https://www.courtlistener.com/docket/74725379/federal-trade-commission-v-amazoncom-inc/) | Amazon / AWS |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Carranza v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75155540/carranza-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: The Phoenix Insurance Company v. Amazon.com Inc.](https://www.courtlistener.com/docket/71953881/the-phoenix-insurance-company-v-amazoncom-inc/) | Amazon / AWS |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: MCMILLIAN v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/71301629/mcmillian-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: M. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75594821/m-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: The Bloomington Project School v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75594389/the-bloomington-project-school-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ickowski v. Meta Platforms, Inc. fka Facebook, inc.](https://www.courtlistener.com/docket/75595194/ickowski-v-meta-platforms-inc-fka-facebook-inc/) | Meta Platforms |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: J. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75594397/j-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Matteson School District 162 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75526212/matteson-school-district-162-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Lewis v. Meta Platforms, Inc. fka Facebook, inc.](https://www.courtlistener.com/docket/75592912/lewis-v-meta-platforms-inc-fka-facebook-inc/) | Meta Platforms |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Jones County School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75592447/jones-county-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Lemont High School District 210 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75525637/lemont-high-school-district-210-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: S. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75595259/s-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: M. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75595281/m-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Legal Prep Charter Academies v. Meta Platforms, Inc., formerly known as Facebook, Inc.](https://www.courtlistener.com/docket/75593461/legal-prep-charter-academies-v-meta-platforms-inc-formerly-known-as/) | Meta Platforms |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: P. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75594721/p-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-31 | Federal Register (Federal Trade Commission) | [Notice: MiMedx and Sanara; Analysis of Proposed Agreement Containing Consent Orders To Aid Public Comment](https://www.federalregister.gov/documents/2026/12/31/2026-26586/mimedx-and-sanara-analysis-of-proposed-agreement-containing-consent-orders-to-aid-public-comment) |  |  |
 | 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Andrin v. Anthropic PBC](https://www.courtlistener.com/docket/75590403/andrin-v-anthropic-pbc/) | Anthropic, PBC |  |
 | 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Boswell v. Anthropic, PBC](https://www.courtlistener.com/docket/75590402/boswell-v-anthropic-pbc/) | Anthropic, PBC |  |
@@ -200,29 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Allababidi v. Microsoft Corporation](https://www.courtlistener.com/docket/74800315/allababidi-v-microsoft-corporation/) | Microsoft |  |
 | 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Keene v. Google LLC](https://www.courtlistener.com/docket/71417738/keene-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Jong Won Paik v. Google LLC](https://www.courtlistener.com/docket/75402565/paik/) | Alphabet / Google |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Gloucester Public Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75551902/gloucester-public-schools-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Licking R-8 School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75552449/licking-r-8-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: P. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75552862/p-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Beulah School District 27 v. Meta Platforms Inc.](https://www.courtlistener.com/docket/75552299/beulah-school-district-27-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-21 | U.S. Federal Trade Commission | [FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree) |  |  |
-| 2026-12-21 | U.S. Federal Trade Commission | [FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree) |  |  |
-| 2026-12-21 | U.S. Government Accountability Office | [Medicare: Updates to Physician Fee Schedule Have Done Little to Control Program Spending](https://www.gao.gov/products/gao-27-109030) |  |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: TUROSKI v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/69808420/turoski-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Massachusetts Institute of Technology v. Amazon Web Services, Inc.](https://www.courtlistener.com/docket/74945553/massachusetts-institute-of-technology-v-amazon-web-services-inc/) | Amazon / AWS |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Creston Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75496510/creston-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Roland-Story Community School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75541749/roland-story-community-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-20 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Barclay v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/74756768/barclay-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-20 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Costallos v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75549942/costallos-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-20 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Board of Education of the City of Jersey City, Hudson County v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75156998/board-of-education-of-the-city-of-jersey-city-hudson-county-v-meta/) | Meta Platforms |  |
-| 2026-12-20 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Weahkee obo J.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75549888/weahkee-obo-jc-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-20 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: HEADWATER RESEARCH LLC v. Amazon.com, Inc.](https://www.courtlistener.com/docket/70597563/headwater-research-llc-v-amazoncom-inc/) | Amazon / AWS |  |
-| 2026-12-20 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: COWLEY v. META PLATFORMS, INC.](https://www.courtlistener.com/docket/75093852/cowley-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Kelsey obo A.K. v. Google LLC](https://www.courtlistener.com/docket/75549431/kelsey-obo-ak-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Monarrez v. Amazon.com Services LLC](https://www.courtlistener.com/docket/71109253/monarrez-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rardon obo Z.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75549466/rardon-obo-zc-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Epic Games, Inc. v. Google LLC](https://www.courtlistener.com/docket/17443962/epic-games-inc-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Nazarenko v. Meta Platforms Inc.](https://www.courtlistener.com/docket/73641325/nazarenko-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_465 older rows omitted here; all are in `ledger/`._
+_487 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
