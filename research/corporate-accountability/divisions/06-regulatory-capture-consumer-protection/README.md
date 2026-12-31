@@ -14,14 +14,26 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Palantir Technologies, Andreessen Horowitz
 
-## Records first seen in the last 30 days (689)
+## Records first seen in the last 30 days (665)
 
-By kind: court-record 611, regulator-notice 33, regulator-statement 23, oversight-report 8, regulatory-filing 7, lobbying-disclosure 5, company-statement 1, complaint-database 1
+By kind: court-record 587, regulator-notice 34, regulator-statement 23, oversight-report 8, regulatory-filing 7, lobbying-disclosure 5, company-statement 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2026-12-31 | Federal Register (Federal Trade Commission) | [Notice: MiMedx and Sanara; Analysis of Proposed Agreement Containing Consent Orders To Aid Public Comment](https://www.federalregister.gov/documents/2026/12/31/2026-26586/mimedx-and-sanara-analysis-of-proposed-agreement-containing-consent-orders-to-aid-public-comment) |  |  |
+| 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Andrin v. Anthropic PBC](https://www.courtlistener.com/docket/75590403/andrin-v-anthropic-pbc/) | Anthropic, PBC |  |
+| 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Boswell v. Anthropic, PBC](https://www.courtlistener.com/docket/75590402/boswell-v-anthropic-pbc/) | Anthropic, PBC |  |
+| 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Xay K Vang and Jiyon H Vang](https://www.courtlistener.com/docket/71234115/xay-k-vang-and-jiyon-h-vang/) | xAI |  |
+| 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Cannon v. NVIDIA Corporation](https://www.courtlistener.com/docket/75590982/cannon-v-nvidia-corporation/) | NVIDIA |  |
+| 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Google LLC Account esintrics2@gmail.com (the Subject Account)](https://www.courtlistener.com/docket/75590307/united-states-v-google-llc-account-esintrics2gmailcom-the-subject/) | Alphabet / Google |  |
+| 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Google, LLC](https://www.courtlistener.com/docket/73674107/united-states-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ohio Security Insurance Company v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75589491/ohio-security-insurance-company-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: G. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75581893/g-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Central Vermont Supervisory Union v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75589149/central-vermont-supervisory-union-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Stuart obo A.S. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75589919/stuart-obo-as-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: River Valley School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75568845/river-valley-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-30 | Federal Register (Treasury Department, Comptroller of the Currency) | [Rule: Bank Appeals Process](https://www.federalregister.gov/documents/2026/12/30/2026-26516/bank-appeals-process) |  |  |
 | 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Pokala v. Anthropic, PBC](https://www.courtlistener.com/docket/75589152/pokala-v-anthropic-pbc/) | Anthropic, PBC |  |
 | 2026-12-30 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Goodwin v. Microsoft Corporation](https://www.courtlistener.com/docket/75587129/goodwin-v-microsoft-corporation/) | Microsoft |  |
@@ -210,19 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Rardon obo Z.C. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75549466/rardon-obo-zc-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Epic Games, Inc. v. Google LLC](https://www.courtlistener.com/docket/17443962/epic-games-inc-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-19 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Nazarenko v. Meta Platforms Inc.](https://www.courtlistener.com/docket/73641325/nazarenko-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Google LLC Account elizabethsamora26@gmail.com (the Subject Account)](https://www.courtlistener.com/docket/75546713/united-states-v-google-llc-account-elizabethsamora26gmailcom-the/) | Alphabet / Google |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: David Panian v. Amazon.com Services LLC](https://www.courtlistener.com/docket/68280013/david-panian-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Anthropic PBC v. U.S. Department of War](https://www.courtlistener.com/docket/72379655/anthropic-pbc-v-us-department-of-war/) | Anthropic, PBC |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: MUSIC SALES CORPORATION, d/b/a WISE MUSIC v. Anthropic PBC](https://www.courtlistener.com/docket/75547642/music-sales-corporation-dba-wise-music-v-anthropic-pbc/) | Anthropic, PBC |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Smith v. Google LLC](https://www.courtlistener.com/docket/75547426/smith-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Randolph v. AMAZON.COM SERVICES, LLC](https://www.courtlistener.com/docket/75546768/randolph-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Herscher Community Unit School District No. 2 v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75529382/herscher-community-unit-school-district-no-2-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-18 | U.S. Government Accountability Office | [SBA Disaster Loans: Rule Change Was Associated with Higher Approval Rates and Fewer Applications](https://www.gao.gov/products/gao-27-107916) |  |  |
-| 2026-12-18 | U.S. Government Accountability Office | [Retirement Plans: Few Participants Have Used Funds for Disaster Recovery](https://www.gao.gov/products/gao-27-107715) |  |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Beaulier v. NVIDIA Corporation](https://www.courtlistener.com/docket/73043521/beaulier-v-nvidia-corporation/) | NVIDIA |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: LearnMaster LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/74992871/learnmaster-llc-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-18 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Equativ SAS v. Google LLC](https://www.courtlistener.com/docket/72117542/equativ-sas-v-google-llc/) | Alphabet / Google |  |
 
-_489 older rows omitted here; all are in `ledger/`._
+_465 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
