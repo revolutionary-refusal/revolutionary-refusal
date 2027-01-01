@@ -837,3 +837,22 @@ Sources:
 - https://www.justice.gov/usao-nj/pr/real-estate-investor-admits-mortgage-fraud-covid-19-relief-program-fraud-schemes
 - https://www.justice.gov/usao-ndtx/pr/appeals-rejected-former-tv-news-anchor-stephanie-hockridge-and-husband-nathan-reis
 - https://comptroller.texas.gov/about/media-center/news/20261228-texas-comptroller-huffines-asks-israel-to-buy-its-bonds-back-1798489019203
+
+
+## 2026-12-31 — Louisiana aggregate collections and SLFRF expenditure cutoff
+
+PROVEN as agency-reported: EDLA US Attorney's Office Dec 31 2026 enforcement summary reports over $1.2bn civil and over $8m criminal recoveries collected in 2026. Separately reports over $9m seized via forfeiture actions and more than 200 assets; seizure is not final net collection. Aggregate figures, debtors, creditor/victim splits, actual cash distribution, case-level obligations and outstanding balances unknown. Do not add aggregates to debtor-level recovery totals or add seizures to collections; potential overlap with earlier cases and national aggregates. Jan 28 2026 FY2025 EDLA release reports $898,444,168.50 civil/criminal collections (civil $871,082,602.55, criminal $27,361,565.95) and separate $3,700,536.80 forfeited assets. Different reporting period (FY2025 vs 2026 not explicitly fiscal), do not calculate a year-on-year growth rate without aligned period and scope. No new individual debt ID for aggregate announcement. Track underlying cases and precise allocations.
+
+SLFRF closeout: Dec 31 2026 general expenditure deadline reached; Treasury September 2026 newsletter PDF p.2 visually reviewed. Unexpended amounts generally must be returned; Surface Transportation and Title I cutoff Sep 30 2026; eligible closeout costs and processing/correcting final subrecipient invoices or reissuing uncashed checks through Apr 30 2027 subject to Treasury FAQ conditions, eligible reclassification requires qualifying obligation by Dec 31 2024. GAO-26-108587 (Feb 12 2026) reports $111.4m unobligated ($10.4m states + $101m localities as reported Mar 31 2025), $13.7m returned as of Nov 2025. Arithmetic residual $97.7m is historical unreconciled difference, not verified outstanding or collectible today. No assumption all $350bn program allocation is debt or all unspent awards are overdue. No new current aggregate or recipient-level cash balances obtained. Track closeout data, actual returns, applicable exceptions and updated individual demands. Preserve separate historical cohorts, no addition to individual recovery totals.
+
+Hernandez SEC release rechecked; no receipt established after nominal Dec 30 deadline. Spitzer search yielded plea, not final judgment. SEC, DOJ, GAO/OIG searches and CBE award checked; no new verified individual collections; award page JS shell. Preserve SOH Dec 22, Hernandez Dec 30, Block Jan 3 and Apr 13, Shaffer provisional Jan 21 and Spitzer judgment backlog; Blueacorn garnishment receipts still unresolved. SUSPECTED: no additional wrongdoing inferred. No substantiated political-entity link; no complaints, inquiries or requests submitted.
+
+Sources:
+- https://www.justice.gov/usao-edla/pr/us-attorney-david-i-courcelle-announces-2026-enforcement-results-highlighting-criminal
+- https://www.justice.gov/usao-edla/pr/eastern-district-louisiana-us-attorneys-office-collects-over-900000000-civil-and
+- https://www.gao.gov/products/gao-26-108587
+- https://home.treasury.gov/system/files/136/SLFRF-September-26-Newsletter.pdf#page=2
+- https://home.treasury.gov/policy-issues/coronavirus/assistance-for-state-local-and-tribal-governments/state-and-local-fiscal-recovery-funds/slfrf-self-service-resources
+- https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26722
+- https://www.justice.gov/usao-nj/pr/real-estate-investor-admits-mortgage-fraud-covid-19-relief-program-fraud-schemes
+- https://www.usaspending.gov/award/CONT_AWD_2033H626F00030_2036_2033H625A00007_2036
