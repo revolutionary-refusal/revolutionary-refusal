@@ -14,14 +14,25 @@
 
 Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, Apple, IBM, Salesforce, Snowflake, Palantir Technologies, Equinix, Digital Realty, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (712)
+## Records first seen in the last 30 days (693)
 
-By kind: court-record 671, regulatory-filing 18, regulator-statement 8, government-award 5, company-statement 4, oversight-report 3, regulator-notice 3
+By kind: court-record 653, regulatory-filing 18, regulator-statement 8, government-award 5, company-statement 3, regulator-notice 3, oversight-report 2, complaint-database 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: South Umpqua School District v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75597425/south-umpqua-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Myriad Software LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/75595895/myriad-software-llc-v-microsoft-corporation/) | Microsoft |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Google LLC, et al. v. Bonta](https://www.courtlistener.com/docket/75595872/google-llc-et-al-v-bonta/) | Alphabet / Google |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: K.Mizra LLC v. Google LLC](https://www.courtlistener.com/docket/69648379/kmizra-llc-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Woodley v. Google LLC](https://www.courtlistener.com/docket/74947152/woodley-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Taylor, et al. v. Google LLC](https://www.courtlistener.com/docket/74871509/taylor-et-al-v-google-llc/) | Alphabet / Google |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Hardesty v. Amazon.com Services, LLC](https://www.courtlistener.com/docket/75595665/hardesty-v-amazoncom-services-llc/) | Amazon / AWS |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Federal Trade Commission v. Amazon.com, Inc.](https://www.courtlistener.com/docket/67515622/federal-trade-commission-v-amazoncom-inc/) | Amazon / AWS |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Taos Municipal Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74920795/taos-municipal-schools-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: West v. Apple, Inc.](https://www.courtlistener.com/docket/72204295/west-v-apple-inc/) | Apple |  |
+| 2026-12-31 | U.S. Consumer Financial Protection Bureau, Consumer Complaint Database | [CFPB complaints received 2026-12: 653,345 total; most-named companies: Experian Information Solutions Inc. 222,046, TRANSUNION INTERMEDIATE HOLDINGS, INC. 221,382, EQUIFAX, INC. 151,153, CAPITAL ONE FINANCIAL CORPORATION 2,700, BANK OF AMERICA, NATIONAL ASSOCIATION 2,605](https://www.consumerfinance.gov/data-research/consumer-complaints/search/?date_received_min=2026-12-01&date_received_max=2026-12-31&tab=Trends) | Bank of America, Citigroup, Equifax, Experian, JPMorgan Chase, TransUnion, Wells Fargo |  |
 | 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: University of Southern California v. Google LLC](https://www.courtlistener.com/docket/74967757/university-of-southern-california-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Kapach v. Google LLC](https://www.courtlistener.com/docket/74692111/kapach-v-google-llc/) | Alphabet / Google |  |
 | 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Chatman v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75594925/chatman-v-amazoncom-services-llc/) | Amazon / AWS |  |
@@ -211,18 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-22 | U.S. Federal Trade Commission | [FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety) |  |  |
 | 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ragland v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75556389/ragland-v-amazoncom-services-llc/) | Amazon / AWS |  |
 | 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Crete-Monee Community Unit School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75556789/crete-monee-community-unit-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Allababidi v. Microsoft Corporation](https://www.courtlistener.com/docket/74800315/allababidi-v-microsoft-corporation/) | Microsoft |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Keene v. Google LLC](https://www.courtlistener.com/docket/71417738/keene-v-google-llc/) | Alphabet / Google |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Jong Won Paik v. Google LLC](https://www.courtlistener.com/docket/75402565/paik/) | Alphabet / Google |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Gloucester Public Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75551902/gloucester-public-schools-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Licking R-8 School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75552449/licking-r-8-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: P. v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75552862/p-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Beulah School District 27 v. Meta Platforms Inc.](https://www.courtlistener.com/docket/75552299/beulah-school-district-27-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ghoneim v. Apple Inc.](https://www.courtlistener.com/docket/75024113/ghoneim-v-apple-inc/) | Apple |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Haseltine v. Apple Inc.](https://www.courtlistener.com/docket/75556267/haseltine-v-apple-inc/) | Apple |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: TUROSKI v. AMAZON.COM SERVICES LLC](https://www.courtlistener.com/docket/69808420/turoski-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-21 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Massachusetts Institute of Technology v. Amazon Web Services, Inc.](https://www.courtlistener.com/docket/74945553/massachusetts-institute-of-technology-v-amazon-web-services-inc/) | Amazon / AWS |  |
 
-_512 older rows omitted here; all are in `ledger/`._
+_493 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

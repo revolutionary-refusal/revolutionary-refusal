@@ -2,9 +2,9 @@
 
 # Open leads (last 30 days)
 
-**858 total · 858 displayed across 38 pages · 0 omitted**
+**830 total · 830 displayed across 37 pages · 0 omitted**
 
-Generated 2026-12-31T21:24:41+00:00 UTC / 2026-12-31 23:24 Asia/Jerusalem.
+Generated 2027-01-01T14:59:22+00:00 UTC / 2027-01-01 16:59 Asia/Jerusalem.
 
 These are automated leads for review. They are neither accusations nor findings.
 
@@ -16,11 +16,11 @@ A regulator or oversight body published something naming a watched entity.
 
 Pages [1](leads/R1-001.md)
 
-## R2 · 768 leads
+## R2 · 744 leads
 
 A federal court case naming a watched entity as a party was first observed.
 
-Pages [1](leads/R2-001.md) · [2](leads/R2-002.md) · [3](leads/R2-003.md) · [4](leads/R2-004.md) · [5](leads/R2-005.md) · [6](leads/R2-006.md) · [7](leads/R2-007.md) · [8](leads/R2-008.md) · [9](leads/R2-009.md) · [10](leads/R2-010.md) · [11](leads/R2-011.md) · [12](leads/R2-012.md) · [13](leads/R2-013.md) · [14](leads/R2-014.md) · [15](leads/R2-015.md) · [16](leads/R2-016.md) · [17](leads/R2-017.md) · [18](leads/R2-018.md) · [19](leads/R2-019.md) · [20](leads/R2-020.md) · [21](leads/R2-021.md) · [22](leads/R2-022.md) · [23](leads/R2-023.md) · [24](leads/R2-024.md) · [25](leads/R2-025.md) · [26](leads/R2-026.md) · [27](leads/R2-027.md) · [28](leads/R2-028.md) · [29](leads/R2-029.md) · [30](leads/R2-030.md) · [31](leads/R2-031.md)
+Pages [1](leads/R2-001.md) · [2](leads/R2-002.md) · [3](leads/R2-003.md) · [4](leads/R2-004.md) · [5](leads/R2-005.md) · [6](leads/R2-006.md) · [7](leads/R2-007.md) · [8](leads/R2-008.md) · [9](leads/R2-009.md) · [10](leads/R2-010.md) · [11](leads/R2-011.md) · [12](leads/R2-012.md) · [13](leads/R2-013.md) · [14](leads/R2-014.md) · [15](leads/R2-015.md) · [16](leads/R2-016.md) · [17](leads/R2-017.md) · [18](leads/R2-018.md) · [19](leads/R2-019.md) · [20](leads/R2-020.md) · [21](leads/R2-021.md) · [22](leads/R2-022.md) · [23](leads/R2-023.md) · [24](leads/R2-024.md) · [25](leads/R2-025.md) · [26](leads/R2-026.md) · [27](leads/R2-027.md) · [28](leads/R2-028.md) · [29](leads/R2-029.md) · [30](leads/R2-030.md)
 
 ## R3 · 10 leads
 
@@ -28,7 +28,7 @@ A watched entity filed an ownership, control, offering or material-agreement dis
 
 Pages [1](leads/R3-001.md)
 
-## R4 · 44 leads
+## R4 · 41 leads
 
 A watched entity was named in another company's SEC filing (dependency or investment disclosure).
 
@@ -46,7 +46,7 @@ A watched entity registered a new lobbying relationship or reported $500k+ in a 
 
 Pages [1](leads/R6-001.md)
 
-## R7 · 8 leads
+## R7 · 7 leads
 
 The same entity surfaced in four or more divisions within 30 days (convergence; low priority, large firms trip it often).
 

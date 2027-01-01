@@ -14,9 +14,9 @@
 
 Berkshire Hathaway, NextEra Energy, Dominion Energy, Constellation Energy, Vistra, Duke Energy, Southern Company, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group, Elevance Health
 
-## Records first seen in the last 30 days (71)
+## Records first seen in the last 30 days (70)
 
-By kind: regulatory-filing 31, regulator-notice 17, regulator-statement 8, oversight-report 6, company-statement 4, lobbying-disclosure 3, court-record 1, government-award 1
+By kind: regulatory-filing 31, regulator-notice 18, regulator-statement 8, oversight-report 6, lobbying-disclosure 3, company-statement 2, court-record 1, government-award 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
@@ -81,9 +81,8 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-03 | Federal Register (Federal Communications Commission) | [Rule: Reforming the High-Cost Program for an All-IP Future, Connect America Fund: A National Broadband Plan for our Future High-Cost Universal Support](https://www.federalregister.gov/documents/2026/12/03/2026-24570/reforming-the-high-cost-program-for-an-all-ip-future-connect-america-fund-a-national-broadband-plan) |  |  |
 | 2026-12-03 | U.S. Government Accountability Office | [Science & Tech Spotlight: Moon Mining](https://www.gao.gov/products/gao-27-109433) |  |  |
 | 2026-12-02 | U.S. Securities and Exchange Commission (EDGAR) | [NEXTERA ENERGY INC filed 8-K (Item 8.01: Other events; Item 9.01)](https://www.sec.gov/Archives/edgar/data/753308/000075330826000090/nee-20261202.htm) | NextEra Energy |  |
-| 2026-12-01 | NVIDIA | [NVIDIA Advances Wireless Networks as Platforms for Physical AI](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/) | NVIDIA |  |
-| 2026-12-01 | NVIDIA | [NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research](https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research) | NVIDIA |  |
 | 2026-06-18 | USAspending.gov (U.S. Treasury) | [Federal contract: Department of State to PALANTIR TECHNOLOGIES INC., $2,290,608 (award 19AQMM26F0792)](https://www.usaspending.gov/award/CONT_AWD_19AQMM26F0792_1900_47QTCA24D004L_4732) | Palantir Technologies |  |
+| 2027-01-04 | Federal Register (Federal Communications Commission) | [Notice: Information Collections Being Submitted for Review and Approval to Office of Management and Budget](https://www.federalregister.gov/documents/2027/01/04/2026-26675/information-collections-being-submitted-for-review-and-approval-to-office-of-management-and-budget) |  |  |
 | 2026-12-28 | Federal Register (Federal Communications Commission) | [Proposed Rule: Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities](https://www.federalregister.gov/documents/2026/12/28/2026-26380/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional) |  | rulemaking |
 | 2026-12-28 | Federal Register (Federal Communications Commission) | [Notice: Information Collection Being Reviewed by the Federal Communications Commission Under Delegated Authority](https://www.federalregister.gov/documents/2026/12/28/2026-26318/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated) |  |  |
 | 2026-12-28 | Federal Register (Federal Communications Commission) | [Rule: Schedule of Application Fees](https://www.federalregister.gov/documents/2026/12/28/2026-26317/schedule-of-application-fees) |  |  |
