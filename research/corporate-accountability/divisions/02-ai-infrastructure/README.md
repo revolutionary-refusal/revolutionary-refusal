@@ -14,14 +14,16 @@
 
 OpenAI, Anthropic, PBC, xAI, Mistral AI, Scale AI, NVIDIA, Advanced Micro Devices, Broadcom, Intel, Taiwan Semiconductor Manufacturing, Micron Technology, Arm Holdings, ASML, Cerebras Systems, Super Micro Computer, Dell Technologies, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, IBM, Palantir Technologies, Tesla, Equinix, Digital Realty, SoftBank Group, Blackstone, Thrive Capital, Constellation Energy, Vistra
 
-## Records first seen in the last 30 days (908)
+## Records first seen in the last 30 days (910)
 
-By kind: court-record 647, regulatory-filing 155, company-statement 59, regulator-notice 20, government-award 14, regulator-statement 8, oversight-report 5
+By kind: court-record 649, regulatory-filing 155, company-statement 59, regulator-notice 20, government-award 14, regulator-statement 8, oversight-report 5
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Harmony Cosmetic Center Corp v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75335824/harmony-cosmetic-center-corp-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Western New York Maritime Charter School v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75588122/western-new-york-maritime-charter-school-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: South Umpqua School District v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75597425/south-umpqua-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-31 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Cortex Acquisition Corp S-1 filed 2026-12-31 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/2163666/000149315226059135/0001493152-26-059135-index.htm) | OpenAI |  |
 | 2026-12-31 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Plum Acquisition Corp. IV (PLMK, PLMKU, PLMKW) S-4 filed 2026-12-31 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2030482/000121390026134662/0001213900-26-134662-index.htm) |  |  |
@@ -220,9 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-23 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Texas Ventures Acquisition III Corp (TVA, TVACU, TVACW) S-4/A filed 2026-12-23 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2033991/000119312526508805/0001193125-26-508805-index.htm) |  |  |
 | 2026-12-23 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [ACP Holdings Acquisition Corp. (ACGC, ACGCU, ACGCW) S-4/A filed 2026-12-23 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2111542/000121390026132502/0001213900-26-132502-index.htm) |  |  |
 | 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Gholami v. OpenAI, Inc.](https://www.courtlistener.com/docket/72116364/gholami-v-openai-inc/) | OpenAI |  |
-| 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: PulseLink Systems, LLC v. NVIDIA Corporation](https://www.courtlistener.com/docket/74864939/pulselink-systems-llc-v-nvidia-corporation/) | NVIDIA |  |
-| 2026-12-23 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: United States v. Microsoft Corporation anthonyhessert.grayoptics@outlook.com](https://www.courtlistener.com/docket/75568162/united-states-v-microsoft-corporation/) | Microsoft |  |
 
-_708 older rows omitted here; all are in `ledger/`._
+_710 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

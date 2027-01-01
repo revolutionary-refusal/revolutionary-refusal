@@ -14,14 +14,17 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (886)
+## Records first seen in the last 30 days (889)
 
-By kind: court-record 696, regulatory-filing 92, regulator-statement 67, regulator-notice 25, oversight-report 5, lobbying-disclosure 1
+By kind: court-record 699, regulatory-filing 92, regulator-statement 67, regulator-notice 25, oversight-report 5, lobbying-disclosure 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Harmony Cosmetic Center Corp v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75335824/harmony-cosmetic-center-corp-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Western New York Maritime Charter School v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75588122/western-new-york-maritime-charter-school-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: BOVE v. APPLE, INC.](https://www.courtlistener.com/docket/68482245/bove-v-apple-inc/) | Apple |  |
 | 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: South Umpqua School District v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75597425/south-umpqua-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-31 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Cortex Acquisition Corp S-1 filed 2026-12-31 contains "OpenAI"](https://www.sec.gov/Archives/edgar/data/2163666/000149315226059135/0001493152-26-059135-index.htm) | OpenAI |  |
 | 2026-12-31 | U.S. Securities and Exchange Commission (EDGAR full-text search) | [Plum Acquisition Corp. IV (PLMK, PLMKU, PLMKW) S-4 filed 2026-12-31 contains "Hart-Scott-Rodino" "artificial intelligence"](https://www.sec.gov/Archives/edgar/data/2030482/000121390026134662/0001213900-26-134662-index.htm) |  |  |
@@ -219,10 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Liberty Local Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74705822/liberty-local-schools-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Jackson County Board of Education v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74760836/jackson-county-board-of-education-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Youngstown Community School v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74706891/youngstown-community-school-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Jackson Milton Local Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74705659/jackson-milton-local-schools-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Pease-Fradera v. Apple, Inc.](https://www.courtlistener.com/docket/69813223/pease-fradera-v-apple-inc/) | Apple |  |
-| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Kafeel v. Apple Inc.](https://www.courtlistener.com/docket/72137117/kafeel-v-apple-inc/) | Apple |  |
 
-_686 older rows omitted here; all are in `ledger/`._
+_689 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

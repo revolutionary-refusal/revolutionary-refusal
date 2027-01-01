@@ -14,14 +14,16 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Palantir Technologies, Andreessen Horowitz
 
-## Records first seen in the last 30 days (681)
+## Records first seen in the last 30 days (683)
 
-By kind: court-record 602, regulator-notice 35, regulator-statement 23, regulatory-filing 7, oversight-report 7, lobbying-disclosure 5, complaint-database 1, company-statement 1
+By kind: court-record 604, regulator-notice 35, regulator-statement 23, regulatory-filing 7, oversight-report 7, lobbying-disclosure 5, complaint-database 1, company-statement 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Harmony Cosmetic Center Corp v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75335824/harmony-cosmetic-center-corp-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Western New York Maritime Charter School v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75588122/western-new-york-maritime-charter-school-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: South Umpqua School District v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75597425/south-umpqua-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Munaim v. Anthropic, PBC](https://www.courtlistener.com/docket/75596242/munaim-v-anthropic-pbc/) | Anthropic, PBC |  |
 | 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Myriad Software LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/75595895/myriad-software-llc-v-microsoft-corporation/) | Microsoft |  |
@@ -220,9 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: D.S., individually and as next friend to minor child, D.S. v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75561395/ds-individually-and-as-next-friend-to-minor-child-ds-v-meta/) | Meta Platforms |  |
 | 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Red Hill Community Unit School District No. 10 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75555402/red-hill-community-unit-school-district-no-10-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: West Northfield School District 31 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75556125/west-northfield-school-district-31-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-22 | U.S. Federal Trade Commission | [FTC Warns Four Companies About Compliance with Children’s Privacy Law](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law) |  |  |
-| 2026-12-22 | Federal Register (Commerce Department, Industry and Security Bureau) | [Rule: Additions and Revisions to the Entity List](https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list) |  |  |
 
-_481 older rows omitted here; all are in `ledger/`._
+_483 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

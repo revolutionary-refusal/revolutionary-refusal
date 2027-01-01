@@ -14,14 +14,17 @@
 
 Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Oracle, CoreWeave, Nebius Group, Apple, IBM, Salesforce, Snowflake, Palantir Technologies, Equinix, Digital Realty, Equifax, TransUnion, Experian
 
-## Records first seen in the last 30 days (693)
+## Records first seen in the last 30 days (696)
 
-By kind: court-record 653, regulatory-filing 18, regulator-statement 8, government-award 5, company-statement 3, regulator-notice 3, oversight-report 2, complaint-database 1
+By kind: court-record 656, regulatory-filing 18, regulator-statement 8, government-award 5, company-statement 3, regulator-notice 3, oversight-report 2, complaint-database 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Harmony Cosmetic Center Corp v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75335824/harmony-cosmetic-center-corp-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Western New York Maritime Charter School v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75588122/western-new-york-maritime-charter-school-v-meta-platforms-inc/) | Meta Platforms |  |
+| 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: BOVE v. APPLE, INC.](https://www.courtlistener.com/docket/68482245/bove-v-apple-inc/) | Apple |  |
 | 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: South Umpqua School District v. Meta Platforms, Inc](https://www.courtlistener.com/docket/75597425/south-umpqua-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Myriad Software LLC v. Microsoft Corporation](https://www.courtlistener.com/docket/75595895/myriad-software-llc-v-microsoft-corporation/) | Microsoft |  |
 | 2026-12-31 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Google LLC, et al. v. Bonta](https://www.courtlistener.com/docket/75595872/google-llc-et-al-v-bonta/) | Alphabet / Google |  |
@@ -219,10 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Grabowski v. Apple Inc](https://www.courtlistener.com/docket/63160057/grabowski-v-apple-inc/) | Apple |  |
 | 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Vossah v. Apple Inc.](https://www.courtlistener.com/docket/71369100/vossah-v-apple-inc/) | Apple |  |
 | 2026-12-22 | U.S. Federal Trade Commission | [FTC Warns Four Companies About Compliance with Children’s Privacy Law](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law) |  |  |
-| 2026-12-22 | U.S. Federal Trade Commission | [FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety) |  |  |
-| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ragland v. Amazon.com Services LLC](https://www.courtlistener.com/docket/75556389/ragland-v-amazoncom-services-llc/) | Amazon / AWS |  |
-| 2026-12-22 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Crete-Monee Community Unit School District v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75556789/crete-monee-community-unit-school-district-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_493 older rows omitted here; all are in `ledger/`._
+_496 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.
