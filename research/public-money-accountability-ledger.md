@@ -372,3 +372,24 @@ Sources:
 - https://www.ynetnews.com/article/rk1wlsi2fe (secondary)
 - https://www.govinfo.gov/app/details/BILLS-119hr3307enr
 - https://www.usaspending.gov/award/CONT_AWD_HQ072726FE058_9700_HQ072723D0003_9700/
+
+
+## 2026-12-31 — Texas early redemption response and Arkansas reinvestment lead
+
+New attributed counterparty position: Israel Bonds spokesperson told Times of Israel (Dec 29) that early redemption is limited to extraordinary circumstances and indicated no planned buyback of Texas's $215m portfolio. This is an attributable statement reported by media, not a formal Finance Ministry determination or settlement receipt. No default or new collection established. Arkansas Treasury is a separate investor; independent public-record archive catalog SRC-2026-0030/0031 describes Dec 15–17 released records of $20m fall maturities reinvested Nov 2, two $10m bonds (46515DSH6, 5.67%, maturity Nov 1 2029; 46515DUH3, 6.59%, maturity Nov 1 2036), and $60m par as of Nov 30. Archive identifies a Bank of America outgoing wire exhibit to Computershare for State of Israel and separate DCI purchase requests. Direct exhibit PDFs returned access errors; amounts remain UNVERIFIED against original documents in this run, not counted as new verified transactions. Archive is independent, not a government website. Do not add maturity receipts, reinvestment and portfolio stock as distinct exposure; no evidence of CUFI directing Arkansas investments. Track original wire, maturity receipts, portfolio valuation, comparison of yields/liquidity and Texas formal decision. No additional wrongdoing inferred.
+
+CUFI Q3 LD-2 $200,000 signed Oct 20 rechecked; no newer amendment retrieved. Original FY2025 schedules inaccessible, IRS bulk index page available; retain $106,807 difference, liability composition and prior recipient/grant leads. GPO enrolled H.R.3307 remains latest retrieved; no signature established. GlobalFoundries USAspending record returned JS shell. FEC UDP/AIPAC PAC/GLCF closing cash through Nov 23 unchanged ($43,463,289.86 / $1,949,159.44 / $254,528.88); itemized coverage Sep 30, report API inaccessible, original late notices and post-general report not obtained. Preserve Dec 3 reconciliation, opening period cash, amendments, reversals, downstream attribution, RFAI, Chain Bridge investment-income and Jan 31 2027 year-end reporting checkpoint. AIPAC October official commentary rechecked; no new implementation evidence, no direction inferred from donor overlap. No substantive new verified political-finance transfer. No other tasks modified; no complaints, inquiries or requests submitted.
+
+Sources:
+- https://www.timesofisrael.com/texas-comptroller-a-republican-seeks-to-get-rid-of-states-israel-bond-investments/ (attributed statement, secondary)
+- https://arfilings.org/records/treasury-foia-2026-12-15-maturities-reinvestment/ (archive catalog)
+- https://arfilings.org/records/treasury-foia-2026-12-16-supplemental-roi-wire/ (archive catalog)
+- https://exhibits.arfilings.org/treasury-2026-11-02-wire-confirmation-20m-redacted.pdf (not retrieved)
+- https://lda.gov/filings/public/filing/94e64ae1-c531-461d-846b-983edead7264/print/
+- https://www.irs.gov/charities-non-profits/form-990-series-downloads
+- https://www.govinfo.gov/app/details/BILLS-119hr3307enr
+- https://www.fec.gov/data/committee/C00799031/?tab=filings
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
+- https://aipac.org/editorials/courage-to-evolve
+- https://www.usaspending.gov/award/CONT_AWD_HQ072726FE058_9700_HQ072723D0003_9700/
