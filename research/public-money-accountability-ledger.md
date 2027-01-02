@@ -393,3 +393,21 @@ Sources:
 - https://www.fec.gov/data/committee/C00853861/
 - https://aipac.org/editorials/courage-to-evolve
 - https://www.usaspending.gov/award/CONT_AWD_HQ072726FE058_9700_HQ072723D0003_9700/
+
+
+## 2027-01-01 — quiet political-finance checkpoint; FY2025 liability detail lead
+
+CUFI Action Fund EIN 46-1868892: a newly located secondary line-by-line IRS-derived transcription (philanthropy.org, FY2025) reports Part X line 17 accounts payable/accrued expenses $10,700 opening and $202,585 ending (increase $191,885); line 25 other liabilities $1,176 to $1,001 (decrease $175). These reconcile to total liabilities $11,876 to $203,586, net increase $191,710. It reports cash $1,355,647 to $1,074,987 and securities unchanged $611; asset decrease $280,660 plus liability increase $191,710 reconciles to $472,370 net-asset decrease. Part IX program $533,250, management $39,353, fundraising $0 sum to $572,603. These are secondary transcription figures, UNVERIFIED against original return; not proof of creditor identities, delinquency, or payments. No new verified transfer. Original ProPublica full-return and legacy XML endpoints inaccessible; IRS bulk download index available, specific return not extracted. Preserve $106,807 lobbying/expense discrepancy and Shillman recipient EIN/Christian Healthcare Ministries leads. Original Q3 LD-2 rechecked $200,000, signed Oct 20; no newer filing located. Historical C90020926 FEC record already recorded; no duplicate. GPO H.R.3307 still enrolled Dec 24, signature not established; GlobalFoundries USAspending page JS-only. Texas/Arkansas search found repeat coverage, no primary settlement or original Arkansas wire exhibit obtained.
+
+UDP C00799031, AIPAC PAC C00797670, GLCF C00853861 FEC summaries unchanged through Nov 23 (closing cash $43,463,289.86 / $1,949,159.44 / $254,528.88). UDP cycle cash arithmetic $28,802,895.10 + $113,921,036.63 - $99,260,641.87 = $43,463,289.86; not a post-general period reconciliation. FEC API report endpoint inaccessible; original late-Oct/Nov notices and amendments, period opening cash, original report and transaction exports not obtained. Preserve Dec 3 reporting checkpoint, Jan 31 2027 year-end reporting checkpoint, GLCF attribution, RFAI, Chain Bridge receipts, reversal/dedup and individual giving implementation. AIPAC official October commentary rechecked; no new implementation evidence. No direction of individual gifts inferred from overlap. SUSPECTED: no additional wrongdoing inferred. No other tasks modified or complaints/inquiries submitted.
+
+Sources:
+- https://philanthropy.org/990/report/461868892/christians-united-for-israel-action-fund (secondary transcription)
+- https://www.irs.gov/charities-non-profits/form-990-series-downloads
+- https://lda.gov/filings/public/filing/94e64ae1-c531-461d-846b-983edead7264/print/
+- https://www.fec.gov/data/committee/C00799031/?tab=filings
+- https://www.fec.gov/data/committee/C00797670/
+- https://www.fec.gov/data/committee/C00853861/
+- https://aipac.org/editorials/courage-to-evolve
+- https://www.govinfo.gov/app/details/BILLS-119hr3307enr
+- https://www.usaspending.gov/award/CONT_AWD_HQ072726FE058_9700_HQ072723D0003_9700/
