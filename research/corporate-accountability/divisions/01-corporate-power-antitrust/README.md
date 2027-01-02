@@ -14,14 +14,15 @@
 
 OpenAI, Anthropic, PBC, xAI, NVIDIA, Advanced Micro Devices, Broadcom, Microsoft, Alphabet / Google, Amazon / AWS, Meta Platforms, Apple, Visa, Mastercard, NextEra Energy, Dominion Energy, AT&T, Verizon, Comcast, Charter Communications, T-Mobile US, UnitedHealth Group, CVS Health, Cigna Group
 
-## Records first seen in the last 30 days (889)
+## Records first seen in the last 30 days (890)
 
-By kind: court-record 699, regulatory-filing 92, regulator-statement 67, regulator-notice 25, oversight-report 5, lobbying-disclosure 1
+By kind: court-record 700, regulatory-filing 92, regulator-statement 67, regulator-notice 25, oversight-report 5, lobbying-disclosure 1
 
 Each row is a document that exists at the link, not a finding. `signal` is a headline heuristic, shown only to help triage.
 
 | Published | Source | Document | Entities | Signal |
 |---|---|---|---|---|
+| 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Ramirez v. Anthropic, PBC](https://www.courtlistener.com/docket/75597629/ramirez-v-anthropic-pbc/) | Anthropic, PBC |  |
 | 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Harmony Cosmetic Center Corp v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75335824/harmony-cosmetic-center-corp-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Western New York Maritime Charter School v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75588122/western-new-york-maritime-charter-school-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2027-01-01 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: BOVE v. APPLE, INC.](https://www.courtlistener.com/docket/68482245/bove-v-apple-inc/) | Apple |  |
@@ -221,8 +222,7 @@ Each row is a document that exists at the link, not a finding. `signal` is a hea
 | 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Prairie Central Community Unit School District No. 8 v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/75555312/prairie-central-community-unit-school-district-no-8-v-meta-platforms/) | Meta Platforms |  |
 | 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Liberty Local Schools v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74705822/liberty-local-schools-v-meta-platforms-inc/) | Meta Platforms |  |
 | 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Jackson County Board of Education v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74760836/jackson-county-board-of-education-v-meta-platforms-inc/) | Meta Platforms |  |
-| 2026-12-24 | CourtListener / RECAP (Free Law Project), U.S. federal court dockets | [Federal case: Youngstown Community School v. Meta Platforms, Inc.](https://www.courtlistener.com/docket/74706891/youngstown-community-school-v-meta-platforms-inc/) | Meta Platforms |  |
 
-_689 older rows omitted here; all are in `ledger/`._
+_690 older rows omitted here; all are in `ledger/`._
 
 See [FINDINGS.md](../../FINDINGS.md) for reviewed conclusions in this division.

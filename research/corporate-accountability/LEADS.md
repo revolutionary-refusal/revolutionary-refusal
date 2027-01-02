@@ -2,9 +2,9 @@
 
 # Open leads (last 30 days)
 
-**833 total · 833 displayed across 37 pages · 0 omitted**
+**834 total · 834 displayed across 37 pages · 0 omitted**
 
-Generated 2027-01-01T21:42:24+00:00 UTC / 2027-01-01 23:42 Asia/Jerusalem.
+Generated 2027-01-02T13:46:59+00:00 UTC / 2027-01-02 15:46 Asia/Jerusalem.
 
 These are automated leads for review. They are neither accusations nor findings.
 
@@ -16,7 +16,7 @@ A regulator or oversight body published something naming a watched entity.
 
 Pages [1](leads/R1-001.md)
 
-## R2 · 747 leads
+## R2 · 748 leads
 
 A federal court case naming a watched entity as a party was first observed.
 

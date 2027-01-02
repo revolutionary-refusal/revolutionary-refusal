@@ -2,20 +2,20 @@
 
 # Collector status
 
-Last run: 2027-01-01T21:42:24+00:00 UTC · 2027-01-01T23:42:24+02:00 (Asia/Jerusalem) · trigger `schedule` · 3 new records · ledger total 2514.
+Last run: 2027-01-02T13:46:59+00:00 UTC · 2027-01-02T15:46:59+02:00 (Asia/Jerusalem) · trigger `schedule` · 1 new records · ledger total 2515.
 
 | Source | Last result | New this run | Consecutive failures | Last success (UTC) | Error |
 |---|---|---|---|---|---|
-| cfpb-complaints | ok | 0 | 0 | 2027-01-01T21:42:24+00:00 |  |
-| company-sitemaps | ok | 0 | 0 | 2027-01-01T21:42:24+00:00 |  |
-| courtlistener-recap | ok | 3 | 0 | 2027-01-01T21:42:24+00:00 |  |
-| doj-press | ok | 0 | 0 | 2027-01-01T21:42:24+00:00 |  |
-| federal-register | ok | 0 | 0 | 2027-01-01T21:42:24+00:00 |  |
-| lda-lobbying | ok | 0 | 0 | 2027-01-01T21:42:24+00:00 |  |
-| rss-feeds | ok | 0 | 0 | 2027-01-01T21:42:24+00:00 |  |
-| sec-edgar-filings | ok | 0 | 0 | 2027-01-01T21:42:24+00:00 |  |
-| sec-edgar-fulltext | failed | 0 | 1 | 2027-01-01T14:59:22+00:00 | FetchError: HTTPError: HTTP Error 500: Internal Server Error |
-| uk-cma | ok | 0 | 0 | 2027-01-01T21:42:24+00:00 |  |
-| usaspending-awards | ok | 0 | 0 | 2027-01-01T21:42:24+00:00 |  |
+| cfpb-complaints | ok | 0 | 0 | 2027-01-02T13:46:59+00:00 |  |
+| company-sitemaps | ok | 0 | 0 | 2027-01-02T13:46:59+00:00 |  |
+| courtlistener-recap | ok | 1 | 0 | 2027-01-02T13:46:59+00:00 |  |
+| doj-press | ok | 0 | 0 | 2027-01-02T13:46:59+00:00 |  |
+| federal-register | ok | 0 | 0 | 2027-01-02T13:46:59+00:00 |  |
+| lda-lobbying | ok | 0 | 0 | 2027-01-02T13:46:59+00:00 |  |
+| rss-feeds | ok | 0 | 0 | 2027-01-02T13:46:59+00:00 |  |
+| sec-edgar-filings | ok | 0 | 0 | 2027-01-02T13:46:59+00:00 |  |
+| sec-edgar-fulltext | ok | 0 | 0 | 2027-01-02T13:46:59+00:00 |  |
+| uk-cma | ok | 0 | 0 | 2027-01-02T13:46:59+00:00 |  |
+| usaspending-awards | ok | 0 | 0 | 2027-01-02T13:46:59+00:00 |  |
 
 A source failing three runs in a row is flagged in the run log and should be repaired or replaced.
