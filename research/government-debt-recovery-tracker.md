@@ -856,3 +856,25 @@ Sources:
 - https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26722
 - https://www.justice.gov/usao-nj/pr/real-estate-investor-admits-mortgage-fraud-covid-19-relief-program-fraud-schemes
 - https://www.usaspending.gov/award/CONT_AWD_2033H626F00030_2036_2033H625A00007_2036
+
+
+## 2027-01-01 — D-055 Block derivative settlement counterparty distinction; D-077 Vermont municipal forfeiture
+
+D-055 follow-up — Block, Inc. (CIK 1512673, EIN 80-0429876). Newly retrieved SEC Form 8-K dated Dec 28 2026 and exhibits 99.1/99.2 document a separate private derivative settlement, N.D. Cal. 5:25-cv-01262-NW-VKD. PROVEN as filed: $150m proposed gross consideration paid by defendants' insurers to Block via escrow at Huntington National Bank, not to government. Agreement Nov 6, amended Dec 9; court preliminary approval Dec 17 per 8-K; final hearing scheduled Feb 24 2027. Stipulation paragraph 2(a) provides escrow funding within 30 calendar days after the latest of preliminary approval, completed W-9 and necessary payment instructions; Jan 16 2027 is only the earliest nominal 30-day checkpoint, not a verified due date. Net release to Block within five business days of final approval, subject to fee/tax deductions and refund if settlement terminated. Actual escrow funding and net proceeds UNKNOWN. Insurer identities/allocations not established in reviewed terms. Do not add private proposed settlement to public collections or subtract it from federal forfeiture. D-055 federal DPA two $382,216,055 installments ($764,432,110 net scheduled), nominal Jan 3 and Apr 13 2027, remain unchanged; no actual wire receipt retrieved. Separate agreements, payors, payees and legal obligations. No additional wrongdoing inferred.
+
+D-077 — Chittenden Solid Waste District (CSWD), Vermont municipal public entity; United States civil forfeiture, D. Vt. 2:26-cv-00113 (case identity corroborated by secondary docket index). DOJ July 7 2026 release newly retrieved and not found in earlier ledger: district transferred over $3m in two fraudulent payment diversions in late January; FBI/USAO seized funds pursuant to civil warrant, July 2 forfeiture judgment $2,270,202.39 releasing funds to government. Beneficiary CSWD; US Marshals to return funds. PROVEN as DOJ-reported: judicial forfeiture after actual seizure, not merely promised restitution. DOJ release narrative says return prospective while quoted officials characterize return as accomplished; no independent CSWD receipt found. July 20 executive board approved minutes do not document receipt; public financial page only lists older audit reports through FY2024. District says its funding comes primarily from fees/material sales, with some state grants/reimbursements, not income/sales/property taxes; no federal funding origin established. Exact original loss, responsible debtor, separate restitution order, final distribution date, insurance credits and current outstanding balance UNKNOWN. Citibank was the account institution, not an adjudicated wrongdoer. Record $2,270,202.39 once as government-held forfeiture for municipal victim; no assertion of final cash distribution or federal revenue, no addition to restitution totals. Historical record newly retrieved, not a Jan 1 transaction. No link to CUFI/UDP.
+
+Other checks: SEC Hernandez LR-26722 unchanged; Spitzer search still returns Aug plea, not final judgment. SEC latest LR-26730 Dec 30 Ajoloko is complaint concerning alleged private investor fraud, not established debt or recovery. Current DOJ/GAO/OIG searches and CBE award (JS shell) yielded no new payment receipts for existing deadlines. Preserve SOH Dec 22, Hernandez Dec 30, Block Jan 3 and Apr 13, Shaffer provisional Jan 21, Spitzer judgment and Blueacorn garnishment backlog. No complaints, inquiries or requests submitted.
+
+Sources:
+- https://www.sec.gov/Archives/edgar/data/1512673/000162828026081268/xyz-20261228.htm
+- https://www.sec.gov/Archives/edgar/data/1512673/000162828026081268/exhibit991blockinc.htm
+- https://www.sec.gov/Archives/edgar/data/1512673/000162828026081268/exhibit992blockinc.htm
+- https://www.justice.gov/opa/media/1478096/dl
+- https://www.justice.gov/usao-vt/pr/over-2-million-stolen-funds-recovered-us-attorneys-office-and-fbi
+- https://cswd.net/information-library/cswd-executive-board-meeting-july-20-2026/
+- https://cswd.net/about-cswd/financial-information/
+- https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26722
+- https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26730
+- https://www.justice.gov/usao-nj/pr/real-estate-investor-admits-mortgage-fraud-covid-19-relief-program-fraud-schemes
+- https://www.usaspending.gov/award/CONT_AWD_2033H626F00030_2036_2033H625A00007_2036
